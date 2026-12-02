@@ -1,0 +1,5 @@
+# The bar every record is read against, in standard deviations: the paper's own two (its band for the
+# post-Newtonian beta). A reading within it is met; beyond it, it departs; a bound at another confidence is read
+# at its two-standard-deviation equivalent too. The least count of levels is read at the same bar.
+
+deviations = 2

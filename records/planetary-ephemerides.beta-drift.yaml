@@ -1,0 +1,27 @@
+# Beta's constancy over time: Park and others' two time subsets, set against each other.
+kind: measurement
+role: bounds
+quantity: "β's rate of change, between the two time subsets of MESSENGER's ranging"
+unit: "yr⁻¹"
+source: "Park and others 2017, Astron. J. 153:121"
+identifier: "doi:10.3847/1538-3881/aa5be2; no arXiv version"
+checked: text
+checked_against: "the article's text from the publisher: section 3 (the two subsets' spans) and Table 1 (the subsets' β − 1); no source fits a rate of change of β, so the rate is derived here from the two stated values over the spans' middles"
+measured: "ranges to MESSENGER, split into two spans, 2011 March to 2012 September and 2012 September to 2014 August, each fitted for β and J2 alone"
+chain:
+  - link: "the two subsets' fits, as for β's record"
+    type: apparatus
+  - link: "each subset's β read through the parametrized post-Newtonian equations of motion, with γ held at Cassini's value with its uncertainty considered"
+    type: interpreted
+    model: "the parametrized post-Newtonian equations of motion"
+    sanctioned: coincides
+    why: "as for β's record; the subsets share the considered uncertainties of γ and of the Sun's angular momentum, so their errors are correlated and the quadrature sum used here overstates the difference's error, which widens the rate allowed"
+forms:
+  - id: subsets
+    label: "subset 2's β − 1 less subset 1's, over the spans' middles: (−3.2 ± 4.0) and (−2.8 ± 4.0) × 10⁻⁵"
+    where: "Table 1, the rows Subset 1 and Subset 2; section 3, their spans"
+    derive: rate-of-change
+    components:
+      earlier: {value: -2.8e-5, uncertainty: 4.0e-5, span: ["2011-03", "2012-09"]}
+      later: {value: -3.2e-5, uncertainty: 4.0e-5, span: ["2012-09", "2014-08"]}
+notes: "No ephemeris states a fitted β̇; the ephemerides fit β constant over their data's span. Searched besides Park and others: Genova and others 2018, Biskupek and others 2021 and Will 2014 (β constant in each), and the arXiv listing for a time-varying post-Newtonian β (none found). The rate here bounds how fast a regress that stops could change its count of levels. It rests on the two subsets being independent fits, each over its own span; a correlation between them through the ephemeris model they share would change its error, which their source does not state."

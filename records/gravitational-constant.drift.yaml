@@ -1,0 +1,57 @@
+# Bounds on a drift of G, from lunar and planetary ranging.
+kind: bound
+role: bounds
+quantity: "Ġ/G, the gravitational constant's present rate of change over its value"
+unit: "yr⁻¹"
+source: "Biskupek, Müller and Torre 2021, Universe 7:34 (lunar laser ranging); Genova and others 2018, Nat. Commun. 9:289 (MESSENGER's ranging); with Will 2014's table"
+identifier: "doi:10.3390/universe7020034, arXiv:2012.12032v1; doi:10.1038/s41467-017-02558-1; doi:10.12942/lrr-2014-4, arXiv:1403.7377v1"
+checked: text
+checked_against: "the arXiv text of Biskupek and others (section 4.2 and Table 1, theirs and Hofmann and Müller's); Genova and others' open-access text (abstract, Results); Will 2014's Table 5; the metadata from Crossref"
+measured: "laser ranges to the Moon's reflectors, April 1970 to April 2020 (27,485 normal points); and ranges to the MESSENGER spacecraft at Mercury over seven years"
+chain:
+  - link: "the ranges, the Earth–Moon system's and the planets' orbits, the stations"
+    type: apparatus
+  - link: "G(t) = G₀(1 + (Ġ/G₀)Δt) in the ephemeris's equations of motion, fitted"
+    type: interpreted
+    model: "a linear drift of G in the parametrized post-Newtonian ephemeris"
+    sanctioned: coincides
+    why: "at fixed content the filtered system's depth reads its source drifting, a drift of the coupling the Newtonian limit calls G; the ephemeris reads such a drift as Ġ/G, the field equations' and general relativity's G being constant"
+  - link: "the Sun's mass loss from solar-wind and interior models, removed from the drift of GM☉ (Genova and others)"
+    type: apparatus
+forms:
+  - id: lunar-2021
+    label: "lunar laser ranging, Ġ/G estimated alone: (−5.0 ± 9.6) × 10⁻¹⁵ per year"
+    where: "Biskupek and others 2021, abstract, Table 1 and section 4.2"
+    value: -5.0e-15
+    interval: [9.6e-15, 9.6e-15]
+    confidence: 0.6827
+  - id: lunar-2021-joint
+    label: "lunar laser ranging, Ġ/G with G̈/G: (0.2 ± 1.3) × 10⁻¹⁴ per year"
+    where: "Biskupek and others 2021, section 4.2"
+    value: 0.2e-14
+    interval: [1.3e-14, 1.3e-14]
+    confidence: 0.6827
+  - id: lunar-2018
+    label: "lunar laser ranging, Hofmann and Müller 2018 as Biskupek and others quote it: (7.1 ± 7.6) × 10⁻¹⁴ per year"
+    where: "Biskupek and others 2021, Table 1, the column Hofmann and Müller"
+    source: "Hofmann and Müller 2018, as Biskupek, Müller and Torre 2021 quote it"
+    identifier: "arXiv:2012.12032v1 (secondary)"
+    value: 7.1e-14
+    interval: [7.6e-14, 7.6e-14]
+    confidence: 0.6827
+  - id: mars-ephemeris
+    label: "the Mars ephemeris, Konopliv and others 2011 as Will 2014 lists it: (0.1 ± 1.6) × 10⁻¹³ per year"
+    where: "Will 2014, Table 5, the row Mars ephemeris"
+    source: "Konopliv and others 2011, Icarus 211:401, as Will 2014 lists it"
+    identifier: "arXiv:1403.7377v1 (secondary)"
+    value: 0.1e-13
+    interval: [1.6e-13, 1.6e-13]
+    confidence: 0.6827
+  - id: messenger
+    label: "MESSENGER's ranging: Ġ/G below 4.0 × 10⁻¹⁴ per year"
+    where: "Genova and others 2018, abstract and Results (the reconstructed Ġ/G below 4.0 × 10⁻¹⁴ per year, its uncertainty limited by the solar interior's evolution, 2σ = 5.0 × 10⁻¹⁴)"
+    source: "Genova and others 2018, Nat. Commun. 9:289"
+    identifier: "doi:10.1038/s41467-017-02558-1"
+    upper: 4.0e-14
+    confidence: null
+notes: "The errors read as one standard error: the sources state their estimates with uncertainties and do not say otherwise (the lunar-ranging group's own convention is not stated in the text read). Genova and others state a limit with a 2σ uncertainty without saying how the two combine; the limit is entered as stated, its confidence left unstated. The filtered system's source drifts upward under ideal dynamics, so the upper side bounds its scale; the bound on the scale is read at the Taylor–Green flow's mean rate, one ideal flow, and another flow beneath would set another rate per unit of its scale."

@@ -1,0 +1,34 @@
+# GW170817 with GRB 170817A: the waves' Shapiro delay against light's, across the Milky Way's potential.
+kind: bound
+role: tests
+quantity: "γ_GW − γ_EM, the Shapiro delay's parameter for the waves less light's"
+unit: "1"
+source: "Abbott and others 2017, Astrophys. J. Lett. 848:L13"
+identifier: "doi:10.3847/2041-8213/aa920c; arXiv:1710.05834v2"
+checked: text
+checked_against: "the arXiv text (v2), its abstract and section 4.3, Eq. (4); the published version not compared"
+measured: "the same delay of the burst after the merger, (+1.74 ± 0.05) s, set against the Shapiro delay through the Milky Way's potential outside a sphere of 100 kpc"
+chain:
+  - link: "the burst's onset and the detectors' timing"
+    type: apparatus
+  - link: "the Milky Way outside 100 kpc as a point mass of 2.5 × 10¹¹ solar masses, the 95% lower bound the source cites"
+    type: apparatus
+  - link: "the merger time from general relativity's templates, and the emission delays of Eq. (1)"
+    type: interpreted
+    model: "general relativity's waveform templates"
+    sanctioned: stepping stone
+    moves_verdict: false
+    why: "as for the speed: the delays assumed bracket the one measured, so a difference of zero lies within the window whatever the template assigns"
+  - link: "the delay through a potential, parametrized as (1 + γ)/c³ times the potential's integral along the path, for each messenger"
+    type: interpreted
+    model: "the parametrized Shapiro delay"
+    sanctioned: coincides
+    why: "the filtered system's waves have light's cone on its metric (their index on the exponential metric equals light's, computed); the field equations' waves move at light speed on the metric by premise; so in both the waves take light's delay"
+forms:
+  - id: window
+    label: "Eq. (4): −2.6 × 10⁻⁷ to 1.2 × 10⁻⁶"
+    where: "section 4.3, Eq. (4)"
+    lower: -2.6e-7
+    upper: 1.2e-6
+    confidence: null
+notes: "Filed beside the speed: the same source bounds the waves' Shapiro delay against light's, which the filtered system's computed cone and the field equations' premise both meet. The paper cites no figure."

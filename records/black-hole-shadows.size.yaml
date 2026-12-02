@@ -1,0 +1,369 @@
+# Shadow sizes against independent masses: the EHT's Sgr A* and M87*, the shadow's fractional size over Schwarzschild's.
+kind: measurement
+role: tests
+quantity: "δ, the shadow's diameter over Schwarzschild's at the mass measured independently, less one"
+unit: "1"
+source: "Event Horizon Telescope Collaboration 2022, Astrophys. J. Lett. 930:L17 (Sgr A*, paper VI); Event Horizon Telescope Collaboration 2019, Astrophys. J. Lett. 875:L6 (M87*, paper VI)"
+identifier: "Sgr A* paper VI, arXiv:2311.09484v1; M87* paper VI, arXiv:1906.11243v1"
+checked: text
+checked_against: "the arXiv texts: Sgr A* paper VI's abstract, section 2 (the priors on θg from the Keck and VLTI orbits of S0-2), section 3 (δ ≡ d_sh/d_sh,Sch − 1, d_sh,Sch = 6√3 θg) and Table 2 (means and 68th-percentile credible levels); M87* paper VI's abstract and section 1 (the stellar- and gas-dynamical masses at 17.9 Mpc); Psaltis and others 2020 (arXiv:2010.01055v1) on the stellar-dynamical comparison; the published versions not compared"
+measured: "the 1.3 mm visibilities' amplitudes and closure phases across the array, April 2017, fitted by images and ring models for the ring's diameter"
+chain:
+  - link: "the visibilities' calibration and the image reconstructions or geometric ring models (four algorithms for Sgr A*, crescent models for M87*)"
+    type: apparatus
+  - link: "Sgr A*'s mass over its distance, θg, from the orbit of S0-2 fitted by the Keck and the VLTI teams, Keplerian with the first relativistic corrections (VLTI 5.125 ± 0.009 ± 0.020 μas, Keck 4.92 ± 0.03 ± 0.01 μas)"
+    type: interpreted
+    model: "the first post-Newtonian orbit of a star"
+    sanctioned: coincides
+    why: "a star's orbit at its distance from Sgr A* is weak-field, where both systems' first post-Newtonian parameters are general relativity's"
+  - link: "M87*'s mass from stellar dynamics (Gebhardt and others 2011) or gas dynamics (Walsh and others 2013), each with its own dynamical model, both at 17.9 Mpc"
+    type: interpreted
+    model: "Newtonian dynamical models of the stars or the gas, with their dark halo"
+    sanctioned: coincides
+    why: "at the stars' and the gas's distances the field is Newtonian, which both systems reproduce; the halo and the orbits' distribution are models of the galaxy, the same under every reading"
+forms:
+  - id: sgra-eht-imaging-vlti-grmhd
+    label: "Sgr A*, eht-imaging, the VLTI prior, the GRMHD calibration: -0.08 (+0.09, −0.09)"
+    where: "Sgr A* paper VI, Table 2, eht-imaging, VLTI, GRMHD"
+    value: -0.08
+    uncertainty: [0.09, 0.09]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-eht-imaging-vlti-analytic-kerr
+    label: "Sgr A*, eht-imaging, the VLTI prior, the analytic Kerr calibration: -0.05 (+0.09, −0.11)"
+    where: "Sgr A* paper VI, Table 2, eht-imaging, VLTI, analytic Kerr"
+    value: -0.05
+    uncertainty: [0.11, 0.09]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-eht-imaging-vlti-analytic-non-kerr
+    label: "Sgr A*, eht-imaging, the VLTI prior, the analytic non-Kerr calibration: -0.07 (+0.10, −0.09)"
+    where: "Sgr A* paper VI, Table 2, eht-imaging, VLTI, analytic non-Kerr"
+    value: -0.07
+    uncertainty: [0.09, 0.1]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-eht-imaging-keck-grmhd
+    label: "Sgr A*, eht-imaging, the Keck prior, the GRMHD calibration: -0.04 (+0.09, −0.10)"
+    where: "Sgr A* paper VI, Table 2, eht-imaging, Keck, GRMHD"
+    value: -0.04
+    uncertainty: [0.1, 0.09]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-eht-imaging-keck-analytic-kerr
+    label: "Sgr A*, eht-imaging, the Keck prior, the analytic Kerr calibration: -0.02 (+0.11, −0.11)"
+    where: "Sgr A* paper VI, Table 2, eht-imaging, Keck, analytic Kerr"
+    value: -0.02
+    uncertainty: [0.11, 0.11]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-eht-imaging-keck-analytic-non-kerr
+    label: "Sgr A*, eht-imaging, the Keck prior, the analytic non-Kerr calibration: -0.02 (+0.10, −0.09)"
+    where: "Sgr A* paper VI, Table 2, eht-imaging, Keck, analytic non-Kerr"
+    value: -0.02
+    uncertainty: [0.09, 0.1]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-smili-vlti-grmhd
+    label: "Sgr A*, SMILI, the VLTI prior, the GRMHD calibration: -0.10 (+0.12, −0.10)"
+    where: "Sgr A* paper VI, Table 2, SMILI, VLTI, GRMHD"
+    value: -0.1
+    uncertainty: [0.1, 0.12]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-smili-vlti-analytic-kerr
+    label: "Sgr A*, SMILI, the VLTI prior, the analytic Kerr calibration: -0.08 (+0.13, −0.11)"
+    where: "Sgr A* paper VI, Table 2, SMILI, VLTI, analytic Kerr"
+    value: -0.08
+    uncertainty: [0.11, 0.13]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-smili-vlti-analytic-non-kerr
+    label: "Sgr A*, SMILI, the VLTI prior, the analytic non-Kerr calibration: -0.08 (+0.12, −0.10)"
+    where: "Sgr A* paper VI, Table 2, SMILI, VLTI, analytic non-Kerr"
+    value: -0.08
+    uncertainty: [0.1, 0.12]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-smili-keck-grmhd
+    label: "Sgr A*, SMILI, the Keck prior, the GRMHD calibration: -0.06 (+0.13, −0.10)"
+    where: "Sgr A* paper VI, Table 2, SMILI, Keck, GRMHD"
+    value: -0.06
+    uncertainty: [0.1, 0.13]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-smili-keck-analytic-kerr
+    label: "Sgr A*, SMILI, the Keck prior, the analytic Kerr calibration: -0.04 (+0.13, −0.11)"
+    where: "Sgr A* paper VI, Table 2, SMILI, Keck, analytic Kerr"
+    value: -0.04
+    uncertainty: [0.11, 0.13]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-smili-keck-analytic-non-kerr
+    label: "Sgr A*, SMILI, the Keck prior, the analytic non-Kerr calibration: -0.04 (+0.13, −0.10)"
+    where: "Sgr A* paper VI, Table 2, SMILI, Keck, analytic non-Kerr"
+    value: -0.04
+    uncertainty: [0.1, 0.13]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-difmap-vlti-grmhd
+    label: "Sgr A*, DIFMAP, the VLTI prior, the GRMHD calibration: -0.12 (+0.10, −0.08)"
+    where: "Sgr A* paper VI, Table 2, DIFMAP, VLTI, GRMHD"
+    value: -0.12
+    uncertainty: [0.08, 0.1]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-difmap-vlti-analytic-kerr
+    label: "Sgr A*, DIFMAP, the VLTI prior, the analytic Kerr calibration: -0.10 (+0.09, −0.10)"
+    where: "Sgr A* paper VI, Table 2, DIFMAP, VLTI, analytic Kerr"
+    value: -0.1
+    uncertainty: [0.1, 0.09]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-difmap-vlti-analytic-non-kerr
+    label: "Sgr A*, DIFMAP, the VLTI prior, the analytic non-Kerr calibration: -0.10 (+0.09, −0.09)"
+    where: "Sgr A* paper VI, Table 2, DIFMAP, VLTI, analytic non-Kerr"
+    value: -0.1
+    uncertainty: [0.09, 0.09]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-difmap-keck-grmhd
+    label: "Sgr A*, DIFMAP, the Keck prior, the GRMHD calibration: -0.08 (+0.09, −0.09)"
+    where: "Sgr A* paper VI, Table 2, DIFMAP, Keck, GRMHD"
+    value: -0.08
+    uncertainty: [0.09, 0.09]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-difmap-keck-analytic-kerr
+    label: "Sgr A*, DIFMAP, the Keck prior, the analytic Kerr calibration: -0.07 (+0.10, −0.11)"
+    where: "Sgr A* paper VI, Table 2, DIFMAP, Keck, analytic Kerr"
+    value: -0.07
+    uncertainty: [0.11, 0.1]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-difmap-keck-analytic-non-kerr
+    label: "Sgr A*, DIFMAP, the Keck prior, the analytic non-Kerr calibration: -0.07 (+0.09, −0.09)"
+    where: "Sgr A* paper VI, Table 2, DIFMAP, Keck, analytic non-Kerr"
+    value: -0.07
+    uncertainty: [0.09, 0.09]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-mg-ring-vlti-grmhd
+    label: "Sgr A*, mG-ring, the VLTI prior, the GRMHD calibration: -0.17 (+0.11, −0.10)"
+    where: "Sgr A* paper VI, Table 2, mG-ring, VLTI, GRMHD"
+    value: -0.17
+    uncertainty: [0.1, 0.11]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-mg-ring-vlti-analytic-kerr
+    label: "Sgr A*, mG-ring, the VLTI prior, the analytic Kerr calibration: -0.14 (+0.10, −0.13)"
+    where: "Sgr A* paper VI, Table 2, mG-ring, VLTI, analytic Kerr"
+    value: -0.14
+    uncertainty: [0.13, 0.1]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-mg-ring-vlti-analytic-non-kerr
+    label: "Sgr A*, mG-ring, the VLTI prior, the analytic non-Kerr calibration: -0.17 (+0.13, −0.09)"
+    where: "Sgr A* paper VI, Table 2, mG-ring, VLTI, analytic non-Kerr"
+    value: -0.17
+    uncertainty: [0.09, 0.13]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-mg-ring-keck-grmhd
+    label: "Sgr A*, mG-ring, the Keck prior, the GRMHD calibration: -0.13 (+0.11, −0.11)"
+    where: "Sgr A* paper VI, Table 2, mG-ring, Keck, GRMHD"
+    value: -0.13
+    uncertainty: [0.11, 0.11]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's simulated images (GRMHD), not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-mg-ring-keck-analytic-kerr
+    label: "Sgr A*, mG-ring, the Keck prior, the analytic Kerr calibration: -0.12 (+0.11, −0.11)"
+    where: "Sgr A* paper VI, Table 2, mG-ring, Keck, analytic Kerr"
+    value: -0.12
+    uncertainty: [0.11, 0.11]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from Kerr's analytic images"
+        type: interpreted
+        model: "Kerr's analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: sgra-mg-ring-keck-analytic-non-kerr
+    label: "Sgr A*, mG-ring, the Keck prior, the analytic non-Kerr calibration: -0.12 (+0.10, −0.11)"
+    where: "Sgr A* paper VI, Table 2, mG-ring, Keck, analytic non-Kerr"
+    value: -0.12
+    uncertainty: [0.11, 0.1]
+    chain:
+      - link: "the ring's diameter turned into the shadow's by a calibration factor read from non-Kerr metrics' analytic images"
+        type: interpreted
+        model: "non-Kerr metrics' analytic images"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from non-Kerr metrics' analytic images, not from the systems' own metric, whose images beyond eikonal order are held open; it sets the shadow inferred from the ring"
+  - id: m87-stellar
+    label: "M87*, the EHT mass at 16.8 Mpc against the stellar-dynamical mass rescaled to it"
+    where: "M87* paper VI, abstract (M = 6.5 ± 0.2 stat ± 0.7 sys × 10⁹ solar masses at 16.8 Mpc) and section 1 (Gebhardt and others 2011, (6.6 ± 0.4) × 10⁹ at 17.9 Mpc)"
+    derive: ratio-minus-one
+    components:
+      numerator: {value: 6.5, uncertainties: [0.2, 0.7]}
+      denominator: {value: 6.6, uncertainty: 0.4}
+      scale: [16.8, 17.9]
+    chain:
+      - link: "the crescent's diameter turned into the gravitational radius by calibration factors read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's images, not from the systems' own metric; it sets the gravitational radius inferred from the ring"
+  - id: m87-gas
+    label: "M87*, the EHT mass at 16.8 Mpc against the gas-dynamical mass rescaled to it"
+    where: "M87* paper VI, abstract and section 1 (Walsh and others 2013, (3.5 +0.9 −0.7) × 10⁹ at 17.9 Mpc)"
+    derive: ratio-minus-one
+    components:
+      numerator: {value: 6.5, uncertainties: [0.2, 0.7]}
+      denominator: {value: 3.5, uncertainty: [0.7, 0.9]}
+      scale: [16.8, 17.9]
+    chain:
+      - link: "the crescent's diameter turned into the gravitational radius by calibration factors read from Kerr's simulated images (GRMHD)"
+        type: interpreted
+        model: "Kerr's simulated images (GRMHD)"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered, field]
+        why: "the calibration is read from Kerr's images, not from the systems' own metric; it sets the gravitational radius inferred from the ring"
+notes: "Sgr A*'s deviations are stated in Table 2 for four algorithms, two priors on θg and three calibrations, each carried; the paper cites no figure. M87*'s deviation is derived here from paper VI's stated masses at a common distance (the dynamical masses scale with the distance assumed), the EHT mass's statistical and systematic errors in quadrature; Psaltis and others 2020 state the stellar-dynamical comparison consistent to within about 17% at the 68th percentile, and set the gas-dynamical mass aside, as M87* paper VI's sources also disagree. The ring-to-shadow calibration is a stepping stone for both systems; general relativity's reading is under its own Kerr calibration."

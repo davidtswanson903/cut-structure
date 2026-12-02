@@ -1,0 +1,14 @@
+# Clocks compared at different depths, at the redshift's second order: no measurement yet.
+kind: absent
+role: bounds
+quantity: "the U² term of a clock's rate at depth U, the redshift's second order"
+unit: "1"
+source: "none found"
+identifier: "none"
+checked: text
+checked_against: "Will 2014's redshift tests (section 2.1.3, tests of local position invariance) and constancy section (4.3.3), which state first-order tests only; the arXiv listing searched by abstract"
+searched:
+  - "Will 2014, Living Rev. Relativ. 17:4 (arXiv:1403.7377v1): the gravitational-redshift tests, each of the first order in the potential"
+  - "arXiv, abstracts naming a second-order gravitational redshift with clocks: proposals and formulations (ACES's links, dual one-way Doppler cancellation), no measurement"
+  - "arXiv, abstracts naming a post-post-Newtonian redshift with clocks, or a second-order redshift near the Sun: none"
+notes: "No clock comparison has reached the second order in the potential. None is owed."

@@ -1,0 +1,75 @@
+# Mercury's perihelion from MESSENGER ranging: beta, the post-Newtonian parameter of the field's nonlinearity.
+kind: measurement
+role: tests
+quantity: "β − 1, the post-Newtonian parameter of the field's nonlinearity, less one"
+unit: "1"
+source: "Park and others 2017, Astron. J. 153:121"
+identifier: "doi:10.3847/1538-3881/aa5be2; no arXiv version"
+checked: text
+checked_against: "the article's text from the publisher (The Astronomical Journal 153:121, 7 pp., 2017 March; Park, Folkner, Konopliv, Williams, Smith, Zuber; published 2017 February 21), its abstract and Table 1; the metadata from Crossref"
+measured: "radiometric ranges from the Deep Space Network to the MESSENGER spacecraft in orbit about Mercury, 2011 March to 2014 August, carried to Mercury's centre of mass (the post-fit range residuals about 0.8 m one way)"
+chain:
+  - link: "the spacecraft's orbit about Mercury from its Doppler data, with a 70th-degree gravity field, carrying the ranges to Mercury's centre"
+    type: apparatus
+  - link: "the calibration of each tracking pass's signal path, the solar plasma excluded where the Earth–Sun–Mercury angle exceeds 120°"
+    type: apparatus
+  - link: "the planetary ephemeris integrated with the parametrized post-Newtonian equations of motion, the Lense–Thirring effect included, β and the Sun's J2 estimated"
+    type: interpreted
+    model: "the parametrized post-Newtonian equations of motion"
+    sanctioned: coincides
+    why: "both systems' metrics are written in the parametrized post-Newtonian form, with γ, β and the preferred-frame parameters computed for each; their vector parts give the Lense–Thirring term with γ = 1 and α1 = 0, as general relativity's does"
+  - link: "γ held at the Cassini value with its uncertainty considered, and the Sun's angular momentum at the helioseismic value"
+    type: interpreted
+    model: "the Cassini γ and the Sun's interior"
+    sanctioned: coincides
+    why: "γ = 1 in both systems, at one level as at the fixed point; the Sun's angular momentum is a measurement of the Sun, the same under every reading"
+forms:
+  - id: abstract
+    label: "the abstract: (−2.7 ± 3.9) × 10⁻⁵"
+    where: "abstract"
+    value: -2.7e-5
+    uncertainty: 3.9e-5
+    cited: true
+  - id: total
+    label: "Table 1, the total: (−2.6 ± 3.9) × 10⁻⁵"
+    where: "Table 1, the row Total"
+    value: -2.6e-5
+    uncertainty: 3.9e-5
+  - id: subset-1
+    label: "Table 1, subset 1, 2011 March to 2012 September: (−2.8 ± 4.0) × 10⁻⁵"
+    where: "Table 1, the row Subset 1; section 3 gives its span"
+    value: -2.8e-5
+    uncertainty: 4.0e-5
+  - id: subset-2
+    label: "Table 1, subset 2, 2012 September to 2014 August: (−3.2 ± 4.0) × 10⁻⁵"
+    where: "Table 1, the row Subset 2; section 3 gives its span"
+    value: -3.2e-5
+    uncertainty: 4.0e-5
+  - id: genova
+    label: "another source, Genova and others 2018, with the Nordtvedt relation: (−1.6 ± 1.8) × 10⁻⁵"
+    where: "abstract; Table 2, −1.625 with the formal uncertainty 1.8 and a sensitivity to the planets' ephemerides of 1.57 (× 10⁻⁵)"
+    source: "Genova and others 2018, Nat. Commun. 9:289"
+    identifier: "doi:10.1038/s41467-017-02558-1; read from the publisher's open-access text"
+    value: -1.6e-5
+    uncertainty: 1.8e-5
+    chain:
+      - link: "β estimated with the Nordtvedt relation η = 4β − γ − 3 assumed, as a metric theory requires"
+        type: interpreted
+        model: "the Nordtvedt relation of the parametrized post-Newtonian framework"
+        sanctioned: coincides
+        why: "both systems are metric theories whose parametrized post-Newtonian parameters are computed; with their γ = β = 1 and vanishing preferred-frame parameters the relation gives η = 0 for each"
+  - id: genova-unconstrained
+    label: "another source, Genova and others 2018, unconstrained: (−1.43 ± 1.47) × 10⁻⁴"
+    where: "Results, the unconstrained solution, with a near-unity β–J2 correlation"
+    source: "Genova and others 2018, Nat. Commun. 9:289"
+    identifier: "doi:10.1038/s41467-017-02558-1; read from the publisher's open-access text"
+    value: -1.43e-4
+    uncertainty: 1.47e-4
+  - id: lunar
+    label: "another source, lunar laser ranging, Biskupek, Müller and Torre 2021: (6.2 ± 7.2) × 10⁻⁵"
+    where: "Table 1, the current analysis"
+    source: "Biskupek, Müller and Torre 2021, Universe 7:34"
+    identifier: "doi:10.3390/universe7020034; arXiv:2012.12032v1"
+    value: 6.2e-5
+    uncertainty: 7.2e-5
+notes: "Park and others' abstract and their Table 1's total differ by 0.1 × 10⁻⁵ in the value; the paper cites the abstract's. Park and others also state a hypothetical solution with γ = β = 1 held, which gives no β. Genova and others' and the lunar ranging's are other sources' values of the same parameter, carried as further forms. The uncertainties are read as one standard error, as each source states its estimates' errors."

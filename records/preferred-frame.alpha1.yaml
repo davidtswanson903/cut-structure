@@ -1,0 +1,62 @@
+# The preferred-frame parameter alpha1, bounded by lunar ranging and by a pulsar's orbit.
+kind: bound
+role: tests
+quantity: "α1, the post-Newtonian preferred-frame parameter of orbital polarization"
+unit: "1"
+source: "Will 2014, Living Rev. Relativ. 17:4, with the pulsar source it cites"
+identifier: "doi:10.12942/lrr-2014-4; arXiv:1403.7377v1 (the only version)"
+checked: text
+checked_against: "Will 2014's text, Table 4 and section 4.3.2 (arXiv:1403.7377v1; the metadata, Living Rev. Relativ. 17, 4, 2014, from Crossref); Shao and Wex 2012's text (arXiv:1209.4503v1, Class. Quantum Grav. 29, 215018)"
+measured: "lunar laser ranges to the Moon's reflectors; and the timing of PSR J1738+0333, a pulsar with a white-dwarf companion, its orbit's eccentricity followed over the periastron's precession"
+chain:
+  - link: "the ranges and the pulse arrival times, with the Earth's, the Moon's and the binary's orbits fitted"
+    type: apparatus
+  - link: "the orbit's polarization by a motion against a preferred frame, in the parametrized post-Newtonian equations, the frame taken as the cosmic microwave background's"
+    type: interpreted
+    model: "the parametrized post-Newtonian preferred-frame terms"
+    sanctioned: coincides
+    why: "both systems' α1 to α3 are computed from a moving point mass read through the same parametrized metric's slicing-invariant combinations"
+forms:
+  - id: will-lunar
+    label: "Will 2014, Table 4, lunar laser ranging: |α1| below 10⁻⁴"
+    where: "Table 4, α1, lunar laser ranging; the table states no confidence"
+    limit: 1.0e-4
+    confidence: null
+  - id: will-pulsar
+    label: "Will 2014, Table 4, PSR J1738+0333: |α1| below 7 × 10⁻⁵"
+    where: "Table 4, α1, PSR J1738+0333; the table states no confidence"
+    limit: 7.0e-5
+    confidence: null
+    chain:
+      - link: "a bound on the pulsar's strong-field α̂1 read as one on α1"
+        type: interpreted
+        model: "the strong-field α̂1 read as the weak-field α1"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered]
+        why: "Will reads the pulsar bounds as bounds on the standard parameters (section 4.3.2); the filtered system's α1 is computed for a weakly gravitating point mass and its α̂1 for a neutron star is not, while the field equations read every moving content as its rest field boosted, so no preferred frame enters at any field strength"
+  - id: shao-wex
+    label: "Shao and Wex 2012, PSR J1738+0333, the cosmic background's frame: α̂1 = −0.4 (+3.7, −3.1) × 10⁻⁵ at 95%"
+    where: "abstract; section 4, the most conservative limit"
+    source: "Shao and Wex 2012, Class. Quantum Grav. 29:215018"
+    identifier: "doi:10.1088/0264-9381/29/21/215018; arXiv:1209.4503v1"
+    value: -0.4e-5
+    interval: [3.1e-5, 3.7e-5]
+    confidence: 0.95
+    chain:
+      - link: "a bound on the pulsar's strong-field α̂1 read as one on α1"
+        type: interpreted
+        model: "the strong-field α̂1 read as the weak-field α1"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered]
+        why: "the filtered system's α̂1 for a neutron star is not computed; the field equations' boosted rest field holds at any field strength"
+  - id: lunar-quoted
+    label: "lunar laser ranging as Shao and Wex 2012 quote it: α1 = (−0.7 ± 1.8) × 10⁻⁴ at 95%"
+    where: "Shao and Wex 2012, section 1 and their Eq. (1), quoting their reference 39"
+    source: "Shao and Wex 2012, Class. Quantum Grav. 29:215018, quoting a lunar-ranging analysis"
+    identifier: "arXiv:1209.4503v1 (secondary for the lunar analysis)"
+    value: -0.7e-4
+    interval: [1.8e-4, 1.8e-4]
+    confidence: 0.95
+notes: "Shao and Wex 2012 also state limits with the Galaxy or the local Galactic rotation taken as the preferred frame (their Table 2); the cosmic background's frame is the one Will 2014 and the abstract use. Will's Table 4 lists 7 × 10⁻⁵ for PSR J1738+0333, where the source's own 95% interval reaches −3.5 × 10⁻⁵ and +3.3 × 10⁻⁵; both are carried."

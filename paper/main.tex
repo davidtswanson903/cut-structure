@@ -1,0 +1,108 @@
+% paper/main.tex, the manuscript's root: the title page, the parts in order, the declarations and the references
+
+% The class is Springer Nature's journal article template, version 3.1 (December 2024), not in this
+% deposit: its licence lets it travel only with the LaTeX base system. Get sn-jnl.cls and
+% sn-mathphys-num.bst from the template package on Springer Nature's LaTeX author support page,
+% https://www.springernature.com/gp/authors/campaigns/latex-author-support, and put both beside this file.
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+% The packages the class lists (its user manual, section 2) that the paper uses, and nothing it does not need.
+\usepackage{graphicx}%
+\usepackage{amsmath,amssymb,amsfonts}%
+\usepackage[title]{appendix}%
+\usepackage{xcolor}%
+\usepackage{textcomp}%
+\usepackage{booktabs}%
+\usepackage{array}%
+% Latin Modern in the T1 encoding: every glyph a Type 1 outline, the text companion's § among them (Computer Modern's
+% companion font is bitmaps only where cm-super is not installed), and accented letters whole, so the PDF's text reads
+% back as printed.
+\usepackage[T1]{fontenc}%
+\usepackage{lmodern}%
+% Every number the paper prints is \val{key}, defined in numbers.tex, which compute/ writes (make numbers).
+\input{numbers}
+% A claim tag names the keys, as BLUEPRINT.pdf lists them, of the claims behind a sentence; it prints nothing.
+\newcommand{\claim}[1]{}
+% Marks for what is still to be supplied, printed so they cannot be missed, and refused at release: a sentence a
+% result departs from, flagged with its item; a mark for material still to come; a placeholder for words still to be
+% written.
+\newcommand{\flagged}[1]{\textcolor{red}{\textbf{[departs: item~#1]}}}
+\newcommand{\awaits}[1]{\textcolor{red}{\textbf{[awaits: #1]}}}
+\newcommand{\placeholder}[1]{\textcolor{red}{\textbf{[#1]}}}
+% Declared words (the declarations, the statement on instruments and authorship): printed as written, and read by the
+% numbers rule as declared, never as numbers the paper computes.
+\newcommand{\declared}[1]{#1}
+% Upright e (Euler's number) and d (a differential), the journal's style, each by one macro.
+\newcommand{\eu}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+% The ORCID identifier, printed with its link.
+\newcommand{\orcidline}[1]{ORCID \href{https://orcid.org/#1}{#1}}
+% Statements in the manuscript's own form: a bold head with the statement's name, and roman text.
+\theoremstyle{thmstylethree}%
+\newtheorem{definition}{Definition}%
+\newtheorem{lemma}{Lemma}%
+\newtheorem{theorem}{Theorem}%
+\newtheorem{corollary}{Corollary}%
+% Figures and tables in the appendices are numbered on from the main text's (the journal's guidelines), where the
+% class would number them A1, A2.
+\newcounter{mainfigures}%
+\newcounter{maintables}%
+\newcommand{\numberfloatson}{%
+  \setcounter{figure}{\value{mainfigures}}\setcounter{table}{\value{maintables}}%
+  \renewcommand{\thefigure}{\arabic{figure}}\renewcommand{\thetable}{\arabic{table}}}
+\newcommand{\keepfloatcounts}{\setcounter{mainfigures}{\value{figure}}\setcounter{maintables}{\value{table}}}
+\raggedbottom
+\begin{document}
+
+\title{Global constraints, local readings: where physical formalisms are stretched, replaced, or silent}
+
+\author{\fnm{David T.} \sur{Swanson}}
+
+\abstract{Physical theories state some content globally, as constraints on a whole, and some locally, as readings: what a formalism returns on a slice, in a region or at a scale. The field already draws the distinction, as general relativity's constraints against its evolution equations and Gauss's law in integral against differential form. I make it relative to a formalism's cut structure, the slices and regions its finite reach admits and the scales its refinement relation connects, and sort constraints on two axes, each with its test. With these I locate three sites where representational choices become empirical: where that structure is stretched toward breakdown, replaced by another, or silent about where its objects begin. Three familiar difficulties fall at those sites: strong-field puzzles, quantization's ambiguities and the inference from a dynamical residue to unseen content. Two share one cause, cosmology's averaging problem: Einstein's equations do not fix the description beneath a scale. The localization constrains what measurement can find: reading-equivalent ontologies part only where a representation is under stress. Against the premise that refinement ends at a bottom scale, an option for laws as constraints, a substrate at no scale, is exhibited in a formalism and priced. The result is a method for any formalism: four disclosures about its cut structure and three places to look when a problem resists. Two constraint systems serve the argument as exhibits and are offered in their own right, as formalizations meeting their kind's requirements where checked, by computation, and incomplete beyond them.}
+
+\keywords{General relativity, Constraints, Laws of nature, Problem of time, Quantization, Averaging problem}
+
+\maketitle
+
+% The ORCID identifier, on the title page, where the journal also places any
+% acknowledgements: the class's front matter fills the first page, so they follow it directly.
+\noindent\orcidline{0009-0003-0580-6476}
+
+\input{introduction}
+\input{gallery}
+\input{cut-structure}
+\input{theorem}
+\input{join}
+\input{stress-sites}
+\input{option}
+\input{demonstrations}
+\input{objections}
+\input{disclosures}
+\input{conclusions}
+\keepfloatcounts
+\begin{appendices}
+\numberfloatson
+\input{appendix-proofs}
+\input{appendix-quantized-steps}
+\input{appendix-static-whole}
+\end{appendices}
+
+\clearpage
+\backmatter
+
+\section*{Statements and Declarations}
+
+\bmhead{Funding}
+\declared{No funding was received for this work.}
+
+\bmhead{Competing interests}
+\declared{There are no competing interests to declare.}
+
+\bmhead{Data and code availability}
+\declared{The paper's repository, \url{https://github.com/davidtswanson903/cut-structure}, archived at \url{https://doi.org/10.5281/zenodo.24738826}, holds the computations that generate every number, table and figure, the records they are set against, and the Lean proofs of the results proved.}
+
+\bmhead{Author contributions}
+\declared{D. T. Swanson is the sole author. He chose the work's aims, composed its argument, decided what was to be checked and checked it, approved the final version, and is accountable for all of its content. AI tools were used at most steps as instruments and are not authors; their use is described in the statement on instruments and authorship.}
+
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,40 @@
+# The inverse square at short range: a torsion balance's limit on a departure of unit strength.
+kind: bound
+role: tests
+quantity: "the range above which a Yukawa departure of gravitational strength (|α| = 1) from the inverse square is excluded"
+unit: "m"
+source: "Lee and others 2020, Phys. Rev. Lett. 124:101101"
+identifier: "doi:10.1103/PhysRevLett.124.101101; arXiv:2002.11761v1 (the only version)"
+checked: text
+checked_against: "the arXiv text: its abstract, the test bodies' description, Figs. 1 and 2, and the closing paragraph; the published version not compared"
+measured: "the 18ω and 120ω torques on a stationary torsion-balance detector from a rotating attractor, at detector–attractor separations from 52 μm to 3.0 mm, their scale calibrated by three 1.137 kg spheres acting on three 0.4816 g spheres"
+geometry:
+  closest_separation_m: 5.2e-5
+  largest_separation_m: 3.0e-3
+  test_body_diameter_m: 0.055
+  detector_thickness_m: 5.4e-5
+  attractor_thickness_m: 9.9e-5
+  earlier_test_body_mass_kg: 2.0e-4
+  stated: "platinum test bodies, the detector 54 μm and the attractor 99 μm thick, 5.5 cm in diameter with a 50%-transparent hole pattern 52 mm across (the second generation, whose data give the limit); the first generation's tungsten bodies, 50 μm thick, of 200 mg each, whose result the authors did not publish; the masses of the second generation's bodies are not stated"
+chain:
+  - link: "the torques, the separation from capacitance and micrometers, the torque scale from the calibration spheres"
+    type: apparatus
+  - link: "the predicted torques of Newton's attraction between the bodies, by Fourier–Bessel expansion"
+    type: interpreted
+    model: "Newtonian gravity between the test bodies"
+    sanctioned: coincides
+    why: "the departure tested is from the inverse square, which both systems' classical readings keep at laboratory scales"
+  - link: "a departure read in the Yukawa form, V = V_N(1 + α e^(−r/λ)), fitted"
+    type: interpreted
+    model: "the Yukawa form of a departure"
+    sanctioned: stepping stone
+    moves_verdict: false
+    why: "the record states its limit for a Yukawa term; the quantized flow's bend is not of that form. The deposit reads the limit as a tolerance, the fractional departure a unit-strength term at the limit's range gives two point masses at the closest separation, (1 + s/λ)e^(−s/λ); a departure of the pull near total, as the flow's bend is below the exclusion mass, exceeds every tolerance a unit-strength term gives, and a real geometry, where only the facing surfaces are at the closest separation, gives a smaller one, so the reading of the limit cannot move the verdict"
+forms:
+  - id: limit
+    label: "abstract: gravitational-strength Yukawa interactions excluded above 38.6 μm at 95%"
+    where: "abstract; the closing paragraph (λ < 38.6 μm for any gravitational-strength interaction)"
+    lower: 3.86e-5
+    confidence: 0.95
+    cited: true
+notes: "The paper's Table B1 cites this source: no departure of unit strength above 38.6 μm, which the record states. A bound on the range, read here through the tolerance its geometry gives; the reading's value is the departure at the closest separation against that tolerance."

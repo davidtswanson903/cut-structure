@@ -1,0 +1,23 @@
+# A superconducting network's test of real quantum theory: the game's score with a complete Bell-state measurement.
+kind: measurement
+role: tests
+quantity: "the entanglement-swapping game's score"
+unit: "1"
+source: "Chen and others 2022, Phys. Rev. Lett. 128:040403"
+identifier: "doi:10.1103/PhysRevLett.128.040403; arXiv:2103.08123v3"
+checked: text
+checked_against: "the arXiv text (v3): its abstract, Fig. 4 and its caption (the score 8.09(1) with one standard deviation, the real bound 7.66, complex quantum theory's 8.49); the published version not compared"
+measured: "the joint outcome distributions of a superconducting processor's qubits in the entanglement-swapping game, at a state fidelity of 0.952(1)"
+chain:
+  - link: "the qubits' gates and readout, the state's fidelity"
+    type: apparatus
+  - link: "the two pairs prepared as independent sources on one processor; the real-number bound holds only for independent sources"
+    type: apparatus
+forms:
+  - id: chen
+    label: "the score 8.09 ± 0.01, against the real bound 7.66 and complex quantum theory's 8.49"
+    where: "abstract; Fig. 4(b) and its caption (43 standard deviations above the real bound)"
+    value: 8.09
+    uncertainty: 0.01
+    real_bound: 7.66
+notes: "The real bound is the source's, as for the witness. The deposit computes the score under one quarter turn for the whole, 6√2, complex quantum theory's, and under a turn per source, 4√2, at these settings. A score below 6√2 is the source's conditions, its state's fidelity. The paper cites no figure."

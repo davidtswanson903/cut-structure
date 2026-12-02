@@ -1,0 +1,27 @@
+# The Shapiro delay to Cassini: gamma, the post-Newtonian parameter light's delay and bending carry.
+kind: measurement
+role: tests
+quantity: "γ − 1, the post-Newtonian parameter of light's delay and bending, less one"
+unit: "1"
+source: "Bertotti, Iess and Tortora 2003, Nature 425:374"
+identifier: "doi:10.1038/nature01997; no arXiv version"
+checked: abstract
+checked_against: "the abstract on the publisher's page; the metadata (Nature 425, 374–376, September 2003; Bertotti, Iess, Tortora) from Crossref; the same value quoted by Will 2014 (arXiv:1403.7377v1, section 4.1.2 and Table 4) and by Abbott and others 2017 (arXiv:1710.05834v2, section 4.3). The text behind the publisher's access was not read."
+measured: "the fractional frequency shift of the two-way radio link to the Cassini spacecraft at X band and Ka band through the 2002 superior conjunction, the signals passing within 1.6 solar radii of the Sun (Will 2014's account)"
+chain:
+  - link: "the two-way Doppler link at two frequencies, which removes most of the solar corona's dispersion"
+    type: apparatus
+  - link: "the spacecraft's orbit and the planets' ephemerides"
+    type: apparatus
+  - link: "the frequency shift read as the derivative of the delay, which is proportional to (1 + γ)/2"
+    type: interpreted
+    model: "the parametrized post-Newtonian delay"
+    sanctioned: coincides
+    why: "both systems' static metrics are written in the parametrized post-Newtonian form, and γ = 1 is computed for each, at one level and at the fixed point alike"
+forms:
+  - id: abstract
+    label: "the abstract: γ = 1 + (2.1 ± 2.3) × 10⁻⁵"
+    where: "abstract"
+    value: 2.1e-5
+    uncertainty: 2.3e-5
+notes: "The abstract does not state the uncertainty's confidence; it is read as one standard error, as Will 2014 lists it (Table 4, the limit 2.3 × 10⁻⁵). The paper cites no figure for γ; it states γ = 1 for both systems."

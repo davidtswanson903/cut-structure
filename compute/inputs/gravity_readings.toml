@@ -1,0 +1,7 @@
+# The settings at which one pair of branches' phase G m^2 tau/(hbar d) is shown: Bose and others' (2017) masses at
+# their closest approach and at their centres held for 2.5 s, a tenth of their mass at the closest approach, and
+# Marletto and Vedral's (2017) estimate of 1e-12 kg held for 1e-6 s at 1e-6 m. The first two cases also set the
+# two-branch geometry of the entangling combination: the closest approach and the centres' separation.
+mass_kg = [1e-14, 1e-14, 1e-15, 1e-12]
+distance_m = [0.0002, 0.00045, 0.0002, 1e-6]
+time_s = [2.5, 2.5, 2.5, 1e-6]

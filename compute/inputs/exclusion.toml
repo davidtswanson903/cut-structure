@@ -1,0 +1,23 @@
+# What the exclusion of the quantization choice reads: the content's mass, whose length hbar/(m c) is the scale the
+# flow (or the regress) is quantized at; and the settings at which a source's inverse square is read.
+
+[proton_mass]
+value = 1.67262192595e-27
+uncertainty = 5.2e-37
+unit = "kg"
+source = "CODATA 2022 recommended values, the proton mass"
+retrieved = "2026-10-17"
+
+# The short-range test's range, closest separation and bodies are its record's, records/inverse-square.short-range.yaml.
+
+# Settings, not measurements: sources a single quantum for every level must leave Newtonian, each kept to its
+# tolerance at its distance (a kilogram at a centimetre, a gram at a millimetre, 90 mg at 4 mm read to ten per cent);
+# and sources from grams to micrograms read at one millimetre.
+[sources]
+mass_kg = [1.0, 1.0e-3, 9.0e-5]
+distance_m = [1.0e-2, 1.0e-3, 4.0e-3]
+tolerance = [1.0e-3, 1.0e-3, 0.1]
+
+[light_sources]
+mass_kg = [1.0e-3, 1.0e-6, 1.0e-9]
+distance_m = 1.0e-3

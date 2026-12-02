@@ -1,0 +1,52 @@
+# Loophole-free and cosmic Bell tests: the CHSH combination S.
+kind: measurement
+role: tests
+quantity: "S, the CHSH combination of the four settings' correlations"
+unit: "1"
+source: "Hensen and others 2015, Nature 526:682; Rauch and others 2018, Phys. Rev. Lett. 121:080403"
+identifier: "doi:10.1038/nature15759, arXiv:1508.05949v1; doi:10.1103/PhysRevLett.121.080403, arXiv:1808.05966v1"
+checked: text
+checked_against: "the arXiv texts: Hensen and others' abstract and the results with Fig. 4 (S, the 245 trials, the conventional and the memory-allowing analyses, the expected S from the state's fidelity); Rauch and others' abstract, Table I, Eqs. (37) and (38) (the coincidence counts), Table IV (S and the visibility) and the freedom-of-choice analysis; the published versions not compared"
+measured: "outcomes ±1 at two stations for settings chosen trial by trial: electron spins in diamond 1.3 km apart, heralded by photons (Hensen); polarization-entangled photons with settings from the colours of quasar photons arriving in real time (Rauch)"
+chain:
+  - link: "the detectors, the readout fidelities, the settings' generators and the stations' timing (locality closed in both; the detection loophole closed by Hensen, fair sampling assumed by Rauch)"
+    type: apparatus
+  - link: "S from the counts, each correlation E = (N++ + N−− − N+− − N−+)/N"
+    type: apparatus
+forms:
+  - id: hensen
+    label: "Hensen and others 2015, the conventional analysis: S = 2.42 ± 0.20 over 245 trials"
+    where: "abstract; the results, the conventional analysis assuming independent trials and Gaussian outcomes"
+    value: 2.42
+    uncertainty: 0.20
+    count: 245
+    independence: "each station's setting from its own fast random-number generator, chosen and read out within the time light takes between the stations 1.3 km apart"
+  - id: hensen-memory
+    label: "Hensen and others 2015, the test allowing memory: p = 0.039 against S ≤ 2"
+    where: "abstract; Fig. 4(b) and Methods, the null-hypothesis test allowing memory and the generators' imperfections"
+    derive: one-sided-p
+    components: {value: 2.42, p: 0.039, bound: 2.0}
+    independence: "as above; the test allows the devices to remember earlier trials"
+  - id: rauch-pair-1
+    label: "Rauch and others 2018, pair 1 (QSO B0350−073, QSO J0831+5245): S from its 17,633 coincidences"
+    where: "Eq. (37), the counts; Table IV gives S = 2.6457"
+    derive: chsh-from-counts
+    components:
+      counts:
+        "11": [145, 956, 1229, 291]
+        "12": [487, 1618, 2417, 370]
+        "21": [440, 1514, 1399, 206]
+        "22": [3229, 418, 593, 2321]
+    independence: "settings from quasar photons emitted 7.78 and 12.21 Gyr ago: a local-realist mechanism must have acted no later than 7.78 Gyr ago, within 4.0% of the space-time volume of the experiment's past light cone; some settings from local light and dark counts, which the source's own significance (9.3 standard deviations) allows to have been exploited"
+  - id: rauch-pair-2
+    label: "Rauch and others 2018, pair 2: S from its 12,420 coincidences"
+    where: "Eq. (38), the counts; Table IV gives S = 2.6281"
+    derive: chsh-from-counts
+    components:
+      counts:
+        "11": [71, 1007, 1102, 168]
+        "12": [654, 1394, 1975, 494]
+        "21": [315, 771, 702, 186]
+        "22": [1975, 108, 165, 1333]
+    independence: "settings from quasar photons, a local-realist mechanism no later than 3.22 Gyr ago; the source's own significance 7.1 standard deviations"
+notes: "Both systems give up the settings' independence of the state through a constraint on the whole: under that premise S reaches 2√2 at an ideal singlet; with settings independent of the state S is at most 2. A measured S below 2√2 is the source's conditions: Hensen and others expect S = 2.30 ± 0.07 from their state's fidelity (0.92 ± 0.03) and readout; Rauch and others state visibilities of 0.935 and 0.929. S's error for the cosmic test is computed from the stated counts by each correlation's binomial variance. The paper cites no figure; general relativity states no correlations of this kind."

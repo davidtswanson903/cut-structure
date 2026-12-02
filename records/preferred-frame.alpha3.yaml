@@ -1,0 +1,45 @@
+# The preferred-frame parameter alpha3, bounded by binary pulsars' accelerations.
+kind: bound
+role: tests
+quantity: "α3, the post-Newtonian parameter of preferred frames and of momentum's conservation"
+unit: "1"
+source: "Will 2014, Living Rev. Relativ. 17:4, with the pulsar sources it cites"
+identifier: "doi:10.12942/lrr-2014-4; arXiv:1403.7377v1 (the only version)"
+checked: text
+checked_against: "Will 2014's text, Table 4 and section 4.3.2 (arXiv:1403.7377v1); Stairs and others 2005's abstract (arXiv:astro-ph/0506188v2, Astrophys. J. 632, 1060); Bell and Damour 1996's abstract (arXiv:gr-qc/9606062v1, Class. Quantum Grav. 13, 3121)"
+measured: "the period derivatives, and the orbits' eccentricities, of wide-orbit binary millisecond pulsars, which a self-acceleration of a rotating body moving against a preferred frame would change"
+chain:
+  - link: "the pulse arrival times and the binaries' orbits"
+    type: apparatus
+  - link: "the self-acceleration of a spinning body moving against a preferred frame, in the parametrized post-Newtonian equations"
+    type: interpreted
+    model: "the parametrized post-Newtonian preferred-frame terms"
+    sanctioned: coincides
+    why: "both systems' α3 is computed from a moving point mass read through the same parametrized metric"
+  - link: "a bound on the pulsars' strong-field α̂3 read as one on α3"
+    type: interpreted
+    model: "the strong-field α̂3 read as the weak-field α3"
+    sanctioned: stepping stone
+    moves_verdict: true
+    readings: [filtered]
+    why: "every form here rests on neutron stars; the filtered system's α̂3 for a neutron star is not computed, while the field equations' boosted rest field holds at any field strength"
+forms:
+  - id: will
+    label: "Will 2014, Table 4, pulsar period derivatives: |α3| below 4 × 10⁻²⁰"
+    where: "Table 4, α3, pulsar Ṗ statistics; the table states no confidence"
+    limit: 4.0e-20
+    confidence: null
+  - id: stairs
+    label: "Stairs and others 2005: |α̂3| below 4.0 × 10⁻²⁰ at 95%"
+    where: "abstract"
+    source: "Stairs and others 2005, Astrophys. J. 632:1060"
+    identifier: "doi:10.1086/432526; arXiv:astro-ph/0506188v2"
+    limit: 4.0e-20
+    confidence: 0.95
+  - id: bell-damour
+    label: "Bell and Damour 1996: |α3| below 2.2 × 10⁻²⁰ at 90%"
+    where: "abstract"
+    source: "Bell and Damour 1996, Class. Quantum Grav. 13:3121"
+    identifier: "doi:10.1088/0264-9381/13/12/003; arXiv:gr-qc/9606062v1"
+    limit: 2.2e-20
+    confidence: 0.90

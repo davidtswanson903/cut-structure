@@ -1,0 +1,406 @@
+# The statements typed on ordering and extent, one row each: the system, the statement, and the discrete form the
+# tests run (a periodic ring of sites, one or two time slices). The typing itself is computed, never entered here. The
+# gallery's cases follow the systems' rows, below.
+#
+# Forms: elliptic (lap u = s at every site), solvability (lap u = c - s solvable for some u, c the same at every site),
+# gauss (div e = q at every site), gauss_integral (the charge of an arc equal to the flux through its two ends),
+# evolution (a field's next slice from its present one, a finite stencil), reading (a reading of a field at a site),
+# elapsed (a reading accumulated from one slice to the next).
+
+[[statement]]
+system = "filtered"
+name = "the depth, as Poisson's equation"
+form = "elliptic"
+[[statement]]
+system = "filtered"
+name = "the depth, solvable on the closed whole"
+form = "solvability"
+[[statement]]
+system = "filtered"
+name = "the vector part, as Poisson's equation"
+form = "elliptic"
+[[statement]]
+system = "filtered"
+name = "the vector part, solvable on the closed whole"
+form = "solvability"
+[[statement]]
+system = "filtered"
+name = "the Gauss constraint, differential"
+form = "gauss"
+[[statement]]
+system = "filtered"
+name = "the Gauss constraint, integral"
+form = "gauss_integral"
+[[statement]]
+system = "filtered"
+name = "the flow"
+form = "evolution"
+[[statement]]
+system = "filtered"
+name = "the waves"
+form = "evolution"
+[[statement]]
+system = "filtered"
+name = "clocks and rulers"
+form = "reading"
+[[statement]]
+system = "filtered"
+name = "a clock's elapsed reading"
+form = "elapsed"
+[[statement]]
+system = "filtered"
+name = "gravity's constraint, either reading (a branch's phase)"
+form = "elapsed"
+[[statement]]
+system = "field"
+name = "the depth, as Poisson's equation"
+form = "elliptic"
+[[statement]]
+system = "field"
+name = "the vector part, as Poisson's equation"
+form = "elliptic"
+[[statement]]
+system = "field"
+name = "the vector part, solvable on the closed whole"
+form = "solvability"
+[[statement]]
+system = "field"
+name = "the constant, fixed on the closed whole"
+form = "solvability"
+[[statement]]
+system = "field"
+name = "the waves"
+form = "evolution"
+[[statement]]
+system = "field"
+name = "clocks and rulers"
+form = "reading"
+[[statement]]
+system = "field"
+name = "a clock's elapsed reading"
+form = "elapsed"
+[[statement]]
+system = "field"
+name = "gravity's constraint, either reading (a branch's phase)"
+form = "elapsed"
+
+# --- The gallery (Table 1 and Table 2): five cases, each a law the field holds stated twice. A case lists the cells
+# Table 1 and Table 2 received, as the paper's hypotheses (each `received_*` cell as received, `expects_split` and
+# each form's `expects` reading them as the tests' outcomes, `expects_speeds` reading the signal speed cell as the
+# speeds of the systems `speeds` names, in units of c; `figure_joins` the pairs of its forms Figure 1 joins, with
+# the identity that joins them); its forms follow as statements of system "gallery",
+# each with its role (global or local, Table 1's two sides, or contrast for a form run only beside them), whether
+# Table 1 names it, the label its cells print, a shorter `figure_label` where Figure 1's panel needs one, and
+# where several share a cell of Figure 1, `figure_order` (lower
+# is drawn lower; zero unless given). The placements, the split and the signal speed are computed,
+# never entered here.
+#
+# Forms beyond the systems' (on a ring of sites unless marked as on the torus, a periodic square of sites):
+#   continuity (a density's change between slices equal to minus its current's divergence), charge (the charge of the
+#   whole slice read as one value), charge_flux_balance (an arc's charge changing between slices by the currents at
+#   its two ends), homogeneous_constraint, homogeneous_integral and homogeneous_evolution (a constraint at every site,
+#   its sum over the slice, and a step between slices, each with the fields equal at every site),
+#   inhomogeneous_integral (the sum without that); and on the torus: hamiltonian_check (the linear Hamiltonian
+#   constraint, the divergence of the metric's flux F_i = d_j h_ij - d_i h equal to the energy density),
+#   hamiltonian_integral (the energy of a strip equal to the flux through its two edges), hamiltonian_solve (the
+#   conformal factor's equation, its solution read as its difference across one link and eliminated elsewhere),
+#   gauss_solve (Gauss's differential form solved for the field's longitudinal part, E = -grad phi, so -lap phi = rho,
+#   its solution read as hamiltonian_solve reads it), momentum_check (the momentum constraint d_j(K_ij - delta_ij K) =
+#   p_i), divergence_free, momentum_with_pressure (a
+#   step of the momentum equation with the pressure's gradient, on a staggered grid), pressure_check (the pressure's
+#   Poisson equation with its source read) and pressure_solve (that equation's solution read as hamiltonian_solve
+#   reads it). The torus is needed where a ring has no such form: in one dimension the linear scalar curvature of a
+#   slice vanishes, and a divergence-free field is constant.
+
+[[case]]
+key = "noether"
+name = "Noether's theorem"
+two_axes_name = "Noether's theorem"
+cite = "noether1918"
+received_global = "a symmetry of the whole action; the charge on a whole slice"
+received_local = "the current's divergence vanishing at every point"
+received_joins = "the divergence theorem over the slice: the charge changes only by flux through its boundary"
+received_parts = "where the current does not fall off at the boundary, so the flux does not vanish"
+received_split = "a point and a whole slice; one instant and the next"
+received_speed = "the theory's own: light speed for relativistic fields, unbounded for Galilean mechanics"
+received_ordering = "the charge decided on one slice; its conservation compares two"
+received_extent = "the current pointwise; the charge whole-cut"
+expects_split = ["extent", "ordering"]
+extent_words = "a point and a whole slice"
+ordering_words = "one instant and the next"
+joins = [["charge_flux_balance", "continuity"]]
+speeds = [["klein_gordon", "for relativistic fields"], ["schrodinger", "for Galilean mechanics"]]
+expects_speeds = [1.0, inf]
+figure_joins = [["the current's divergence", "the charge's change by the flux through its boundary", "divergence theorem"]]
+infinite_word = "unbounded"
+
+[[case]]
+key = "gauss"
+name = "Gauss's law"
+two_axes_name = "Gauss's law"
+cite = "jackson1999"
+received_global = "the flux of E through any closed surface equals the enclosed charge over ε₀"
+received_local = "∇·E = ρ/ε₀ at every point"
+received_joins = "the divergence theorem, on a region with a closed boundary"
+received_parts = "on a surface that is not closed"
+received_split = "a point and a closed region"
+received_speed = "light speed"
+received_ordering = "both forms order-free"
+received_extent = "the differential form pointwise to check and whole-cut to solve; the integral form whole-cut"
+expects_split = ["extent"]
+extent_words = "a point and a closed region"
+ordering_words = "one instant and the next"
+joins = [["gauss_integral", "gauss"]]
+speeds = [["maxwell", ""]]
+expects_speeds = [1.0]
+figure_joins = [["the differential form", "the integral form", "divergence theorem"]]
+
+[[case]]
+key = "general-relativity"
+name = "The constraints of general relativity"
+two_axes_name = "General relativity"
+cite = "adm1962"
+received_global = "the Hamiltonian and momentum constraints, on every slice"
+received_local = "the evolution equations, from one slice to the next with a lapse and a shift"
+received_joins = "the contracted Bianchi identity, which carries the constraints from slice to slice"
+received_parts = "beyond a Cauchy horizon, where data on a slice no longer fix what follows"
+received_split = "one instant and the next"
+received_speed = "light speed, for gravitational waves as for light"
+received_ordering = "the constraints order-free; the evolution ordered, presupposing a foliation"
+received_extent = "the constraints pointwise to check and whole-cut to solve"
+expects_split = ["ordering"]
+extent_words = "a point and a whole slice"
+ordering_words = "one instant and the next"
+joins = [["hamiltonian_integral", "hamiltonian_check"]]
+speeds = [["linearized_einstein", ""]]
+expects_speeds = [1.0]
+figure_joins = [["the Hamiltonian constraint, checked", "the Hamiltonian constraint over a closed piece", "divergence theorem, linearized"], ["the Hamiltonian constraint, checked", "the evolution", "contracted Bianchi identity"]]
+
+[[case]]
+key = "incompressible"
+name = "Incompressible flow"
+two_axes_name = "Incompressible flow"
+cite = "chorin1968"
+received_global = "the pressure, fixed at each instant by the whole velocity field through a Poisson equation"
+received_local = "the momentum equation and ∇·u = 0 at each point"
+received_joins = "the divergence of the momentum equation, which turns the constraint into the pressure's equation"
+received_parts = "where compressibility returns and the pressure travels as sound"
+received_split = "a point and the whole domain; one instant and the next"
+received_speed = "infinite: the incompressible limit sends the sound speed to infinity"
+received_ordering = "the divergence-free condition order-free; the momentum equation ordered"
+received_extent = "the pressure whole-cut, entering the evolution at once"
+expects_split = ["extent", "ordering"]
+extent_words = "a point and the whole domain"
+ordering_words = "one instant and the next"
+joins = []
+speeds = [["incompressible_limit", ""]]
+expects_speeds = [inf]
+figure_joins = [["the pressure, solved", "the momentum equation", "the divergence of the momentum equation"]]
+
+[[case]]
+key = "friedmann"
+name = "The Friedmann constraint"
+two_axes_name = "The Friedmann case"
+cite = "friedmann1922"
+received_global = "the Friedmann equation, on each homogeneous slice"
+received_local = "the acceleration equation, from one slice to the next"
+received_joins = "the continuity equation, with which the acceleration equation integrates to the constraint"
+received_parts = "where homogeneity fails, which is the averaging problem"
+received_split = "one instant and the next; point and whole coincide by homogeneity"
+received_speed = "light speed, with cosmic time supplied by the assumed homogeneity"
+received_ordering = "the constraint order-free; the acceleration equation ordered, in cosmic time"
+received_extent = "pointwise and whole-cut coincide under homogeneity"
+expects_split = ["ordering"]
+extent_words = "a point and a whole slice"
+ordering_words = "one instant and the next"
+coincide_words = "point and whole coincide by homogeneity"
+joins = []
+speeds = [["perturbed_friedmann", ""]]
+expects_speeds = [1.0]
+figure_joins = [["the constraint at each point of a homogeneous slice", "the acceleration equation", "continuity equation"]]
+
+[[statement]]
+system = "gallery"
+case = "noether"
+name = "the current's divergence"
+label = "the current"
+form = "continuity"
+role = "local"
+named = true
+expects = {ordering = "ordered", extent = "pointwise"}
+[[statement]]
+system = "gallery"
+case = "noether"
+name = "the charge on a slice"
+label = "the charge"
+form = "charge"
+role = "global"
+named = true
+expects = {ordering = "order-free", extent = "whole-cut"}
+[[statement]]
+system = "gallery"
+case = "noether"
+name = "the charge's change by the flux through its boundary"
+label = "its conservation"
+form = "charge_flux_balance"
+role = "global"
+named = false
+expects = {ordering = "ordered"}
+[[statement]]
+system = "gallery"
+case = "gauss"
+name = "the differential form"
+label = "the differential form"
+figure_label = "differential form"
+form = "gauss"
+role = "local"
+named = true
+expects = {ordering = "order-free", extent = "pointwise"}
+[[statement]]
+system = "gallery"
+case = "gauss"
+name = "the integral form"
+label = "the integral form"
+form = "gauss_integral"
+role = "global"
+named = true
+expects = {ordering = "order-free", extent = "whole-cut"}
+[[statement]]
+system = "gallery"
+case = "gauss"
+name = "the differential form, solved"
+label = "the differential form solved"
+figure_label = "differential form, solved"
+form = "gauss_solve"
+role = "local"
+named = false
+expects = {ordering = "order-free", extent = "whole-cut"}
+[[statement]]
+system = "gallery"
+case = "general-relativity"
+name = "the Hamiltonian constraint, checked"
+label = "the Hamiltonian constraint checked"
+figure_label = "Hamiltonian, checked"
+form = "hamiltonian_check"
+role = "global"
+named = true
+expects = {ordering = "order-free", extent = "pointwise"}
+[[statement]]
+system = "gallery"
+case = "general-relativity"
+name = "the momentum constraint, checked"
+label = "the momentum constraint checked"
+figure_label = "momentum, checked"
+form = "momentum_check"
+role = "global"
+named = true
+expects = {ordering = "order-free", extent = "pointwise"}
+[[statement]]
+system = "gallery"
+case = "general-relativity"
+name = "the Hamiltonian constraint, solved"
+label = "the constraints solved"
+figure_label = "constraints, solved"
+form = "hamiltonian_solve"
+role = "global"
+named = false
+expects = {ordering = "order-free", extent = "whole-cut"}
+[[statement]]
+system = "gallery"
+case = "general-relativity"
+name = "the Hamiltonian constraint over a closed piece"
+figure_order = -1
+label = "the Hamiltonian constraint over a closed piece"
+figure_label = "over a closed piece"
+form = "hamiltonian_integral"
+role = "global"
+named = false
+expects = {ordering = "order-free"}
+[[statement]]
+system = "gallery"
+case = "general-relativity"
+name = "the evolution"
+label = "the evolution"
+form = "evolution"
+role = "local"
+named = true
+expects = {ordering = "ordered"}
+[[statement]]
+system = "gallery"
+case = "incompressible"
+name = "the divergence-free condition"
+label = "the divergence-free condition"
+figure_label = "divergence-free condition"
+form = "divergence_free"
+role = "local"
+named = true
+expects = {ordering = "order-free"}
+[[statement]]
+system = "gallery"
+case = "incompressible"
+name = "the momentum equation"
+label = "the momentum equation"
+figure_label = "momentum equation"
+form = "momentum_with_pressure"
+role = "local"
+named = true
+expects = {ordering = "ordered"}
+[[statement]]
+system = "gallery"
+case = "incompressible"
+name = "the pressure's equation, checked"
+label = "the pressure's equation checked"
+figure_label = "pressure, checked"
+form = "pressure_check"
+role = "global"
+named = false
+expects = {}
+[[statement]]
+system = "gallery"
+case = "incompressible"
+name = "the pressure, solved"
+label = "the pressure solved"
+figure_label = "pressure, solved"
+form = "pressure_solve"
+role = "global"
+named = true
+expects = {extent = "whole-cut"}
+[[statement]]
+system = "gallery"
+case = "friedmann"
+name = "the constraint at each point of a homogeneous slice"
+label = "the constraint at each point"
+figure_label = "constraint at each point"
+form = "homogeneous_constraint"
+role = "global"
+named = true
+expects = {ordering = "order-free", extent = "pointwise"}
+[[statement]]
+system = "gallery"
+case = "friedmann"
+name = "the constraint over a homogeneous slice"
+label = "the constraint over the slice"
+figure_label = "constraint over the slice"
+form = "homogeneous_integral"
+role = "global"
+named = true
+expects = {ordering = "order-free", extent = "pointwise"}
+[[statement]]
+system = "gallery"
+case = "friedmann"
+name = "the acceleration equation"
+label = "the acceleration equation"
+figure_label = "acceleration equation"
+form = "homogeneous_evolution"
+role = "local"
+named = true
+expects = {ordering = "ordered"}
+[[statement]]
+system = "gallery"
+case = "friedmann"
+name = "the constraint over an inhomogeneous slice"
+label = "over an inhomogeneous slice"
+form = "inhomogeneous_integral"
+role = "contrast"
+named = false
+expects = {extent = "whole-cut"}

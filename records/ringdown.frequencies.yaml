@@ -1,0 +1,118 @@
+# Ringdown frequencies against inspiral masses: the (2,2,0) mode's frequency over Kerr's at the remnant's mass and spin.
+# Context, never a conformance target: the systems' figure is the eikonal ringdown, and the (2,2,0) mode it would
+# be set against is one neither system states the equation of on its strong-field metric.
+kind: measurement
+role: context
+quantity: "δf̂220, the fundamental quadrupole mode's frequency over Kerr's at the remnant's mass and spin, less one"
+unit: "1"
+source: "the LIGO–Virgo–KAGRA ringdown analyses: Abbott and others 2021, Phys. Rev. D 103:122002 (GWTC-2's tests); GWTC-4.0 III (2026); GWTC-5.0 (2026)"
+identifier: "arXiv:2010.14529v3 (with its 2025 erratum); arXiv:2603.19021v1; arXiv:2607.19293v1"
+checked: text
+checked_against: "the arXiv texts: GWTC-2's abstract and section VII A; GWTC-4.0 III's Eqs. (10) and (11); GWTC-5.0's section 7.2, Eqs. (17) to (21) and Table 8 (median values and symmetric 90% credible intervals)"
+context: "The systems' figure is the eikonal ringdown at fixed mass, 0.956 of general relativity's frequency, which the correspondence with light's circular orbit gives exactly only at high multipole order; the detectors measure the (2,2,0) mode, the quadrupole, whose frequency needs the perturbation equation about the strong-field metric, which neither system states, both holding the strong field open beyond eikonal order. So the eikonal figure has no measured counterpart here, and the record is context, never a conformance target"
+measured: "the strain of binary black hole mergers at the network, the whole signal analysed with the (2,2,0) mode's frequency and damping time freed from their Kerr values"
+chain:
+  - link: "the detectors' calibrated strain"
+    type: apparatus
+  - link: "the pSEOBNR waveform, general relativity's inspiral, merger and ringdown calibrated to numerical relativity, with fractional deviations of the (2,2,0) mode's frequency and damping time"
+    type: interpreted
+    model: "general relativity's waveform calibrated to numerical relativity"
+    sanctioned: stepping stone
+    moves_verdict: true
+    readings: [filtered, field]
+    why: "the waveform before and through the merger is general relativity's; the systems' merger is not computed, and the deviation is read against it"
+  - link: "the remnant's mass and spin from the components' masses and spins by numerical-relativity fits, the remnants spinning at about 0.7"
+    type: interpreted
+    model: "general relativity's remnant fits"
+    sanctioned: stepping stone
+    moves_verdict: true
+    readings: [filtered, field]
+    why: "the systems' remnant is not computed, nor any rotating solution of theirs; for general relativity this is a fit of its own, the remnant's spin set by the data under its waveform"
+  - link: "Kerr's (2,2,0) frequency at that mass and spin, the deviation's reference"
+    type: interpreted
+    model: "Kerr's quasinormal spectrum"
+    sanctioned: stepping stone
+    moves_verdict: true
+    readings: [filtered, field]
+    why: "the systems' reading is the eikonal frequency of a non-rotating exponential metric at fixed mass over Schwarzschild's, 0.956; the remnant's spin, the mode l = 2 against the eikonal limit and the systems' own rotating metric all stand between that and the deviation measured from Kerr"
+forms:
+  - id: gwtc-2
+    label: "GWTC-2's tests, the events combined hierarchically: +0.03 (+0.38, −0.35)"
+    where: "arXiv:2010.14529v3, abstract and section VII A (the population-marginalized constraint)"
+    value: 0.03
+    uncertainty: [0.35, 0.38]
+    confidence: 0.90
+    cited: true
+  - id: gwtc-4-joint
+    label: "GWTC-4.0, the events' posteriors multiplied: +0.00 (+0.03, −0.02)"
+    where: "arXiv:2603.19021v1, Eq. (10)"
+    value: 0.0
+    uncertainty: [0.02, 0.03]
+    confidence: 0.90
+  - id: gwtc-4-hierarchical
+    label: "GWTC-4.0, the events combined hierarchically: +0.00 (+0.06, −0.06)"
+    where: "arXiv:2603.19021v1, Eq. (11)"
+    value: 0.0
+    uncertainty: [0.06, 0.06]
+    confidence: 0.90
+  - id: gwtc-5-joint
+    label: "GWTC-5.0, the events' posteriors multiplied: +0.01 (+0.01, −0.02)"
+    where: "arXiv:2607.19293v1, Eq. (21)"
+    value: 0.01
+    uncertainty: [0.02, 0.01]
+    confidence: 0.90
+  - id: gwtc-5-hierarchical
+    label: "GWTC-5.0, the events combined hierarchically: +0.01 (+0.03, −0.03)"
+    where: "arXiv:2607.19293v1, section 7.2 and Table 1"
+    value: 0.01
+    uncertainty: [0.03, 0.03]
+    confidence: 0.90
+  - id: gw240511
+    label: "GW240511_031507: +0.04 (+0.14, −0.12)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: 0.04
+    uncertainty: [0.12, 0.14]
+    confidence: 0.90
+  - id: gw240514
+    label: "GW240514_121713: +0.02 (+0.16, −0.15)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: 0.02
+    uncertainty: [0.15, 0.16]
+    confidence: 0.90
+  - id: gw241006
+    label: "GW241006_015333: +0.08 (+0.30, −0.12)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: 0.08
+    uncertainty: [0.12, 0.3]
+    confidence: 0.90
+  - id: gw241127
+    label: "GW241127_061008: +0.00 (+0.15, −0.11)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: 0.0
+    uncertainty: [0.11, 0.15]
+    confidence: 0.90
+  - id: gw241129
+    label: "GW241129_021832: -0.03 (+0.16, −0.13)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: -0.03
+    uncertainty: [0.13, 0.16]
+    confidence: 0.90
+  - id: gw241225
+    label: "GW241225_082815: +0.08 (+0.13, −0.19)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: 0.08
+    uncertainty: [0.19, 0.13]
+    confidence: 0.90
+  - id: gw250114
+    label: "GW250114_082203, the loudest so far: +0.02 (+0.02, −0.02)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: 0.02
+    uncertainty: [0.02, 0.02]
+    confidence: 0.90
+  - id: gw250119
+    label: "GW250119_025138: +0.09 (+0.20, −0.13)"
+    where: "arXiv:2607.19293v1, Table 8"
+    value: 0.09
+    uncertainty: [0.13, 0.2]
+    confidence: 0.90
+notes: "Every interval is the source's symmetric 90% credible interval, read as a Gaussian's for the bar. The paper cites lvk2021, GWTC-2's tests, for finding no departure from general relativity; its combined deviation is marked as the cited form. GWTC-5.0's eight new events are carried each; the earlier catalogues' events are in their sources. No reading of the systems is set against it: their eikonal figure is not the (2,2,0) mode's, and neither system fixes that mode on its strong-field metric (the context above)."

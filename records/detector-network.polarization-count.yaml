@@ -1,0 +1,62 @@
+# The detector network's polarization tests: pure tensor waves against vector, scalar and mixed hypotheses.
+kind: outcome
+role: tests
+quantity: "the waves' polarization content: Bayes factors of each other hypothesis against pure tensor"
+unit: "log10 of a Bayes factor"
+source: "the LIGO–Virgo–KAGRA tests of general relativity: GWTC-5.0 (2026) and GWTC-4.0 I (2026)"
+identifier: "GWTC-5.0, arXiv:2607.19293v1; GWTC-4.0 I, arXiv:2603.19019v1; neither yet with a journal reference"
+checked: text
+checked_against: "the arXiv texts: GWTC-5.0's section 5, Table 5 (the hypotheses and their basis modes) and Table 6 (the combined log Bayes factors); GWTC-4.0 I's section 5; the cited GWTC-2 tests (arXiv:2010.14529v3, section VIII, Table XI), which give per-event factors only"
+measured: "the strain at three or more detectors, projected into a null stream by the antenna patterns of each polarization hypothesis, whose residual power is set against noise in a time–frequency cluster around the signal"
+chain:
+  - link: "the detectors' antenna patterns for tensor, vector and scalar polarizations, and the sky position, polarization angle and event time sampled"
+    type: apparatus
+  - link: "the time–frequency cluster built from the maximum-likelihood general-relativity waveform"
+    type: interpreted
+    model: "general relativity's waveform, choosing the pixels"
+    sanctioned: stepping stone
+    moves_verdict: false
+    why: "the cluster only selects where the null stream is read; which hypothesis the projected power fits is decided by the antenna patterns alone (the source's section 5); the signals the cluster is drawn around are fitted by general relativity's waveforms to within the residual test, so they hold the observed power"
+  - link: "each hypothesis's modes taken as one basis mode times complex factors, so the polarization content enters through the beam pattern alone"
+    type: interpreted
+    model: "the similar-modes approximation of the polarization analysis"
+    sanctioned: coincides
+    why: "both systems emit two tensor polarizations at linear order (the field equations under every completion of their tensor sector, the filtered system's tensor part), the plus and cross modes of one quadrupole, which the tensor hypothesis's basis holds"
+forms:
+  - id: gwtc-5
+    label: "GWTC-5.0, every analysed event combined"
+    where: "GWTC-5.0, Table 6, the row GWTC-5.0; Table 1, POL"
+    statistic: "log10 of the Bayes factor of each hypothesis against pure tensor, with its 90% credible interval from the nested sampling"
+    confidence: 0.90
+    alternatives:
+      - {hypothesis: "scalar", value: -19.50, error: 0.73}
+      - {hypothesis: "vector", value: -6.39, error: 0.72}
+      - {hypothesis: "vector–scalar", value: -6.03, error: 0.72}
+      - {hypothesis: "tensor–scalar", value: 0.01, error: 0.71, contains: true}
+      - {hypothesis: "tensor–vector", value: 0.91, error: 0.71, contains: true}
+      - {hypothesis: "tensor–vector–scalar", value: 0.35, error: 0.71, contains: true}
+  - id: gwtc-4
+    label: "GWTC-4.0, every analysed event combined"
+    where: "GWTC-5.0, Table 6, the row GWTC-4.0"
+    statistic: "log10 of the Bayes factor of each hypothesis against pure tensor, with its 90% credible interval from the nested sampling"
+    confidence: 0.90
+    alternatives:
+      - {hypothesis: "scalar", value: -14.72, error: 0.59}
+      - {hypothesis: "vector", value: -5.33, error: 0.58}
+      - {hypothesis: "vector–scalar", value: -5.21, error: 0.58}
+      - {hypothesis: "tensor–scalar", value: -0.20, error: 0.57, contains: true}
+      - {hypothesis: "tensor–vector", value: 0.10, error: 0.57, contains: true}
+      - {hypothesis: "tensor–vector–scalar", value: -0.31, error: 0.57, contains: true}
+  - id: gwtc-5-new
+    label: "GWTC-5.0's new events alone (O4b and the further O4a events)"
+    where: "GWTC-5.0, Table 6, the row O4b + additional events from O4a"
+    statistic: "log10 of the Bayes factor of each hypothesis against pure tensor, with its 90% credible interval from the nested sampling"
+    confidence: 0.90
+    alternatives:
+      - {hypothesis: "scalar", value: -4.78, error: 0.44}
+      - {hypothesis: "vector", value: -1.06, error: 0.43}
+      - {hypothesis: "vector–scalar", value: -0.82, error: 0.43}
+      - {hypothesis: "tensor–scalar", value: 0.21, error: 0.43, contains: true}
+      - {hypothesis: "tensor–vector", value: 0.82, error: 0.43, contains: true}
+      - {hypothesis: "tensor–vector–scalar", value: 0.66, error: 0.43, contains: true}
+notes: "The source reads the scalar, vector and vector–scalar hypotheses as strongly disfavoured, and the positive tensor–vector factor as inconclusive: the credible intervals carry only the evidence's sampling error, not non-Gaussian noise, and a hypothesis containing pure tensor is not expected to be disfavoured when tensor is the truth. A negative value favours pure tensor. The paper cites no figure; its reference lvk2021 (GWTC-2's tests) states per-event factors only."

@@ -1,0 +1,91 @@
+# Table 3, the two systems through the same items: each item's cells as the paper states them, which
+# compute/demonstrations.py grades by the computations behind them. A cell prints as stated where its grade holds, and
+# prints the deposit's result where it departs. `numbers` names each numeral a cell prints with the number's key, so the
+# table prints it by macro and the grade compares it with the computed value.
+
+columns = ["Item", "Filtered system", "Field equations", "Standing"]
+
+[[row]]
+item = "Cut structure"
+filtered = "reach c relative to the local flow; filters compose exactly; no bottom, by premise"
+field = "reach c; lapses multiply across levels; no bottom, the regress's closure a premise"
+standing = "stated"
+
+[[row]]
+item = "Lapse across levels"
+filtered = "exponential at any count of levels"
+field = "Nₙ and βₙ = 1 − 1/4n, reaching e⁻ᵁ and β = 1 only at the fixed point"
+standing = "computed"
+
+[[row]]
+item = "Weak field"
+filtered = "γ = β = 1, β from the isotropic medium; α₁ = α₂ = α₃ = 0"
+field = "γ = 1; β = 1 at the fixed point; α₁ = α₂ = α₃ = 0 from the boosted rest field"
+standing = "computed for both"
+
+[[row]]
+item = "The next terms"
+filtered = "the exponential metric's: −g₀₀ has U³ coefficient −4/3 against −3/2, the spatial part U² coefficient 2 against 3/2, and the next term in light's bending is 16/15 of general relativity's"
+field = "the same metric, the same values"
+standing = "computed"
+numbers = [["coefficient −4/3", "−4/3", "second-order.cubic"], ["against −3/2", "−3/2", "second-order.schwarzschild-cubic"],
+           ["coefficient 2 against", "2", "second-order.spatial-quadratic"], ["against 3/2", "3/2", "second-order.schwarzschild-spatial-quadratic"],
+           ["is 16/15", "16/15", "second-order.deflection-ratio"]]
+
+[[row]]
+item = "Strong field"
+filtered = "no horizon; a throat at isotropic radius GM/c²; shadow radius 2eGM/c² against 3√3GM/c²; eikonal ringdown 0.956 of general relativity's"
+field = "the same"
+standing = "computed at eikonal order; beyond it held open"
+numbers = [["ringdown 0.956", "0.956", "strong-field.ringdown-ratio"]]
+
+[[row]]
+item = "The mirror"
+filtered = "none needed: beyond the throat is more of the flow, and one fold carries both chiral halves, a form not derived from the flow"
+field = "given, in the strong field and for chirality"
+standing = "premise in the field equations"
+
+[[row]]
+item = "Waves"
+filtered = "speed c, two polarizations, the quadrupole power"
+field = "speed c by premise, two polarizations, the quadrupole power"
+standing = "computed for both ⟦awaits: the field equations' tensor sector⟧"
+
+[[row]]
+item = "The constant on a closed whole"
+filtered = "solvable only at Λ = S̄"
+field = "solvable only at Λ = 4πGρ̄/c², which fixes the constant of integration"
+standing = "computed for both ⟦awaits: the field equations' closed-whole lemma⟧"
+# the field equations' constant: Einstein's 4 pi G rho-bar/c^2 where the closed whole gives it, else the deposit's
+found_field = "solvable only at Λ = {coefficient}πGρ̄/c², which fixes the constant of integration"
+
+[[row]]
+item = "Gravity's constraint, two readings"
+filtered = "held classical, no entangling phase; held as an operator constraint, a pair of branches gains GmMτ/ħd"
+field = "the same two readings"
+standing = "computed for both ⟦awaits: the field equations' two readings⟧"
+
+[[row]]
+item = "Entangled correlations"
+filtered = "the weight (16): normalized, no signal, E = −cos(a − b), CHSH up to 2√2"
+field = "the weight (16), with the mirror as the second factor"
+standing = "computed from the weight (16), given to the two-ended whole and, in the field equations, by the mirror; how the flow produces it, and its field theory, held open ⟦awaits: the field equations' quantized reading⟧"
+
+[[row]]
+item = "Where a part ends"
+filtered = "at its tidal radius"
+field = "at its Jacobi radius"
+standing = "stated for both"
+
+[[row]]
+item = "The acceleration scale"
+filtered = "not fixed: a single scale needs a balance the flow leaves open"
+field = "not fixed: a single scale needs premises the system does not state"
+standing = "held open for both"
+
+# A static whole owes an account of the measured redshift-distance relation, which neither system gives.
+[[row]]
+item = "Redshift with distance"
+filtered = "held open"
+field = "held open"
+standing = "held open for both"

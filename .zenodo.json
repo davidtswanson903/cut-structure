@@ -1,0 +1,130 @@
+{
+  "upload_type": "software",
+  "title": "Global constraints, local readings: computations, measurement records and Lean 4 proofs",
+  "creators": [
+    {
+      "name": "Swanson, David T.",
+      "orcid": "0009-0003-0580-6476"
+    }
+  ],
+  "description": "<p><strong>What it is.</strong> The reproducibility package for the paper “Global constraints, local readings: where physical formalisms are stretched, replaced, or silent”: Lean 4 proofs of the paper's theorem and lemmas against Mathlib, the computations that generate every number, table and figure the paper prints, and the measurement records those numbers are set against. It builds alone and depends on no other repository.</p>\n<p><strong>What it proves.</strong> In Lean 4 with Mathlib, with no sorry and no added axioms: the degree identity df/dσ = (1/σ) Σ p_s f_s for a stationary sum of positively homogeneous terms with a rescaled boundary, its closed case Σ p_s f_s = 0, the scale-free stationary ray of a single degree, and the linear independence of distinct real powers; that over finitely many pieces with linear constraints, a whole-cut constraint is not decided by the pieces' readings without interface data; Poisson solvability on a periodic lattice and on the torus only at the source's mean, with the constant's sign; the Germano identity, the additivity of depths over bands, and of ln γ for motions at right angles; the local CHSH bound of 2 for settings independent of the state; the two-ended weight's normalization, no-signalling marginals and correlation; the transverse-traceless projector's idempotence and trace two; the exponential metric's post-Newtonian coefficients and the regress limit (1 − U/2n)^(2n) → e^(−U), with β at n levels; and the two real heat equations that give continuity and Hamilton–Jacobi, with the single sign the time reading changes.</p>\n<p><strong>What it computes.</strong> For both constraint systems against general relativity: the post-Newtonian parameters γ, β and α₁ to α₃; the exponential metric's second-order coefficients, −g_tt's U³ coefficient −4/3 against −3/2, the spatial U² coefficient 2 against 3/2, and light's next-order deflection at 16/15 of general relativity's; the strong field at eikonal order, with the throat, the photon sphere, a shadow radius of 2eGM/c² against 3√3GM/c² and a ringdown at 0.956 of general relativity's at fixed mass; and the wave speed, polarization count and quadrupole power. Also: β at n levels and the bound of 2,381 levels from the measured β; Poisson solvability on a closed whole, and the Taylor–Green enstrophy budget on a periodic box at 96³ and 128³, the two agreeing within 0.7 per cent; the two-ended weight's correlation E = −cos(a − b) and its CHSH value 2√2; the branch phases of gravity's constraint read classically and as an operator; a network test of real quantum theory scored with one complex unit for the whole against one per source; one oscillator in the Schrödinger and polymer representations, checked against exact Mathieu levels; the teleparallel identity for a generic tetrad; and the five-case gallery sorted on two axes. Every computation reaches its value a second way where one exists.</p>\n<p><strong>Records.</strong> The Cassini Shapiro delay (Bertotti, Iess and Tortora 2003); Mercury's perihelion from MESSENGER ranging (Park et al. 2017); the preferred-frame bounds (Will 2014); Gravity Probe B's frame dragging (Everitt et al. 2011); GW170817 with GRB 170817A (Abbott et al. 2017); polarization tests in the LIGO–Virgo–KAGRA network; binary-pulsar orbital decay (Weisberg and Huang 2016; Kramer et al. 2021); the Event Horizon Telescope shadows of M87* and Sgr A*; LIGO–Virgo–KAGRA ringdown analyses; the short-range inverse-square test (Lee et al. 2020); the electron's magnetic moment (Fan et al. 2023); loophole-free and cosmic Bell tests (Hensen et al. 2015; Rauch et al. 2018); and network tests of real quantum theory (Li et al. 2022; Chen et al. 2022). Beside them sit the bound on a drift of G from lunar laser ranging and the ephemerides (Biskupek, Müller and Torre 2021; Genova et al. 2018), the limits on the gravitational-wave background's polarizations, the Planck value of the cosmological constant as context, and two records stating that no measurement yet exists, a gravity-induced entanglement witness and a clock comparison at second order in the redshift. Each is stored with its value, uncertainty, source and how the source was checked, and each computed value is set against it in standard errors.</p>\n<p><strong>What it is not.</strong> It is not a numerical-relativity code, a turbulence solver or a general library: each computation reproduces a number the paper prints.</p>\n<p><strong>Check.</strong> <code>lake build</code> in <code>lean/</code> builds every proof with no sorry and no added axiom; <code>make numbers</code> regenerates <code>paper/numbers.tex</code>; <code>make check</code> reports each computed value's second route; <code>make conformance</code> writes the table of deviations.</p>\n<p><strong>Relation.</strong> It supplements the paper, whose data statement cites this archive, and each record carries the other's DOI in its related works.</p>",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "reproducibility",
+    "parametrized post-Newtonian formalism",
+    "exponential metric",
+    "black hole shadow",
+    "quasinormal modes",
+    "gravitational waves",
+    "Taylor–Green vortex",
+    "enstrophy",
+    "Germano identity",
+    "CHSH inequality",
+    "Bell test",
+    "polymer quantization",
+    "Mathieu equation",
+    "teleparallel gravity",
+    "tetrad",
+    "Shapiro delay",
+    "perihelion precession",
+    "Gravity Probe B",
+    "GW170817",
+    "binary pulsars",
+    "Event Horizon Telescope",
+    "inverse-square law",
+    "electron magnetic moment"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24738834",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/nature15759",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.121.080403",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3847/0004-637X/829/1/55",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevX.11.041050",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1051/0004-6361/201833910",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.130.071801",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3390/universe7020034",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41467-017-02558-1",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.12942/lrr-2014-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.106.221101",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.124.101101",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.128.040403",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.128.040402",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3847/2041-8213/aa920c",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3847/1538-3881/aa5be2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/nature01997",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.2",
+  "language": "eng"
+}

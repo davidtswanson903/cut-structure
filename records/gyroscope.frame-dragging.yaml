@@ -1,0 +1,64 @@
+# Gravity Probe B's frame-dragging drift, set over general relativity's prediction for the orbit.
+kind: measurement
+role: tests
+quantity: "the gyroscopes' frame-dragging drift over general relativity's prediction for the orbit"
+unit: "1"
+source: "Everitt and others 2011, Phys. Rev. Lett. 106:221101"
+identifier: "doi:10.1103/PhysRevLett.106.221101; arXiv:1105.3456v1 (the only version)"
+checked: text
+checked_against: "the arXiv text, its abstract and Table II (results with 1σ errors) and Table III (the uncertainty's contributions); the published version not compared"
+measured: "the drift of four cryogenic gyroscopes' spin axes in polar Earth orbit against the guide star IM Pegasi, west to east, August 2004 to August 2005, in mas/yr"
+chain:
+  - link: "the gyroscopes' readout by SQUID magnetometers and the telescope's pointing at the guide star"
+    type: apparatus
+  - link: "the guide star's proper motion from VLBI, removed"
+    type: apparatus
+  - link: "the scale factor's evolution and the two Newtonian patch-effect torques modelled in the data analysis"
+    type: apparatus
+  - link: "the solar geodetic contribution, removed"
+    type: interpreted
+    model: "the post-Newtonian geodetic precession about the Sun"
+    sanctioned: coincides
+    why: "the geodetic term is (1 + 2γ)/3 of general relativity's, and γ = 1 in both systems"
+  - link: "general relativity's prediction for the orbit and the guide star, −39.2 mas/yr, the ratio's denominator; each reading's prediction is its ratio to general relativity's, (1 + γ + α1/4)/2 (Will 2014, Eq. (69)), for the same orbit and Earth"
+    type: interpreted
+    model: "the parametrized post-Newtonian frame dragging"
+    sanctioned: coincides
+    why: "both systems' vector parts are computed: γ = 1 and α1 = 0 for each, so each ratio is computed from its own parameters; the orbit's and the Earth's numbers are a shared link"
+forms:
+  - id: joint
+    label: "the joint four-gyroscope result, −37.2 ± 7.2 mas/yr against −39.2"
+    where: "abstract; Table II, the row Joint, and the GR prediction"
+    derive: ratio
+    components:
+      numerator: {value: -37.2, uncertainty: 7.2}
+      denominator: {value: -39.2}
+  - id: gyroscope-1
+    label: "gyroscope 1, −41.3 ± 24.6 mas/yr"
+    where: "Table II, the row Gyroscope 1"
+    derive: ratio
+    components:
+      numerator: {value: -41.3, uncertainty: 24.6}
+      denominator: {value: -39.2}
+  - id: gyroscope-2
+    label: "gyroscope 2, −16.1 ± 29.7 mas/yr"
+    where: "Table II, the row Gyroscope 2"
+    derive: ratio
+    components:
+      numerator: {value: -16.1, uncertainty: 29.7}
+      denominator: {value: -39.2}
+  - id: gyroscope-3
+    label: "gyroscope 3, −25.0 ± 12.1 mas/yr"
+    where: "Table II, the row Gyroscope 3"
+    derive: ratio
+    components:
+      numerator: {value: -25.0, uncertainty: 12.1}
+      denominator: {value: -39.2}
+  - id: gyroscope-4
+    label: "gyroscope 4, −49.3 ± 11.4 mas/yr"
+    where: "Table II, the row Gyroscope 4"
+    derive: ratio
+    components:
+      numerator: {value: -49.3, uncertainty: 11.4}
+      denominator: {value: -39.2}
+notes: "The joint result is a weighted average of the four with the full covariance; the four gyroscopes' results are its components, carried as forms. The paper cites no figure."

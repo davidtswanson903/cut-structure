@@ -1,0 +1,60 @@
+% paper/theorem.tex, one part of the manuscript
+
+
+\section{One theorem}\label{sec:theorem}
+
+I prove one theorem, and it holds both of \S\ref{sec:cut-structure}'s scopes in a single statement. It concerns a sum of homogeneous terms held stationary, and it says how the sum's value responds when a boundary fixed from outside is rescaled. Its proof and corollaries carry four readings: two descriptions agreeing, both scopes in one statement, an exclusion, and scale-freedom derived rather than assumed, with Einstein's static universe as the exclusion's instance in cosmology.
+
+An arrangement has finitely many real variables of three kinds: members $x$, in which it is held stationary; boundary values $y$, fixed from outside; and coordinates $q$, held to a $C^{1}$ constraint $C(q) = 0$. Its value is a sum $f = \sum_{s} f_{s}$ of $C^{1}$ terms, which I call shares, each positively homogeneous of its degree $p_{s}$ in members and boundary jointly. The boundary is a profile $b$ scaled by $\sigma > 0$, and a differentiable branch $x(\sigma)$, $q(\sigma)$ is feasible and stationary, in the members freely and in the coordinates along the constraint, with multipliers $\mu(\sigma)$:
+
+\begin{equation}\label{eq:4}
+f_s(\lambda x, \lambda y, q) = \lambda^{p_s} f_s(x, y, q) \;\; (\lambda > 0), \qquad \partial_x f = 0, \qquad \partial_q f = \mu^{\top} DC, \qquad C(q) = 0 \tag{4}
+\end{equation}
+
+Here the gradients are in $x$ and $q$, $DC$ is the constraint's Jacobian, and the last three conditions hold along the branch. The total is homogeneous only when one degree occurs. The proof needs neither $b$ nor the branch to be positive, and it assumes the multipliers rather than the full rank of $DC$ that would supply them.
+
+\begin{theorem}[degree identity]\label{thm:degree-identity}
+Along the branch, the value's rate of change in the boundary scale is the degree-weighted sum of the shares over that scale\claim{degree-identity.theorem}:
+\begin{equation}\label{eq:5}
+\frac{d}{d\sigma}\, f\big(x(\sigma),\, \sigma b,\, q(\sigma)\big) \;=\; \frac{1}{\sigma}\sum_{s} p_s\, f_s\big(x(\sigma),\, \sigma b,\, q(\sigma)\big) \tag{5}
+\end{equation}
+\end{theorem}
+
+The proof computes one derivative twice. Along the branch, the chain rule leaves only the boundary's term, since the members' term vanishes by stationarity and the coordinates' term is $\mu$ applied to the derivative of $C(q(\sigma))$, which feasibility holds at zero. Along the ray $\lambda \mapsto (\lambda x(\sigma), \lambda\sigma b, q(\sigma))$, Euler's theorem on homogeneous functions writes the degree-weighted sum as $\sigma$ times the same boundary term, the members' term vanishing again. The two computations describe one quantity in two ways, as the boundary's effect along the branch and as the effect of rescaling members and boundary together. The theorem is their agreement, the shape of Definition~\ref{def:cut-structure}'s last equation, where two routes to one reading agree. The appendix gives the proof, and the repository checks it, the corollaries and the lemma below in Lean with no gaps.
+
+The two computations are the envelope theorem and Euler's. The identity belongs with the scaling identities in which a degree-weighted sum of energies vanishes or equals a boundary term: the virial theorem~\cite{clausius1870}, Derrick's argument against static solitons~\cite{derrick1964} and Pohozaev's identity~\cite{pohozaev1965}.
+
+\begin{corollary}[closed arrangements]\label{cor:closed}
+With no boundary there is no scale to vary, and at every point stationary in the members the degree-weighted sum vanishes\claim{degree-identity.closed-arrangements}:
+\begin{equation}\label{eq:6}
+\sum_{s} p_s\, f_s(x, q) = 0 \qquad (\text{no boundary},\ \partial_x f = 0) \tag{6}
+\end{equation}
+\end{corollary}
+
+With a boundary present, \eqref{eq:5} is a rate at the boundary, and a boundary is a cut, so the rate is a reading in \S\ref{sec:cut-structure}'s sense. Deciding it takes neighbouring boundary scales, so it sits at the ordered end of Definition~\ref{def:scope} read with the scale in the clock's place, the definition carried from times to scales. With the boundary empty, \eqref{eq:6} is a condition on the whole arrangement with nothing advancing in it, the order-free end. The closed case is the bounded one with its boundary term absent, not a second claim, so one statement is both, where each case in Table~\ref{tab:gallery} needs two forms and an identity to join them.
+
+By \eqref{eq:6} the weighted values $p_{s}f_{s}$ cannot all have one strict sign at a stationary point, an exclusion at theorem grade. With every degree one, the total vanishes there, so a total positive at every non-zero $x$ has no stationary point away from zero; with every degree positive, either every share vanishes or one is strictly negative. Derrick's argument is this exclusion applied to a static field's energies under dilation. It holds only as stated, since with mixed degrees a positive total is no bar. The function $f = x^{4} - \val{counterexample.coefficient}x^{3} + x^{2}$ is positive at every $x \neq 0$, yet stationary at $x \approx \val{counterexample.first-stationary-point}$ and \val{counterexample.second-stationary-point}, where its cubic share is negative\claim{degree-identity.counterexample}.
+
+\begin{lemma}[independence of powers]\label{lem:independence}
+Distinct real powers are linearly independent as functions on the positive reals\claim{degree-identity.independence-of-powers}.
+\end{lemma}
+
+\begin{corollary}[rays]\label{cor:rays}
+In a closed arrangement whose classes have distinct degrees, a stationary point's ray is stationary exactly when each class is stationary by itself, and every class of non-zero degree then has zero value\claim{degree-identity.rays}. With a single degree $p \neq 0$, every stationary point's ray is stationary, with zero value along it.
+\end{corollary}
+
+The lemma is why scaling tells degrees apart. Along a ray each class moves by its power, so a total fixes its classes, and which degrees occur is a fact about it, not a choice of how to split it. Corollary~\ref{cor:rays} derives scale-freedom from homogeneous shares rather than assuming it of the whole: with mixed degrees the hypotheses leave the arrangement a scale, and with one degree nothing picks out a point of a stationary ray. A scale needs two degrees.
+
+The static universe is the exclusion's instance in cosmology. For pressureless matter, \S\ref{sec:gallery}'s continuity equation keeps $M = \rho a^{3}$ constant, and the acceleration equation and the constraint become motion in a potential, with $c = 1$ as before:
+
+\begin{equation}\label{eq:7}
+\ddot a = -U'(a), \qquad U = U_{\mathrm m} + U_\Lambda = -\frac{4\pi G M}{3a} - \frac{\Lambda a^{2}}{6}, \qquad \frac{\dot a^{2}}{2} + U = -\frac{k}{2} \tag{7}
+\end{equation}
+
+Matter's share $U_{\mathrm m}$ has degree \val{static-universe.matter-degree} in the scale factor and the constant's share degree \val{static-universe.constant-degree}, and the third equation is the Friedmann constraint, with the curvature as its constant of integration\claim{static-universe.balancing-constant}. A static universe has $\dot{a} = \ddot{a} = 0$, a stationary point of a closed arrangement with one member, so Euler's theorem in that variable gives \eqref{eq:6}:
+
+\begin{equation}\label{eq:8}
+-U_{\mathrm m} + 2U_\Lambda = a\,U'(a) = 0 \;\;\Longrightarrow\;\; \Lambda = 4\pi G\rho, \qquad k = \Lambda a^{2} = +1, \qquad a = \Lambda^{-1/2} \tag{8}
+\end{equation}
+
+Without $\Lambda$ the matter share must vanish, so no static universe contains matter. With it, the constant's share is half the matter share, which is negative, so $\Lambda$ is positive, the balancing sign, and the constraint at $\dot{a} = 0$ makes the curvature positive and fixes the radius\claim{static-universe.balancing-constant}. These are Einstein's values~\cite{einstein1917}, and Eddington showed the solution to be unstable~\cite{eddington1930}. Neither share is stationary by itself, so the solution is alone on its ray, and its radius is a scale the two degrees set together.

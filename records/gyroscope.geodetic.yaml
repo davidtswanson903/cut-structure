@@ -1,0 +1,64 @@
+# Gravity Probe B's geodetic drift, set over general relativity's prediction for the orbit.
+kind: measurement
+role: tests
+quantity: "the gyroscopes' geodetic drift over general relativity's prediction for the orbit"
+unit: "1"
+source: "Everitt and others 2011, Phys. Rev. Lett. 106:221101"
+identifier: "doi:10.1103/PhysRevLett.106.221101; arXiv:1105.3456v1 (the only version)"
+checked: text
+checked_against: "the arXiv text, its abstract and Table II (results with 1σ errors); the published version not compared"
+measured: "the drift of four cryogenic gyroscopes' spin axes in polar Earth orbit against the guide star IM Pegasi, north to south in the orbit's plane, August 2004 to August 2005, in mas/yr"
+chain:
+  - link: "the gyroscopes' readout by SQUID magnetometers and the telescope's pointing at the guide star"
+    type: apparatus
+  - link: "the guide star's proper motion from VLBI, removed"
+    type: apparatus
+  - link: "the scale factor's evolution and the two Newtonian patch-effect torques modelled in the data analysis"
+    type: apparatus
+  - link: "the solar geodetic contribution, removed"
+    type: interpreted
+    model: "the post-Newtonian geodetic precession about the Sun"
+    sanctioned: coincides
+    why: "the geodetic term is (1 + 2γ)/3 of general relativity's, and γ = 1 in both systems"
+  - link: "general relativity's prediction for the orbit, −6606.1 mas/yr, the ratio's denominator; each reading's prediction is its ratio to general relativity's, (1 + 2γ)/3, for the same orbit"
+    type: interpreted
+    model: "the parametrized post-Newtonian geodetic precession"
+    sanctioned: coincides
+    why: "γ = 1 is computed for both systems, at one level as at the fixed point; the orbit's and the Earth's numbers are a shared link"
+forms:
+  - id: joint
+    label: "the joint four-gyroscope result, −6601.8 ± 18.3 mas/yr against −6606.1"
+    where: "abstract; Table II, the row Joint, and the GR prediction"
+    derive: ratio
+    components:
+      numerator: {value: -6601.8, uncertainty: 18.3}
+      denominator: {value: -6606.1}
+  - id: gyroscope-1
+    label: "gyroscope 1, −6588.6 ± 31.7 mas/yr"
+    where: "Table II, the row Gyroscope 1"
+    derive: ratio
+    components:
+      numerator: {value: -6588.6, uncertainty: 31.7}
+      denominator: {value: -6606.1}
+  - id: gyroscope-2
+    label: "gyroscope 2, −6707.0 ± 64.1 mas/yr"
+    where: "Table II, the row Gyroscope 2"
+    derive: ratio
+    components:
+      numerator: {value: -6707.0, uncertainty: 64.1}
+      denominator: {value: -6606.1}
+  - id: gyroscope-3
+    label: "gyroscope 3, −6610.5 ± 43.2 mas/yr"
+    where: "Table II, the row Gyroscope 3"
+    derive: ratio
+    components:
+      numerator: {value: -6610.5, uncertainty: 43.2}
+      denominator: {value: -6606.1}
+  - id: gyroscope-4
+    label: "gyroscope 4, −6588.7 ± 33.2 mas/yr"
+    where: "Table II, the row Gyroscope 4"
+    derive: ratio
+    components:
+      numerator: {value: -6588.7, uncertainty: 33.2}
+      denominator: {value: -6606.1}
+notes: "The paired measurement of the frame dragging (gyroscope.frame-dragging). The paper cites no figure."

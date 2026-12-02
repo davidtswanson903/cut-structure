@@ -1,0 +1,54 @@
+% paper/gallery.tex, one part of the manuscript
+
+
+\section{The gallery of splits}\label{sec:gallery}
+
+Five theories the field already holds each state one law twice, once over a whole region or slice of space and once at a point or between one instant and the next. In every case the theory supplies the identity that turns one statement into the other, and with it the condition under which the identity holds, so each case carries its own place where the two statements part. Table~\ref{tab:gallery} sets the five side by side, and the paragraphs after it take each in turn, written so that a relativist can follow the fluid case and a fluid dynamicist the relativistic ones. The last column records the fastest signal each theory carries, because the cases sort by it: taking Noether's theorem for relativistic fields, four have a finite signal speed and one does not\claim{gallery.signal-speeds}.
+
+\begin{table}[htbp]
+\caption{Five laws stated twice. Each row gives a law over a whole and at a point or an instant, the identity that joins the two, where the two part, which way the split runs, and the fastest signal the theory carries; only incompressible flow has no finite one.}\label{tab:gallery}
+\footnotesize
+\input{../tables/gallery}
+\end{table}
+
+Noether's theorem~\cite{noether1918} states the pattern in its plainest form. A continuous symmetry of the action, a statement about the action as a whole, yields a current whose divergence vanishes at every point of a solution, and integrating that current over a slice gives a charge:
+
+\begin{equation*}
+\partial_\mu j^\mu = 0, \qquad Q(t) = \int_{\Sigma_t} j^0 \, d^3x, \qquad \frac{dQ}{dt} = -\oint_{\partial\Sigma_t} \mathbf{j}\cdot d\mathbf{A}
+\end{equation*}
+
+Here $j$ is the conserved current, with time component $j^{0}$ and spatial part $\mathbf{j}$, $\Sigma_{t}$ is a slice at time $t$, and $Q$ is the charge on it. The first equation holds point by point and the second over a whole slice. The third follows from the first by the divergence theorem and says that the charge changes only by what crosses the slice's boundary, which is why it has the form of a flux. So one symmetry is stated over the whole action, at every point and over every slice. The conditions under which the charge exists and is conserved are exactly where the statements come apart: the current must fall off at the boundary, and the integral must converge. A current that does not fall off leaves a boundary flux, and the point law then holds while the charge is not conserved. The fastest signal is whatever the theory to which the theorem is applied carries, light speed for relativistic fields and no bound for Galilean mechanics.
+
+Gauss's law~\cite{jackson1999} is taught in two forms. In integral form the flux of the electric field through a closed surface equals the charge it encloses, and in differential form the field's divergence equals the charge density:
+
+\begin{equation*}
+\oint_{\partial V} \mathbf{E}\cdot d\mathbf{A} = \frac{Q}{\varepsilon_0}, \qquad \nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0}
+\end{equation*}
+
+Here $V$ is any region with a closed boundary $\partial V$, $Q$ is the charge inside $V$, $\rho$ is the charge density and $\varepsilon_{0}$ the vacuum permittivity. The divergence theorem turns either form into the other, and it needs the surface to be closed, which is why the integral form says nothing about a surface with an edge. Both forms hold at every instant without naming one, so this split does not run between instants: it runs between a point and a closed region, and the theorem that joins them names its own condition. Maxwell's theory carries light speed, and the integral form still holds across a whole region at once, because it is a constraint the evolution preserves and not a signal: the charge inside a surface changes only by current crossing it.
+
+General relativity~\cite{adm1962} gives the split the name its field uses. Once spacetime is sliced into spacelike slices, Einstein's equations divide into four that hold on each slice and six that carry the data from one slice to the next. The four are the constraints, written here as numerical relativity writes them~\cite{gourgoulhon2012}, with $G$ restored and $c = 1$:
+
+\begin{equation*}
+{}^{(3)}\!R + K^2 - K_{ij}K^{ij} = 16\pi G E, \qquad D^j K_{ij} - D_i K = 8\pi G\, p_i
+\end{equation*}
+
+Here ${}^{(3)}\!R$ is the scalar curvature of the slice's metric and $D$ its covariant derivative, $K_{ij}$ is the slice's extrinsic curvature with trace $K$, and $E$ and $p_{i}$ are the energy and momentum densities of matter measured by observers moving normal to the slice. These are the Hamiltonian and momentum constraints. They restrict the data a slice can carry. The evolution equations need a lapse, which says how far apart neighbouring slices lie, and a shift, which says how their points are matched. They move data that satisfy the constraints to data that satisfy them, because by the contracted Bianchi identity constraints that hold on one slice hold on the next~\cite{wald1984}. The constraints are decided on one slice and the evolution relates two, so this split runs between instants. It parts where no slice fixes what follows, beyond a Cauchy horizon, where data on a slice no longer determine the spacetime. The fastest signal is light speed, for gravitational waves as for light, and the constraints hold across a whole slice for the reason Gauss's law does, as conditions the evolution preserves rather than signals it sends.
+
+Incompressible flow shows that the split is no relativistic peculiarity. A fluid of constant density $\rho$ moves with a velocity field $\mathbf{u}$ that obeys a momentum equation at each point and the constraint that no volume is created or destroyed. Taking the divergence of the momentum equation and using the constraint leaves an equation for the pressure $p$ alone:
+
+\begin{equation*}
+\partial_t \mathbf{u} + (\mathbf{u}\cdot\nabla)\mathbf{u} = -\frac{1}{\rho}\nabla p + \nu\nabla^2\mathbf{u}, \qquad \nabla\cdot\mathbf{u} = 0, \qquad \nabla^2 p = -\rho\,\partial_i u_j\,\partial_j u_i
+\end{equation*}
+
+The kinematic viscosity is $\nu$, and repeated indices are summed. The third equation is a Poisson equation, so the pressure at any point depends on the velocity everywhere in the domain and on its boundary conditions at the same instant, and a local equation of motion carries a solve over the whole domain at every step. The pressure is the multiplier that enforces the constraint, which is why projection methods, a standard class of schemes for incompressible flow, project the velocity onto divergence-free fields at each step~\cite{chorin1968,temam1969}. A relativist can read it as a constraint solved on each slice, with one difference: here the solution enters the evolution at once. The two statements part where compressibility returns. Incompressible flow is the limit of compressible flow as the Mach number goes to zero~\cite{klainerman1981}, which at a fixed flow speed sends the sound speed to infinity; at a finite Mach number the pressure travels as sound, and the instantaneous solve becomes a wave. It is the gallery's one case with no finite signal speed, and the one in which a solve over the whole domain at one instant is legitimate, because every point shares that instant.
+
+The Friedmann equations~\cite{friedmann1922} repeat the relativistic pattern under a symmetry. In a homogeneous and isotropic universe with scale factor $a(t)$, Einstein's equations reduce to a constraint on each slice of constant cosmic time and an equation for the acceleration, joined by the continuity equation, with $c = 1$:
+
+\begin{equation*}
+H^2 = \frac{8\pi G}{3}\rho - \frac{k}{a^2} + \frac{\Lambda}{3}, \qquad \frac{\ddot a}{a} = -\frac{4\pi G}{3}\left(\rho + 3p\right) + \frac{\Lambda}{3}, \qquad \dot\rho = -3H\left(\rho + p\right)
+\end{equation*}
+
+Here $H = \dot{a}/a$ is the expansion rate, $\rho$ and $p$ are the density and pressure of the contents, $k$ is the curvature of the slices and $\Lambda$ the cosmological constant. The first equation holds on each slice and restricts the expansion rate there, and the second carries the universe from one slice to the next. The third joins them, since integrating the acceleration equation with the continuity equation returns the first equation, with the spatial curvature as its constant of integration. The constraint is therefore the evolution's first integral, true on every slice once it is true on one, and the split runs between instants, while a point and the whole slice coincide by homogeneity. The fastest signal is light speed, but homogeneity supplies a preferred slicing, cosmic time, by assumption rather than through the dynamics. The two statements part where that assumption fails: averaging Einstein's equations over an inhomogeneous universe does not return the Friedmann equations, because averaging does not commute with the nonlinear evolution, and the difference is the backreaction the averaging problem names~\cite{ellis1984,buchert2000}.
+
+Set side by side, the five share one shape. Each states a law over a whole and at a point or an instant. Each joins the two statements by an identity of its own, and each join has a condition that names where the two part: the divergence theorem in Noether's case and Gauss's, the contracted Bianchi identity in general relativity, the pressure's equation in incompressible flow and the continuity equation in cosmology. The split runs between a point and a whole region in Gauss's law, between one instant and the next in cosmology, and both ways in Noether's theorem, in general relativity and in incompressible flow. It therefore has two directions, and stating it takes two axes, which \S\ref{sec:cut-structure} defines. The cases also sort by signal speed: where the fastest signal is finite, the statement over a whole holds as a condition the evolution preserves, and only where it is infinite does a solve over the whole domain fix a quantity the solutions carry at once, as the pressure is fixed. A potential or a lapse fixed by an elliptic gauge or slicing condition also enters at once, as in Maxwell's theory in Coulomb gauge~\cite{brill1967} and general relativity in maximal slicing~\cite{smarr1978}, while what the solutions fix moves within the cone.

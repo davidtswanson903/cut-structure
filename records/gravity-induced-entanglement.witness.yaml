@@ -1,0 +1,13 @@
+# Gravitationally induced entanglement: no measurement yet.
+kind: absent
+role: tests
+quantity: "entanglement between two masses coupled by gravity alone"
+unit: "1"
+source: "none; the proposals are Bose and others 2017, Phys. Rev. Lett. 119:240401, and Marletto and Vedral 2017, Phys. Rev. Lett. 119:240402"
+identifier: "none"
+checked: text
+checked_against: "the arXiv listing searched for titles naming gravitationally induced or gravity-mediated entanglement, the most recent first: every entry read by its title is a proposal or an analysis, none a measurement"
+searched:
+  - "arXiv, titles with 'gravitationally induced entanglement' or 'gravity-mediated entanglement', the twelve most recent to 2026-11-05, each a proposal, a bound on a design or an analysis"
+  - "the Repository tab's records table, which names none"
+notes: "No measurement exists, so none is owed; the prediction pair for gravity's two readings stands."

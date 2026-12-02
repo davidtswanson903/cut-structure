@@ -1,0 +1,61 @@
+% paper/cut-structure.tex, one part of the manuscript
+
+
+\section{The cut structure, and the classification}\label{sec:cut-structure}
+
+Every case in \S\ref{sec:gallery} states its law relative to choices the formalism makes about what a description is of: a slice, a closed surface, a point, a scale. This section names those choices, states the structure they form in a formalism, and sorts a constraint by where in that structure it can be stated, on two axes, each with its test.
+
+I call any choice that fixes what a description is of a cut: a slice of a foliation, a region with its boundary, a scale of resolution, the place where a source is taken to end. What a formalism returns at a cut, as values or the description they make up, is a reading: a clock reading in relational dynamics, a flux through a closed surface, a field averaged at a scale. A reading is not a measurement, which here means a record that tests a theory. Nor is it an observable in the canonical sense, a quantity commuting with the constraints~\cite{henneaux1992}: a formalism returns readings whether or not anything is measured. Coarse-graining keeps its physics meaning, as the cut by scale of resolution.
+
+\begin{definition}[cut structure]\label{def:cut-structure}
+A formalism's cut structure is its set $S$ of solutions, a family of admissible cuts ordered by inclusion and by scale, a reading on each cut, and restriction maps that carry a reading at one cut to every cut it contains or coarsens\claim{cut-structure.definition}:
+\begin{equation}\label{eq:1}
+r_k : S \to V_k, \qquad \rho_{kk'} : V_{k'} \to V_k \quad (k \le k'), \qquad r_k = \rho_{kk'} \circ r_{k'} \tag{1}
+\end{equation}
+\end{definition}
+
+Here $k$ and $k'$ label cuts, with $k \le k'$ when $k$ lies inside $k'$ and is no finer than it, $r_{k}$ is the reading at $k$ with values in $V_{k}$, and $\rho_{kk'}$ restricts a reading at $k'$ to $k$. The last equation says that reading at the smaller cut directly and restricting from the larger one agree, which is why the readings of one formalism form one structure rather than a list. Two items then fix the structure in a given formalism: which cuts are admissible, and how cuts at different scales are related.
+
+\begin{definition}[finite reach]\label{def:finite-reach}
+A formalism has finite reach when no influence leaves a bounded cone around its source. For a hyperbolic system whose characteristic speeds are bounded, Cauchy data on a region $R$ of a slice, the fields with their first time derivatives, fix the solution on R's domain of dependence $D(R)$, the events every inextendible causal curve through which meets $R$~\cite{geroch1970,wald1984}\claim{finite-reach.hyperbolicity, finite-reach.definition}:
+\begin{equation}\label{eq:2}
+s|_{R} = s'|_{R} \;\Longrightarrow\; s|_{D(R)} = s'|_{D(R)} \qquad (s, s' \in S) \tag{2}
+\end{equation}
+\end{definition}
+
+Here $s$ and $s'$ are solutions and the bar denotes restriction. Under finite reach the admissible cuts are the slices, their regions and the domains of dependence those regions fix, so reach decides which slices and regions a formalism admits. Algebraic quantum field theory states this structure for quantum fields, assigning observables to causally complete regions and recovering the whole from any neighbourhood of a slice~\cite{haag1964,brunetti2003}. It is a cut structure in this section's sense, and it relates no scales and sorts no theory's constraints.
+
+\begin{definition}[refinement relation, termination]\label{def:refinement}
+A formalism has a refinement relation when its description at one scale is related to the description beneath it exactly, and composably across nested scales\claim{refinement.definition}. Filtered turbulence has one by construction. Filtering the velocity at a scale, written with a bar, and again at a coarser test scale, written with a hat, the stress beneath the coarser scale is the filtered stress beneath the finer one plus the stress resolved between them~\cite{germano1992}:
+\begin{equation}\label{eq:3}
+T_{ij} = \widehat{\tau_{ij}} + L_{ij}, \qquad \tau_{ij} = \overline{u_i u_j} - \bar u_i \bar u_j, \qquad T_{ij} = \widehat{\overline{u_i u_j}} - \hat{\bar u}_i \hat{\bar u}_j, \qquad L_{ij} = \widehat{\bar u_i \bar u_j} - \hat{\bar u}_i \hat{\bar u}_j \tag{3}
+\end{equation}
+\end{definition}
+
+Here $u$ is the velocity, $\tau$ the stress beneath the finer scale, $T$ the stress beneath the coarser one and $L$ the stress resolved between them. The identity holds for every velocity field, which is what makes nested filters compose. General relativity's equations do not fix the description beneath a scale: averaging does not commute with them, so an averaged geometry does not obey them with the averaged source~\cite{ellis1984,buchert2000}\claim{averaging.non-commuting}. Relations built on them carry the difference as a term whose value a finer solution or a limit supplies: Buchert's backreaction~\cite{buchert2000}, whose value over a domain splits exactly into its pieces' backreactions and the spread of their expansions, and the effective stresses of short waves~\cite{isaacson1968} and of small-scale inhomogeneity~\cite{green2011}\claim{averaging.unresolved-terms, averaging.backreaction-split}. A refinement relation runs from a scale to the one beneath; coarse-graining runs from fine to coarse and need not compose. Renormalization and turbulence modelling treat scale by hierarchies of coarse-graining~\cite{wilson1974,batterman2002}. Termination is the further assumption that refinement ends in a bottom scale, a finite scale beneath which there is no description; a continuum's pointwise field is the limit of its scales, not a bottom. General relativity is silent on it, and models with a minimal length make it~\cite{hossenfelder2013}.
+
+\begin{definition}[scope]\label{def:scope}
+Relative to a cut structure, a statement has a place on two axes\claim{scope.two-axes}. On the ordering axis it is order-free if a reading on one admissible cut decides it, and ordered if deciding it takes two cuts and a clock between them. On the extent axis it is pointwise if neighbourhoods of points decide it, and whole-cut if it needs the whole cut or a closed piece of it, as an integral or an elliptic problem does. A constraint is globally representable on an axis when it has a form at the order-free or whole-cut end, and locally representable when it has one at the ordered or pointwise end. It is both when it has forms at both ends joined by an identity, whose condition is where the forms part. The test on the ordering axis is whether the statement can be made on every admissible cut without naming one. Gauss's law shows why one axis is not enough: both of its forms pass that test, since each is decided on any one instant's slice, whichever it is, yet one is decided at points and the other only on closed surfaces. The extent axis separates them, and the divergence theorem, which needs closure, is the identity that makes Gauss's law both.
+\end{definition}
+
+Lange, Ross and Einstein sort along other axes, which cross this one. Lange ranks constraints by modal strength, conservation laws above the dynamical laws they constrain~\cite{lange2009}. Rank says how necessary a constraint is, not where it can be stated: Noether's charge and current share one rank and sit at opposite ends of the extent axis. Ross sorts explanatory constraints as law-based, mathematical or causal~\cite{ross2023}; Gauss's law is law-based and both. Einstein's distinction between principle and constructive theories~\cite{einstein1919,giovanelli2020} sorts whole theories by method, and general relativity, a principle theory, holds both scopes. Antoniou divides a theory into constitutive and nomic structure and makes whether a principle is a law or an initial condition depend on the theory, so the cosmological principle is lawlike in Friedmann cosmology and an initial condition in general relativity~\cite{antoniou2025}. The classification makes scope depend on the formalism in the same way, on another axis and with a test.
+
+\begin{lemma}[the gallery on two axes]\label{lem:two-axes}
+The gallery's forms sit on the two axes as Table~\ref{tab:two-axes} records, each placement read off what decides the form\claim{gallery.two-axes}. Gauss's law splits on extent alone and the Friedmann case on ordering alone; Noether's theorem, general relativity and incompressible flow split on both, and their signal speeds part the last two: general relativity's constraints, whole-cut to solve, enter its evolution only as conditions the evolution preserves, while incompressible flow's pressure enters at once. Figure~\ref{fig:two-axes} draws the placement.
+\end{lemma}
+
+\begin{table}[htbp]
+\caption{The gallery on two axes. Each form's place follows from what decides it, and Gauss's law is the case a single axis cannot sort.}\label{tab:two-axes}
+\footnotesize
+\input{../tables/gallery-two-axes}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../figures/the-gallery-on-two-axes.pdf}
+\caption{The gallery on two axes: Gauss's law splits on extent alone and the Friedmann case on ordering alone, while Noether's theorem, general relativity and incompressible flow split on both, their signal speeds, marked in each panel, parting the last two}\label{fig:two-axes}
+\end{figure}
+
+Finite reach is why the scope of time differs across the cases. With a finite signal speed the cone holds at every event without naming a slice, so finite reach is order-free too. The time order of separated events needs a slice and is ordered, so it is a local reading: finite reach supplies no preferred slicing, and a theory has one only by positing it, as de Broglie–Bohm theory does (\S\ref{sec:join}). Quantum field theory has finite reach in this sense, as its algebraic form above states, so its correlations carry no signal; Bell's local causality, which those correlations violate when settings are independent of the state, is a stronger condition, and \S\ref{sec:demonstrations} returns to it\claim{finite-reach.quantum-fields}. Stated on the cut structure, finite reach is the condition that no whole-cut quantity the solutions fix enters the evolution at once. The whole-cut constraints of general relativity and Maxwell's theory enter only as conditions the evolution preserves, while in incompressible flow, with no finite signal speed, every site shares one instant and the pressure acts on all of them together.
+
+The later sections need three representations typed apart. A constraint needs no ordering: it says which solutions are admitted. A generator produces a next state from a state, and its steps compose only along an ordering, so a generator is a constraint together with a clock. A reading sits at a cut. Global representability is therefore not global generation. A globally representable constraint is clock-free, while a generator of the whole presupposes one ordering advancing the whole, which finite reach denies to every site, since no site holds the now. Wharton urges physics to trade the generator schema for one solved all at once~\cite{wharton2015}; the typing states what each schema presupposes, which is what \S\ref{sec:join} uses.

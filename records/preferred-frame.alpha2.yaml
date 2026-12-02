@@ -1,0 +1,56 @@
+# The preferred-frame parameter alpha2, bounded by solitary pulsars' spins and by the Sun's.
+kind: bound
+role: tests
+quantity: "α2, the post-Newtonian preferred-frame parameter of spin precession"
+unit: "1"
+source: "Will 2014, Living Rev. Relativ. 17:4, with the pulsar source it cites"
+identifier: "doi:10.12942/lrr-2014-4; arXiv:1403.7377v1 (the only version)"
+checked: text
+checked_against: "Will 2014's text, Table 4 and section 4.3.2 (arXiv:1403.7377v1); Shao and others 2013's abstract and text (arXiv:1307.2552v1, Class. Quantum Grav. 30, 165019); Shao and Wex 2012's section 1 for the Sun's alignment"
+measured: "the pulse profiles of the solitary millisecond pulsars B1937+21 and J1744−1134 over some fifteen years at the Effelsberg telescope, which a precession of the spin about the pulsar's motion against a preferred frame would change; and the alignment of the Sun's spin with the solar system's angular momentum"
+chain:
+  - link: "the pulse profiles' constancy, and the pulsars' velocities against the cosmic background"
+    type: apparatus
+  - link: "the alignment of the Sun's spin and the planets' angular momentum when the solar system formed, an astrophysical assumption the same under every reading"
+    type: apparatus
+  - link: "the spin's precession by a motion against a preferred frame, in the parametrized post-Newtonian equations"
+    type: interpreted
+    model: "the parametrized post-Newtonian preferred-frame terms"
+    sanctioned: coincides
+    why: "both systems' α1 to α3 are computed from a moving point mass read through the same parametrized metric"
+forms:
+  - id: will-pulsars
+    label: "Will 2014, Table 4, millisecond pulsars: |α2| below 2 × 10⁻⁹"
+    where: "Table 4, α2, millisecond pulsars; the table states no confidence"
+    limit: 2.0e-9
+    confidence: null
+    chain:
+      - link: "a bound on the pulsars' strong-field α̂2 read as one on α2"
+        type: interpreted
+        model: "the strong-field α̂2 read as the weak-field α2"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered]
+        why: "Will treats these as bounds on the standard parameters, noting that they strictly bound strong-field analogues (section 4.3.2); the filtered system's α̂2 for a neutron star is not computed, while the field equations' boosted rest field holds at any field strength"
+  - id: shao
+    label: "Shao and others 2013, B1937+21 and J1744−1134 combined: |α̂2| below 1.6 × 10⁻⁹ at 95%"
+    where: "abstract"
+    source: "Shao and others 2013, Class. Quantum Grav. 30:165019"
+    identifier: "doi:10.1088/0264-9381/30/16/165019; arXiv:1307.2552v1"
+    limit: 1.6e-9
+    confidence: 0.95
+    chain:
+      - link: "a bound on the pulsars' strong-field α̂2 read as one on α2"
+        type: interpreted
+        model: "the strong-field α̂2 read as the weak-field α2"
+        sanctioned: stepping stone
+        moves_verdict: true
+        readings: [filtered]
+        why: "the filtered system's α̂2 for a neutron star is not computed; the field equations' boosted rest field holds at any field strength"
+  - id: sun-quoted
+    label: "the Sun's spin, as Shao and Wex 2012 quote Nordtvedt: |α2| below 2.4 × 10⁻⁷"
+    where: "Shao and Wex 2012, section 1 and their Eq. (2), quoting their reference 42; no confidence stated"
+    source: "Shao and Wex 2012, Class. Quantum Grav. 29:215018, quoting Nordtvedt"
+    identifier: "arXiv:1209.4503v1 (secondary for Nordtvedt's analysis)"
+    limit: 2.4e-7
+    confidence: null

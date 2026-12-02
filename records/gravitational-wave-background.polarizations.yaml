@@ -1,0 +1,37 @@
+# A search for non-tensor polarizations not tied to a source: the isotropic background's upper limits.
+kind: bound
+role: annotation
+quantity: "Ω_ref,p(25 Hz), each polarization's share of an isotropic gravitational-wave background's energy density"
+unit: "1"
+source: "the LIGO–Virgo–KAGRA upper limits on the isotropic background through April 2025 (2026)"
+identifier: "arXiv:2608.23477v1"
+checked: text
+checked_against: "the arXiv text: section C, non-GR polarizations, and Table V (95% upper limits for a mixed-polarization background)"
+measured: "the cross-correlation of the detectors' strain from the first to the fourth observing run's first part"
+annotation: "the tensor sector's free completions admit source-less waves of further polarizations under some completions; nothing rests on this record, which bounds a background no reading predicts the size of"
+chain:
+  - link: "the detectors' cross-correlation and the overlap reduction functions for tensor, vector and scalar polarizations"
+    type: apparatus
+  - link: "a power-law background with a mixture of polarizations, log-uniform priors"
+    type: interpreted
+    model: "the background's power-law model"
+    sanctioned: stepping stone
+    moves_verdict: false
+    why: "an annotation, with no reading set against it"
+forms:
+  - id: vector
+    label: "the vector component, below 2.7 × 10⁻⁹ at 95%"
+    where: "Table V, the row Vector, O1–O4c1"
+    upper: 2.7e-9
+    confidence: 0.95
+  - id: scalar
+    label: "the scalar component, below 6.9 × 10⁻⁹ at 95%"
+    where: "Table V, the row Scalar, O1–O4c1"
+    upper: 6.9e-9
+    confidence: 0.95
+  - id: tensor
+    label: "the tensor component, below 2.7 × 10⁻⁹ at 95%"
+    where: "Table V, the row Tensor, O1–O4c1"
+    upper: 2.7e-9
+    confidence: 0.95
+notes: "The source's Bayes factor of non-GR against GR-consistent polarization models, log10 B = −0.498 ± 0.010, it reads as dominated by the Occam penalty in the absence of a detection."

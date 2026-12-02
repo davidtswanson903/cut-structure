@@ -1,0 +1,25 @@
+# The electron's magnetic moment, g/2, from one electron in a Penning trap.
+kind: measurement
+role: selects
+quantity: "g/2, the electron's magnetic moment in Bohr magnetons"
+unit: "1"
+source: "Fan and others 2023, Phys. Rev. Lett. 130:071801"
+identifier: "doi:10.1103/PhysRevLett.130.071801; arXiv:2209.13084v2"
+checked: text
+checked_against: "the arXiv text (v2): its abstract and Eq. (6); the published version not compared"
+measured: "the cyclotron and anomaly (spin-flip less cyclotron) frequencies of one electron in a Penning trap, a quantum cyclotron, with the cavity's shifts of the cyclotron frequency"
+chain:
+  - link: "the trap's frequencies, the cavity shifts, the magnetic field's drift and the relativistic shift of the cyclotron frequency"
+    type: apparatus
+  - link: "g/2 from the ratio of the anomaly frequency to the cyclotron frequency, by the trap's own relations"
+    type: apparatus
+selects:
+  freedom: "κ, the Pauli term's strength, g/2 = 1 + κ"
+  offset: 1.0
+forms:
+  - id: fan
+    label: "g/2 = 1.001 159 652 180 59 (13), 0.13 parts per trillion"
+    where: "abstract; Eq. (6)"
+    value: 1.00115965218059
+    uncertainty: 1.3e-13
+notes: "Dirac's anticommuting readings give g = 2 at minimal coupling, in both systems' quantized readings and in standard quantum theory alike; the measured g/2 exceeds one by 1.16 × 10⁻³, which a Pauli term of strength κ supplies (one freedom, set by this record), or which quantum electrodynamics computes from the quantized field's radiative corrections with the fine-structure constant from another measurement (the source compares the Standard Model's prediction so). The second is the step the paper calls the twist quantized as electrodynamics is; it is not computed here. General relativity states no magnetic moment."

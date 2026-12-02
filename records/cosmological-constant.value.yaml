@@ -1,0 +1,58 @@
+# The cosmological constant as the Lambda-CDM fit gives it: context, never a conformance target.
+kind: measurement
+role: context
+quantity: "Ω_Λ, with H₀ beside it, from which Λ = 3Ω_ΛH₀²/c²"
+unit: "1 (Ω_Λ); km s⁻¹ Mpc⁻¹ (H₀)"
+source: "Planck Collaboration 2020, Astron. Astrophys. 641:A6 (Planck 2018 results VI, cosmological parameters)"
+identifier: "doi:10.1051/0004-6361/201833910; arXiv:1807.06209v4"
+checked: text
+checked_against: "the arXiv text (v4): Table 2 (68% intervals for the base ΛCDM model from the Planck power spectra, with lensing and BAO), Eqs. (14) and (15); the published version not compared"
+measured: "the cosmic microwave background's temperature and polarization power spectra and its lensing reconstruction, with baryon acoustic oscillations in one combination"
+context: "Λ is a parameter of the ΛCDM fit, read here as context for the zero-point miss and for the sign the closed whole's constant takes, never as a target"
+chain:
+  - link: "the maps, the beams, the foregrounds and the likelihoods"
+    type: apparatus
+  - link: "the six-parameter ΛCDM model fitted to the spectra, Ω_Λ and H₀ among its derived parameters"
+    type: interpreted
+    model: "the base ΛCDM model"
+    sanctioned: stepping stone
+    moves_verdict: false
+    why: "context, which no verdict rests on: the miss is about 120 orders, and any fit's Λ moves it by the logarithm of its ratio"
+forms:
+  - id: tt-te-ee-lowe-lensing
+    label: "TT,TE,EE+lowE+lensing, the baseline: Ω_Λ = 0.6847 ± 0.0073, H₀ = 67.36 ± 0.54"
+    where: "Table 2, the column TT,TE,EE+lowE+lensing; Eqs. (14) and (15)"
+    value: 0.6847
+    uncertainty: 0.0073
+    hubble: {value: 67.36, uncertainty: 0.54}
+  - id: tt-te-ee-lowe-lensing-bao
+    label: "with BAO: Ω_Λ = 0.6889 ± 0.0056, H₀ = 67.66 ± 0.42"
+    where: "Table 2, the column TT,TE,EE+lowE+lensing+BAO"
+    value: 0.6889
+    uncertainty: 0.0056
+    hubble: {value: 67.66, uncertainty: 0.42}
+  - id: tt-te-ee-lowe
+    label: "TT,TE,EE+lowE: Ω_Λ = 0.6834 ± 0.0084, H₀ = 67.27 ± 0.60"
+    where: "Table 2, the column TT,TE,EE+lowE"
+    value: 0.6834
+    uncertainty: 0.0084
+    hubble: {value: 67.27, uncertainty: 0.60}
+  - id: tt-lowe
+    label: "TT+lowE: Ω_Λ = 0.679 ± 0.013, H₀ = 66.88 ± 0.92"
+    where: "Table 2, the column TT+lowE"
+    value: 0.679
+    uncertainty: 0.013
+    hubble: {value: 66.88, uncertainty: 0.92}
+  - id: te-lowe
+    label: "TE+lowE: Ω_Λ = 0.699 ± 0.012, H₀ = 68.44 ± 0.91"
+    where: "Table 2, the column TE+lowE"
+    value: 0.699
+    uncertainty: 0.012
+    hubble: {value: 68.44, uncertainty: 0.91}
+  - id: ee-lowe
+    label: "EE+lowE: Ω_Λ = 0.711 (+0.033, −0.026), H₀ = 69.9 ± 2.7"
+    where: "Table 2, the column EE+lowE"
+    value: 0.711
+    uncertainty: [0.026, 0.033]
+    hubble: {value: 69.9, uncertainty: 2.7}
+notes: "The baseline, listed first, is the fit entered for the zero-point miss and the one the computation reads; the paper cites no fit. Ω_Λ's and H₀'s errors are correlated in the fit; Λ's error treats them as independent, as the computation states, which moves the miss's error, not its size."

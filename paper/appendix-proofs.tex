@@ -1,0 +1,52 @@
+% paper/appendix-proofs.tex, one part of the manuscript
+
+
+\section{Proofs}\label{app:proofs}
+
+\noindent\textbf{Proof of Lemma~\ref{lem:two-axes}}, one line per case, each placement read off what decides the form under Definition~\ref{def:scope}'s two tests.
+
+\begin{itemize}
+\item Noether's theorem: the charge is decided on one slice and its conservation needs two, and the current is decided at points while the charge is an integral over the slice, so the case splits on both axes.
+\item Gauss's law: each form is decided on any one instant's slice, so both are order-free, while the differential form is decided at points when checked and over the whole slice when solved for the field's longitudinal part, and the integral form only on a closed surface, so the case splits on extent alone.
+\item General relativity: the constraints hold on every slice without naming one, while the evolution takes two slices and a foliation between them. The constraints are checked at points and solved over the whole slice, so the case splits on both axes.
+\item Incompressible flow: the divergence-free condition holds at each instant and the momentum equation advances it. The condition is decided at points while the pressure is fixed by the whole field at once, so the case splits on both axes.
+\item The Friedmann case: the constraint holds on each slice and the acceleration equation carries it to the next, and homogeneity makes a point and the whole slice decide alike, so the case splits on ordering alone. $\blacksquare$
+\end{itemize}
+
+\noindent\textbf{Proof of Theorem~\ref{thm:degree-identity}.} Write $f(\sigma)$ for the value along the branch, $f(x(\sigma), \sigma b, q(\sigma))$. The chain rule gives
+
+\begin{equation}\label{eq:A1}
+\frac{df}{d\sigma} = \partial_x f\cdot x'(\sigma) + \partial_y f\cdot b + \partial_q f\cdot q'(\sigma) \tag{A1}
+\end{equation}
+
+The first term vanishes by stationarity in the members. By \eqref{eq:4} the third is $\mu^{\top }DC q'$, which is $\mu$ applied to the derivative of $C(q(\sigma))$, and feasibility holds $C(q(\sigma))$ at zero for every $\sigma$, so it vanishes too. The boundary's term is what is left. Each share is positively homogeneous of degree $p_{s}$ in members and boundary jointly, so differentiating \eqref{eq:4}'s homogeneity in $\lambda$ at $\lambda = 1$ gives Euler's identity:
+
+\begin{equation}\label{eq:A2}
+p_s\, f_s(x, y, q) = \partial_x f_s\cdot x + \partial_y f_s\cdot y \tag{A2}
+\end{equation}
+
+Summed over the shares at $(x(\sigma), \sigma b, q(\sigma))$, the members' term vanishes again, and $y = \sigma b$ makes the boundary's term $\sigma$ times the one left in \eqref{eq:A1}. Dividing by $\sigma$ gives \eqref{eq:5}. $\blacksquare$
+
+The proof uses each share's differentiability only on an open set closed under the scaling, where \eqref{eq:A2} holds, so a share of negative degree, such as matter's share in \S\ref{sec:theorem}, need not be defined at zero. The repository checks Theorem~\ref{thm:degree-identity}, both corollaries and Lemma~\ref{lem:independence} in Lean with no gaps.
+
+\noindent\textbf{Proof of Corollary~\ref{cor:closed}.} With no boundary, \eqref{eq:A2} summed over the shares at a point stationary in the members gives $\sum_{s} p_{s} f_{s} = \partial_{x}f\cdot x = 0$, which is \eqref{eq:6}. $\blacksquare$
+
+\noindent\textbf{Proof of Lemma~\ref{lem:independence}.} Let $a_{1} > a_{2} > \cdots > a_{k}$ be distinct powers whose combination vanishes on the positive reals. Putting $t = \eu^{s}$ turns it into a combination of exponentials that vanishes on the whole line:
+
+\begin{equation}\label{eq:A3}
+\sum_i c_i\, t^{a_i} = 0 \;\; (t > 0) \;\;\Longrightarrow\;\; \sum_i c_i\, e^{a_i s} = 0 \;\; (s \in \mathbb{R}) \tag{A3}
+\end{equation}
+
+Dividing by the fastest exponential and letting $s$ grow leaves $c_{1} = 0$, and induction on $k$ gives every $c_{i} = 0$. $\blacksquare$
+
+\noindent\textbf{Proof of Corollary~\ref{cor:rays}.} Collect the shares of each degree $p$ into a class $F_{p}$, so that $f = \sum_{p} F_{p}$ and, along the ray through a point $(x, q)$, $f(\lambda x, q) = \sum_{p} \lambda^{p} F_{p}(x, q)$. The members' gradient of a class of degree $p$ has degree $p - 1$, while the coordinates do not scale:
+
+\begin{equation}\label{eq:A4}
+\partial_x f(\lambda x, q) = \sum_p \lambda^{p-1}\,\partial_x F_p(x, q), \qquad \partial_q f(\lambda x, q) = \sum_p \lambda^{p}\,\partial_q F_p(x, q) \tag{A4}
+\end{equation}
+
+By Lemma~\ref{lem:independence}, applied to each component, the first vanishes for every $\lambda > 0$ exactly when each $\partial_{x}F_{p}$ does. The second must lie in the row space of $DC(q)$ for every $\lambda$, since $q$ stays fixed along the ray. Projecting it onto that space's orthogonal complement and applying Lemma~\ref{lem:independence} again puts each class's term in the row space. So the ray is stationary exactly when each class is stationary by itself. Each class then satisfies Euler's identity with no boundary, $p F_{p} = \partial_{x}F_{p}\cdot x = 0$, so $F_{p} = 0$ for every $p \neq 0$. With a single degree $p \neq 0$, $f = F_{p}$, stationarity at $x$ makes the whole ray stationary by \eqref{eq:A4}, and $f(\lambda x, q) = \lambda^{p} f(x, q) = 0$ along it. $\blacksquare$
+
+\noindent\textbf{Proof of Lemma~\ref{lem:non-gluing}.} Let the pieces $R_{i}$ of the cut $\Sigma$ meet along interfaces $I$. Exactness on each piece, the first equation of \eqref{eq:9}, gives $Q(R_{i}) \approx \oint j\cdot\dd A$ over $\partial R_{i}$. A piece's boundary is $\Sigma$'s outer boundary where it reaches it and interfaces elsewhere, and each interface bounds two pieces whose area elements are opposite, $\dd A_{2} = -\dd A_{1}$. Summing over the pieces, the outer parts give the flux through $\partial\Sigma$ and each interface gives $\int (j_{1} - j_{2})\cdot\dd A_{1}$ over $I$, the second equation of \eqref{eq:9}. A flux that jumps across $I$ has a distributional divergence with a surface source $(j_{2} - j_{1})\cdot n_{1}$ on $I$, $n_{1}$ being the unit normal out of the first piece. The composed object therefore meets the constraint on the whole only if the normal fluxes agree across every interface. With every interface term zero the pieces' quantities sum to the flux through $\partial\Sigma$, and a closed cut has no outer boundary, so they sum to zero. $\blacksquare$
+
+The repository computes the discrete form, on a graph of cells whose edges carry fluxes. On a closed graph the total charge vanishes, a piece's charge equals the flux through its interfaces, and a mismatch on an interface edge acts there as a source. It proves the discrete form in Lean.

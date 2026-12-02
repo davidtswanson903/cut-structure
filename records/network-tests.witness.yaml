@@ -1,0 +1,23 @@
+# A photonic network's test of real quantum theory: the witness W of entanglement swapping.
+kind: measurement
+role: tests
+quantity: "W, the entanglement-swapping network's witness of complex numbers"
+unit: "1"
+source: "Li and others 2022, Phys. Rev. Lett. 128:040402"
+identifier: "doi:10.1103/PhysRevLett.128.040402; arXiv:2111.15128v1 (the only version)"
+checked: text
+checked_against: "the arXiv text: its abstract, Eqs. (1) to (3) and the results (W_EXP with one standard deviation, the real bound, complex quantum theory's value); the published version not compared"
+measured: "four-photon coincidences in an optical network: two sources each emitting an entangled pair, a Bell-state measurement on one photon from each, and the outer photons measured in settings switched every 30 seconds"
+chain:
+  - link: "the sources' state fidelities (above 0.99), the interference's visibility, the detectors and the settings"
+    type: apparatus
+  - link: "the two sources independent, enforced by the absence of coherence between the lasers' pulses; the real-number bound holds only for independent sources"
+    type: apparatus
+forms:
+  - id: li
+    label: "W = 0.8508 ± 0.0218, against the real bound 0.7486 and complex quantum theory's 0.8971"
+    where: "abstract; the results paragraph (4.70 standard deviations above the real bound)"
+    value: 0.8508
+    uncertainty: 0.0218
+    real_bound: 0.7486
+notes: "The witness's real-number bound, over every real strategy with independent sources, is the source's (Renou and others' bound, computed by them); the deposit computes the network under one quarter turn for the whole, (6√2 − 4)/5 = complex quantum theory's, and under a turn per source, (4√2 − 4)/5, at these settings. A W below complex quantum theory's is the source's conditions: its emulation with the measured visibilities gives the value it expects. The paper cites no figure."

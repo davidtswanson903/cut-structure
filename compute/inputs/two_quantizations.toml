@@ -1,0 +1,22 @@
+# One classical oscillator quantized twice, in Schrödinger's representation and in the polymer representation: the
+# settings the computation reads. Energies are in units of ħω and lengths in units of the oscillator length
+# ℓ = (ħ/mω)^(1/2), so the polymer scale enters as μ/ℓ. None of these is a measured value; nothing in the classical
+# oscillator sets μ.
+
+# The scale at which the paper states the levels, μ = ℓ/denominator.
+scale_denominator = 2
+
+# The levels computed at that scale, n = 0, 1, ..., levels - 1.
+levels = 4
+
+# The superselection sectors read: the lattice x = (x0 + j)μ for x0 = k/(2 sectors_between) with k = 0 ... sectors_between,
+# from the periodic sector (x0 = 0) to the antiperiodic one (x0 = 1/2); parity maps x0 to 1 - x0, so these cover all.
+sectors_between = 8
+
+# The lattice reaches this many oscillator lengths each side of x = 0, and its levels are found to this many digits.
+reach = 20.0
+digits = 30
+
+# The small scales μ/ℓ at which the exact levels are fitted for the μ² term, and the levels fitted.
+fit_scales = [0.04, 0.05, 0.06, 0.08, 0.10, 0.12]
+fit_levels = 5

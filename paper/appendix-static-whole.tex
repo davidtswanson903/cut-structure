@@ -1,0 +1,20 @@
+% paper/appendix-static-whole.tex, one part of the manuscript
+
+
+\section{The filtered system's constant on a closed whole}\label{app:static-whole}
+
+On a closed whole the depth's equation in \eqref{eq:14}, $\nabla^{2}U = \Lambda - S$, integrates to zero on its left side, so it is solvable only at $\Lambda = \bar{S}$, the source's mean over the whole. Three facts follow. The source is a mean square of the rotation of the flow beneath, so $\Lambda$ is never negative, and it vanishes only where that flow is irrotational everywhere. A uniform change of $S$ by $\delta$ moves $\Lambda$ by $\delta$ and leaves $U$ as it was, so the depth has no homogeneous mode: solvability removes the mode in which Eddington found Einstein's universe unstable~\cite{eddington1930}, rather than stabilizing it. And $\Lambda$ is constant only while $\bar{S}$ is, which the dynamics of the flow beneath do not keep. With $\omega = \nabla\times b'$ its vorticity and $\Omega = \langle|\omega|^{2}\rangle$ its mean enstrophy, the ideal dynamics of an incompressible flow on a periodic box give
+
+\begin{equation}\label{eq:C1}
+\frac{d\Omega}{dt} = 2\,\big\langle \boldsymbol\omega\cdot \mathsf{e}\,\boldsymbol\omega \big\rangle, \qquad \mathsf{e} = \tfrac12\big(\nabla\mathbf b' + (\nabla\mathbf b')^{\top}\big) \tag{C1}
+\end{equation}
+
+Here $\mathsf{e}$ is the rate of strain, so $\Omega$ rises wherever vortex lines are stretched on average. From the Taylor–Green flow~\cite{taylor1937}, whose enstrophy growth under ideal dynamics is a standard test~\cite{brachet1983}, $\Omega$ rises to \val{enstrophy.ratio} times its initial value by $t = \val{enstrophy.agreement-time}$ in units of the flow's length and speed\claim{filtered.enstrophy-budget}. The $\val{enstrophy.coarse-resolution}^{3}$ and $\val{enstrophy.fine-resolution}^{3}$ computations agree there within \val{enstrophy.agreement-per-cent} per cent, and both hold the energy to better than one part in $10^{\val{enstrophy.energy-drift-orders}}$ (Fig.~\ref{fig:static-whole})\claim{filtered.enstrophy-budget}. Since $\bar{S} = \Omega/8c^{2}$, the $\Lambda$ that solvability needs would rise by the same factor. The constant is therefore the static whole's and not the evolution's, while general relativity's constraints are carried by its evolution (\S\ref{sec:gallery}). The repository proves the three facts in Lean on the lattice and the torus, and it generates the figure from the computation.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../figures/the-constant-is-the-static-wholes.pdf}
+\caption{The filtered system's constant on a closed whole: the mean enstrophy of the Taylor–Green flow under ideal dynamics on a periodic box, $\Omega(t)/\Omega(0)$ at $N = \val{enstrophy.coarse-resolution}$ and \val{enstrophy.fine-resolution}, rising to \val{enstrophy.ratio} by $t = \val{enstrophy.agreement-time}$, against the constant line that a fixed $\Lambda$ would need\claim{filtered.enstrophy-budget}}\label{fig:static-whole}
+\end{figure}
+
+The field equations meet the same lemma in their static scalar part. Their trace equation, held on the whole, enters the constant with the factor \val{field.trace-equation.constant-factor}: at linear order its static part reads $\nabla^{2}U = \val{field.trace-equation.constant-factor}\Lambda - 4\pi G\rho/c^{2}$, and exactly the curvature over a closed whole's proper volume is a divergence, so $\Lambda = \val{field.closed-whole.constant-coefficient}\pi G\bar{\rho}/c^{2}$ with $\bar{\rho}$ the content's mean over that volume, and the whole fixes the trace equation's constant of integration at the opposite sign from Einstein's; as in the filtered system, a uniform change of the content moves the constant and leaves the depth as it was\claim{field.closed-whole-solvability, field.trace-static-part, field.trace-on-the-whole}.

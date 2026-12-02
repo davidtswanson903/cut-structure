@@ -1,0 +1,1925 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+title: 'Global constraints, local readings: computations, measurement records and Lean 4 proofs'
+type: software
+authors:
+- family-names: Swanson
+  given-names: David T.
+  orcid: https://orcid.org/0009-0003-0580-6476
+version: 1.0.2
+date-released: '2026-12-01'
+license: MIT
+repository-code: https://github.com/davidtswanson903/cut-structure
+doi: 10.5281/zenodo.24738826
+keywords:
+- Lean 4
+- Mathlib
+- formal verification
+- reproducibility
+- parametrized post-Newtonian formalism
+- exponential metric
+- black hole shadow
+- quasinormal modes
+- gravitational waves
+- Taylor–Green vortex
+- enstrophy
+- Germano identity
+- CHSH inequality
+- Bell test
+- polymer quantization
+- Mathieu equation
+- teleparallel gravity
+- tetrad
+- Shapiro delay
+- perihelion precession
+- Gravity Probe B
+- GW170817
+- binary pulsars
+- Event Horizon Telescope
+- inverse-square law
+- electron magnetic moment
+abstract: 'What it is. The reproducibility package for the paper “Global constraints, local readings:
+  where physical formalisms are stretched, replaced, or silent”: Lean 4 proofs of the paper''s theorem
+  and lemmas against Mathlib, the computations that generate every number, table and figure the paper
+  prints, and the measurement records those numbers are set against. It builds alone and depends on no
+  other repository.
+
+
+  What it proves. In Lean 4 with Mathlib, with no sorry and no added axioms: the degree identity df/dσ
+  = (1/σ) Σ p_s f_s for a stationary sum of positively homogeneous terms with a rescaled boundary, its
+  closed case Σ p_s f_s = 0, the scale-free stationary ray of a single degree, and the linear independence
+  of distinct real powers; that over finitely many pieces with linear constraints, a whole-cut constraint
+  is not decided by the pieces'' readings without interface data; Poisson solvability on a periodic lattice
+  and on the torus only at the source''s mean, with the constant''s sign; the Germano identity, the additivity
+  of depths over bands, and of ln γ for motions at right angles; the local CHSH bound of 2 for settings
+  independent of the state; the two-ended weight''s normalization, no-signalling marginals and correlation;
+  the transverse-traceless projector''s idempotence and trace two; the exponential metric''s post-Newtonian
+  coefficients and the regress limit (1 − U/2n)^(2n) → e^(−U), with β at n levels; and the two real heat
+  equations that give continuity and Hamilton–Jacobi, with the single sign the time reading changes.
+
+
+  What it computes. For both constraint systems against general relativity: the post-Newtonian parameters
+  γ, β and α₁ to α₃; the exponential metric''s second-order coefficients, −g_tt''s U³ coefficient −4/3
+  against −3/2, the spatial U² coefficient 2 against 3/2, and light''s next-order deflection at 16/15
+  of general relativity''s; the strong field at eikonal order, with the throat, the photon sphere, a shadow
+  radius of 2eGM/c² against 3√3GM/c² and a ringdown at 0.956 of general relativity''s at fixed mass; and
+  the wave speed, polarization count and quadrupole power. Also: β at n levels and the bound of 2,381
+  levels from the measured β; Poisson solvability on a closed whole, and the Taylor–Green enstrophy budget
+  on a periodic box at 96³ and 128³, the two agreeing within 0.7 per cent; the two-ended weight''s correlation
+  E = −cos(a − b) and its CHSH value 2√2; the branch phases of gravity''s constraint read classically
+  and as an operator; a network test of real quantum theory scored with one complex unit for the whole
+  against one per source; one oscillator in the Schrödinger and polymer representations, checked against
+  exact Mathieu levels; the teleparallel identity for a generic tetrad; and the five-case gallery sorted
+  on two axes. Every computation reaches its value a second way where one exists.
+
+
+  Records. The Cassini Shapiro delay (Bertotti, Iess and Tortora 2003); Mercury''s perihelion from MESSENGER
+  ranging (Park et al. 2017); the preferred-frame bounds (Will 2014); Gravity Probe B''s frame dragging
+  (Everitt et al. 2011); GW170817 with GRB 170817A (Abbott et al. 2017); polarization tests in the LIGO–Virgo–KAGRA
+  network; binary-pulsar orbital decay (Weisberg and Huang 2016; Kramer et al. 2021); the Event Horizon
+  Telescope shadows of M87* and Sgr A*; LIGO–Virgo–KAGRA ringdown analyses; the short-range inverse-square
+  test (Lee et al. 2020); the electron''s magnetic moment (Fan et al. 2023); loophole-free and cosmic
+  Bell tests (Hensen et al. 2015; Rauch et al. 2018); and network tests of real quantum theory (Li et
+  al. 2022; Chen et al. 2022). Beside them sit the bound on a drift of G from lunar laser ranging and
+  the ephemerides (Biskupek, Müller and Torre 2021; Genova et al. 2018), the limits on the gravitational-wave
+  background''s polarizations, the Planck value of the cosmological constant as context, and two records
+  stating that no measurement yet exists, a gravity-induced entanglement witness and a clock comparison
+  at second order in the redshift. Each is stored with its value, uncertainty, source and how the source
+  was checked, and each computed value is set against it in standard errors.
+
+
+  What it is not. It is not a numerical-relativity code, a turbulence solver or a general library: each
+  computation reproduces a number the paper prints.
+
+
+  Check. lake build in lean/ builds every proof with no sorry and no added axiom; make numbers regenerates
+  paper/numbers.tex; make check reports each computed value''s second route; make conformance writes the
+  table of deviations.
+
+
+  Relation. It supplements the paper, whose data statement cites this archive, and each record carries
+  the other''s DOI in its related works.'
+references:
+- type: book
+  authors:
+  - family-names: Jackson
+    given-names: John David
+  title: Classical electrodynamics
+  publisher:
+    name: Wiley
+  year: 1999
+  edition: 3rd
+  isbn: 047130932X
+  url: https://openlibrary.org/books/OL699118M
+- type: generic
+  authors:
+  - family-names: Arnowitt
+    given-names: R.
+  - family-names: Deser
+    given-names: S.
+  - family-names: Misner
+    given-names: C. W.
+  title: The Dynamics of General Relativity
+  collection-title: 'Gravitation: An Introduction to Current Research'
+  publisher:
+    name: Wiley
+  year: 1962
+  start: 227
+  end: 265
+  url: https://arxiv.org/abs/gr-qc/0405109
+- type: generic
+  authors:
+  - family-names: Kuchař
+    given-names: K. V.
+  title: Time and interpretations of quantum gravity
+  collection-title: Proceedings of the 4th Canadian Conference on General Relativity and Relativistic
+    Astrophysics
+  publisher:
+    name: World Scientific
+  year: 1992
+  url: https://arxiv.org/abs/gr-qc/9210011v1
+- type: generic
+  authors:
+  - family-names: Isham
+    given-names: C. J.
+  title: Canonical Quantum Gravity and the Problem of Time
+  collection-title: Integrable Systems, Quantum Groups, and Quantum Field Theories
+  publisher:
+    name: Springer Netherlands
+  year: 1993
+  start: 157
+  end: 287
+  doi: 10.1007/978-94-011-1980-1_6
+  url: https://doi.org/10.1007/978-94-011-1980-1_6
+- type: generic
+  authors:
+  - family-names: Ellis
+    given-names: G. F. R.
+  title: 'Relativistic Cosmology: Its Nature, Aims and Problems'
+  collection-title: General Relativity and Gravitation
+  publisher:
+    name: Springer Netherlands
+  year: 1984
+  start: 215
+  end: 288
+  doi: 10.1007/978-94-009-6469-3_14
+  url: https://doi.org/10.1007/978-94-009-6469-3_14
+- type: article
+  authors:
+  - family-names: Buchert
+    given-names: Thomas
+  title: 'On Average Properties of Inhomogeneous Fluids in General Relativity: Dust Cosmologies'
+  journal: Gen. Relativ. Gravit.
+  year: 2000
+  volume: 32
+  issue: 1
+  start: 105
+  end: 125
+  doi: 10.1023/a:1001800617177
+  url: https://doi.org/10.1023/a:1001800617177
+- type: article
+  authors:
+  - family-names: Noether
+    given-names: Emmy
+  title: Invariante Variationsprobleme
+  journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische
+    Klasse
+  year: 1918
+  volume: 1918
+  start: 235
+  end: 257
+  url: https://archive.org/details/akademie-der-wissenschaften-zu-goettingen-nachrichten-2_1918
+- type: article
+  authors:
+  - family-names: Chorin
+    given-names: Alexandre Joel
+  title: Numerical solution of the Navier-Stokes equations
+  journal: Math. Comput.
+  year: 1968
+  volume: 22
+  issue: 104
+  start: 745
+  end: 762
+  doi: 10.1090/s0025-5718-1968-0242392-2
+  url: https://doi.org/10.1090/s0025-5718-1968-0242392-2
+- type: article
+  authors:
+  - family-names: Friedman
+    given-names: A.
+  title: Über die Krümmung des Raumes
+  journal: Zeitschrift für Physik
+  year: 1922
+  volume: 10
+  issue: 1
+  start: 377
+  end: 386
+  doi: 10.1007/bf01332580
+  url: https://doi.org/10.1007/bf01332580
+- type: book
+  authors:
+  - family-names: Gourgoulhon
+    given-names: Eric
+  title: '3+1 Formalism in General Relativity: Bases of Numerical Relativity'
+  publisher:
+    name: Springer Berlin Heidelberg
+  year: 2012
+  doi: 10.1007/978-3-642-24525-1
+  url: https://doi.org/10.1007/978-3-642-24525-1
+- type: book
+  authors:
+  - family-names: Wald
+    given-names: Robert M.
+  title: General Relativity
+  publisher:
+    name: University of Chicago Press
+  year: 1984
+  doi: 10.7208/chicago/9780226870373.001.0001
+  url: https://doi.org/10.7208/chicago/9780226870373.001.0001
+- type: article
+  authors:
+  - family-names: Témam
+    given-names: R.
+  title: Sur l'approximation de la solution des équations de Navier-Stokes par la méthode des pas fractionnaires
+    (II)
+  journal: Arch. Ration. Mech. Anal.
+  year: 1969
+  volume: 33
+  issue: 5
+  start: 377
+  end: 385
+  doi: 10.1007/bf00247696
+  url: https://doi.org/10.1007/bf00247696
+- type: article
+  authors:
+  - family-names: Klainerman
+    given-names: Sergiu
+  - family-names: Majda
+    given-names: Andrew
+  title: Singular limits of quasilinear hyperbolic systems with large parameters and the incompressible
+    limit of compressible fluids
+  journal: Commun. Pure Appl. Math.
+  year: 1981
+  volume: 34
+  issue: 4
+  start: 481
+  end: 524
+  doi: 10.1002/cpa.3160340405
+  url: https://doi.org/10.1002/cpa.3160340405
+- type: article
+  authors:
+  - family-names: Brill
+    given-names: O. L.
+  - family-names: Goodman
+    given-names: B.
+  title: Causality in the Coulomb Gauge
+  journal: Am. J. Phys.
+  year: 1967
+  volume: 35
+  issue: 9
+  start: 832
+  end: 837
+  doi: 10.1119/1.1974261
+  url: https://doi.org/10.1119/1.1974261
+- type: article
+  authors:
+  - family-names: Smarr
+    given-names: Larry
+  - family-names: York
+    given-names: James W.
+  title: Kinematical conditions in the construction of spacetime
+  journal: Phys. Rev. D
+  year: 1978
+  volume: 17
+  issue: 10
+  start: 2529
+  end: 2551
+  doi: 10.1103/physrevd.17.2529
+  url: https://doi.org/10.1103/physrevd.17.2529
+- type: book
+  authors:
+  - family-names: Henneaux
+    given-names: Marc
+  - family-names: Teitelboim
+    given-names: Claudio
+  title: Quantization of Gauge Systems
+  publisher:
+    name: Princeton University Press
+  year: 1992
+  doi: 10.1515/9780691213866
+  url: https://doi.org/10.1515/9780691213866
+- type: article
+  authors:
+  - family-names: Geroch
+    given-names: Robert
+  title: Domain of Dependence
+  journal: J. Math. Phys.
+  year: 1970
+  volume: 11
+  issue: 2
+  start: 437
+  end: 449
+  doi: 10.1063/1.1665157
+  url: https://doi.org/10.1063/1.1665157
+- type: article
+  authors:
+  - family-names: Haag
+    given-names: Rudolf
+  - family-names: Kastler
+    given-names: Daniel
+  title: An Algebraic Approach to Quantum Field Theory
+  journal: J. Math. Phys.
+  year: 1964
+  volume: 5
+  issue: 7
+  start: 848
+  end: 861
+  doi: 10.1063/1.1704187
+  url: https://doi.org/10.1063/1.1704187
+- type: article
+  authors:
+  - family-names: Brunetti
+    given-names: Romeo
+  - family-names: Fredenhagen
+    given-names: Klaus
+  - family-names: Verch
+    given-names: Rainer
+  title: The Generally Covariant Locality Principle – A New Paradigm for Local Quantum Field Theory
+  journal: Commun. Math. Phys.
+  year: 2003
+  volume: 237
+  issue: 1
+  start: 31
+  end: 68
+  doi: 10.1007/s00220-003-0815-7
+  url: https://doi.org/10.1007/s00220-003-0815-7
+- type: article
+  authors:
+  - family-names: Germano
+    given-names: M.
+  title: 'Turbulence: the filtering approach'
+  journal: J. Fluid Mech.
+  year: 1992
+  volume: 238
+  start: 325
+  end: 336
+  doi: 10.1017/s0022112092001733
+  url: https://doi.org/10.1017/s0022112092001733
+- type: article
+  authors:
+  - family-names: Isaacson
+    given-names: Richard A.
+  title: Gravitational Radiation in the Limit of High Frequency. II. Nonlinear Terms and the Effective
+    Stress Tensor
+  journal: Phys. Rev.
+  year: 1968
+  volume: 166
+  issue: 5
+  start: 1272
+  end: 1280
+  doi: 10.1103/physrev.166.1272
+  url: https://doi.org/10.1103/physrev.166.1272
+- type: article
+  authors:
+  - family-names: Green
+    given-names: Stephen R.
+  - family-names: Wald
+    given-names: Robert M.
+  title: New framework for analyzing the effects of small scale inhomogeneities in cosmology
+  journal: Phys. Rev. D
+  year: 2011
+  volume: 83
+  issue: 8
+  start: 84020
+  doi: 10.1103/physrevd.83.084020
+  url: https://doi.org/10.1103/physrevd.83.084020
+- type: article
+  authors:
+  - family-names: Wilson
+    given-names: K.G.
+  - family-names: Kogut
+    given-names: John B.
+  title: The renormalization group and the ε expansion
+  journal: Phys. Rep.
+  year: 1974
+  volume: 12
+  issue: 2
+  start: 75
+  end: 199
+  doi: 10.1016/0370-1573(74)90023-4
+  url: https://doi.org/10.1016/0370-1573(74)90023-4
+- type: book
+  authors:
+  - family-names: Batterman
+    given-names: Robert W.
+  title: 'The Devil in the Details: Asymptotic Reasoning in Explanation, Reduction, and Emergence'
+  publisher:
+    name: Oxford University Press
+  year: 2001
+  doi: 10.1093/0195146476.001.0001
+  url: https://doi.org/10.1093/0195146476.001.0001
+- type: article
+  authors:
+  - family-names: Hossenfelder
+    given-names: Sabine
+  title: Minimal Length Scale Scenarios for Quantum Gravity
+  journal: Living Rev. Relativ.
+  year: 2013
+  volume: 16
+  issue: 1
+  start: 2
+  doi: 10.12942/lrr-2013-2
+  url: https://doi.org/10.12942/lrr-2013-2
+- type: book
+  authors:
+  - family-names: Lange
+    given-names: Marc
+  title: 'Laws and Lawmakers: Science, Metaphysics, and the Laws of Nature'
+  publisher:
+    name: Oxford University Press
+  year: 2009
+  doi: 10.1093/acprof:oso/9780195328134.001.0001
+  url: https://doi.org/10.1093/acprof:oso/9780195328134.001.0001
+- type: article
+  authors:
+  - family-names: Ross
+    given-names: Lauren N.
+  title: 'The explanatory nature of constraints: Law-based, mathematical, and causal'
+  journal: Synthese
+  year: 2023
+  volume: 202
+  issue: 2
+  start: 56
+  doi: 10.1007/s11229-023-04281-5
+  url: https://doi.org/10.1007/s11229-023-04281-5
+- type: article
+  authors:
+  - family-names: Einstein
+    given-names: Albert
+  title: Time, Space, and Gravitation
+  journal: The Times (London)
+  year: 1919
+  url: https://en.wikisource.org/wiki/Time,_Space,_and_Gravitation
+- type: article
+  authors:
+  - family-names: Giovanelli
+    given-names: Marco
+  title: ‘Like thermodynamics before Boltzmann.’ On the emergence of Einstein's distinction between constructive
+    and principle theories
+  journal: 'Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of
+    Modern Physics'
+  year: 2020
+  volume: 71
+  start: 118
+  end: 157
+  doi: 10.1016/j.shpsb.2020.02.005
+  url: https://doi.org/10.1016/j.shpsb.2020.02.005
+- type: article
+  authors:
+  - family-names: Antoniou
+    given-names: Antonis
+  title: 'Laws, Initial Conditions and Physical Modality: Lessons from Cosmology'
+  journal: Found. Phys.
+  year: 2025
+  volume: 55
+  issue: 2
+  start: 28
+  doi: 10.1007/s10701-025-00841-6
+  url: https://doi.org/10.1007/s10701-025-00841-6
+- type: generic
+  authors:
+  - family-names: Wharton
+    given-names: Ken
+  title: The Universe Is Not a Computer
+  collection-title: Questioning the Foundations of Physics
+  publisher:
+    name: Springer International Publishing
+  year: 2015
+  start: 177
+  end: 189
+  doi: 10.1007/978-3-319-13045-3_12
+  url: https://doi.org/10.1007/978-3-319-13045-3_12
+- type: article
+  authors:
+  - family-names: Clausius
+    given-names: R.
+  title: Ueber einen auf die Wärme anwendbaren mechanischen Satz
+  journal: Ann. Phys.
+  year: 1870
+  volume: 217
+  issue: 9
+  start: 124
+  end: 130
+  doi: 10.1002/andp.18702170911
+  url: https://doi.org/10.1002/andp.18702170911
+- type: article
+  authors:
+  - family-names: Derrick
+    given-names: G. H.
+  title: Comments on Nonlinear Wave Equations as Models for Elementary Particles
+  journal: J. Math. Phys.
+  year: 1964
+  volume: 5
+  issue: 9
+  start: 1252
+  end: 1254
+  doi: 10.1063/1.1704233
+  url: https://doi.org/10.1063/1.1704233
+- type: article
+  authors:
+  - family-names: Pohozaev
+    given-names: S. I.
+  title: On the eigenfunctions of the equation Δu + λf(u) = 0
+  journal: Doklady Akademii Nauk SSSR
+  year: 1965
+  volume: 165
+  start: 1408
+  end: 1411
+  url: https://arxiv.org/abs/1207.5986
+- type: article
+  authors:
+  - family-names: Einstein
+    given-names: A.
+  title: Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie
+  journal: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften
+  year: 1917
+  volume: 1917
+  start: 142
+  end: 152
+  url: https://archive.org/details/dli.ministry.22790
+- type: article
+  authors:
+  - family-names: Eddington
+    given-names: A. S.
+  title: On the Instability of Einstein's Spherical World
+  journal: Mon. Not. R. Astron. Soc.
+  year: 1930
+  volume: 90
+  issue: 7
+  start: 668
+  end: 678
+  doi: 10.1093/mnras/90.7.668
+  url: https://doi.org/10.1093/mnras/90.7.668
+- type: article
+  authors:
+  - family-names: Dirac
+    given-names: Paul Adrien Maurice
+  title: The theory of gravitation in Hamiltonian form
+  journal: Proc. R. Soc. Lond. A Math. Phys. Sci.
+  year: 1958
+  volume: 246
+  issue: 1246
+  start: 333
+  end: 343
+  doi: 10.1098/rspa.1958.0142
+  url: https://doi.org/10.1098/rspa.1958.0142
+- type: article
+  authors:
+  - family-names: Regge
+    given-names: Tullio
+  - family-names: Teitelboim
+    given-names: Claudio
+  title: Role of surface integrals in the Hamiltonian formulation of general relativity
+  journal: Annals of Physics
+  year: 1974
+  volume: 88
+  issue: 1
+  start: 286
+  end: 318
+  doi: 10.1016/0003-4916(74)90404-7
+  url: https://doi.org/10.1016/0003-4916(74)90404-7
+- type: article
+  authors:
+  - family-names: Brown
+    given-names: J. David
+  - family-names: York
+    given-names: James W.
+  title: Quasilocal energy and conserved charges derived from the gravitational action
+  journal: Phys. Rev. D
+  year: 1993
+  volume: 47
+  issue: 4
+  start: 1407
+  end: 1419
+  doi: 10.1103/physrevd.47.1407
+  url: https://doi.org/10.1103/physrevd.47.1407
+- type: article
+  authors:
+  - family-names: Donnelly
+    given-names: William
+  - family-names: Freidel
+    given-names: Laurent
+  title: Local subsystems in gauge theory and gravity
+  journal: J. High Energy Phys.
+  year: 2016
+  volume: 2016
+  issue: 9
+  start: 102
+  doi: 10.1007/jhep09(2016)102
+  url: https://doi.org/10.1007/jhep09(2016)102
+- type: article
+  authors:
+  - family-names: Gomes
+    given-names: Henrique
+  title: Holism as the empirical significance of symmetries
+  journal: Eur. J. Philos. Sci.
+  year: 2021
+  volume: 11
+  issue: 3
+  start: 87
+  doi: 10.1007/s13194-021-00397-y
+  url: https://doi.org/10.1007/s13194-021-00397-y
+- type: article
+  authors:
+  - family-names: Carrozza
+    given-names: Sylvain
+  - family-names: Höhn
+    given-names: Philipp A.
+  title: Edge modes as reference frames and boundary actions from post-selection
+  journal: J. High Energy Phys.
+  year: 2022
+  volume: 2022
+  issue: 2
+  start: 172
+  doi: 10.1007/jhep02(2022)172
+  url: https://doi.org/10.1007/jhep02(2022)172
+- type: article
+  authors:
+  - family-names: DeWitt
+    given-names: Bryce S.
+  title: Quantum Theory of Gravity. I. The Canonical Theory
+  journal: Phys. Rev.
+  year: 1967
+  volume: 160
+  issue: 5
+  start: 1113
+  end: 1148
+  doi: 10.1103/physrev.160.1113
+  url: https://doi.org/10.1103/physrev.160.1113
+- type: article
+  authors:
+  - family-names: Valentini
+    given-names: Antony
+  title: Signal-locality, uncertainty, and the subquantum H-theorem. I
+  journal: Phys. Lett. A
+  year: 1991
+  volume: 156
+  issue: 1-2
+  start: 5
+  end: 11
+  doi: 10.1016/0375-9601(91)90116-p
+  url: https://doi.org/10.1016/0375-9601(91)90116-p
+- type: article
+  authors:
+  - family-names: Höhn
+    given-names: Philipp A.
+  - family-names: Smith
+    given-names: Alexander R. H.
+  - family-names: Lock
+    given-names: Maximilian P. E.
+  title: Trinity of relational quantum dynamics
+  journal: Phys. Rev. D
+  year: 2021
+  volume: 104
+  issue: 6
+  start: 66001
+  doi: 10.1103/physrevd.104.066001
+  url: https://doi.org/10.1103/physrevd.104.066001
+- type: article
+  authors:
+  - family-names: Page
+    given-names: Don N.
+  - family-names: Wootters
+    given-names: William K.
+  title: 'Evolution without evolution: Dynamics described by stationary observables'
+  journal: Phys. Rev. D
+  year: 1983
+  volume: 27
+  issue: 12
+  start: 2885
+  end: 2892
+  doi: 10.1103/physrevd.27.2885
+  url: https://doi.org/10.1103/physrevd.27.2885
+- type: article
+  authors:
+  - family-names: Albrecht
+    given-names: Andreas
+  - family-names: Iglesias
+    given-names: Alberto
+  title: Clock ambiguity and the emergence of physical laws
+  journal: Phys. Rev. D
+  year: 2008
+  volume: 77
+  issue: 6
+  start: 63506
+  doi: 10.1103/physrevd.77.063506
+  url: https://doi.org/10.1103/physrevd.77.063506
+- type: book
+  authors:
+  - family-names: Anderson
+    given-names: Edward
+  title: The Problem of Time
+  publisher:
+    name: Springer International Publishing
+  year: 2017
+  doi: 10.1007/978-3-319-58848-3
+  url: https://doi.org/10.1007/978-3-319-58848-3
+- type: book
+  authors:
+  - family-names: Gryb
+    given-names: Sean
+  - family-names: Thébault
+    given-names: Karim
+  title: 'Time Regained: Volume 1: Symmetry and Evolution in Classical Mechanics'
+  publisher:
+    name: Oxford University Press
+  year: 2023
+  doi: 10.1093/oso/9780198822066.001.0001
+  url: https://doi.org/10.1093/oso/9780198822066.001.0001
+- type: article
+  authors:
+  - family-names: Choquet-Bruhat
+    given-names: Yvonne
+  - family-names: Geroch
+    given-names: Robert
+  title: Global aspects of the Cauchy problem in general relativity
+  journal: Commun. Math. Phys.
+  year: 1969
+  volume: 14
+  issue: 4
+  start: 329
+  end: 335
+  doi: 10.1007/bf01645389
+  url: https://doi.org/10.1007/bf01645389
+- type: article
+  authors:
+  - family-names: Penrose
+    given-names: Roger
+  title: Gravitational Collapse and Space-Time Singularities
+  journal: Phys. Rev. Lett.
+  year: 1965
+  volume: 14
+  issue: 3
+  start: 57
+  end: 59
+  doi: 10.1103/physrevlett.14.57
+  url: https://doi.org/10.1103/physrevlett.14.57
+- type: article
+  authors:
+  - family-names: Hawking
+    given-names: Stephen William
+  - family-names: Penrose
+    given-names: Roger
+  title: The singularities of gravitational collapse and cosmology
+  journal: Proc. R. Soc. Lond. A Math. Phys. Sci.
+  year: 1970
+  volume: 314
+  issue: 1519
+  start: 529
+  end: 548
+  doi: 10.1098/rspa.1970.0021
+  url: https://doi.org/10.1098/rspa.1970.0021
+- type: article
+  authors:
+  - family-names: Einstein
+    given-names: A.
+  - family-names: Rosen
+    given-names: N.
+  title: The Particle Problem in the General Theory of Relativity
+  journal: Phys. Rev.
+  year: 1935
+  volume: 48
+  issue: 1
+  start: 73
+  end: 77
+  doi: 10.1103/physrev.48.73
+  url: https://doi.org/10.1103/physrev.48.73
+- type: article
+  authors:
+  - family-names: Kruskal
+    given-names: M. D.
+  title: Maximal Extension of Schwarzschild Metric
+  journal: Phys. Rev.
+  year: 1960
+  volume: 119
+  issue: 5
+  start: 1743
+  end: 1745
+  doi: 10.1103/physrev.119.1743
+  url: https://doi.org/10.1103/physrev.119.1743
+- type: article
+  authors:
+  - family-names: Szekeres
+    given-names: Gy.
+  title: On the singularities of a Riemannian manifold
+  journal: Publicationes Mathematicae Debrecen
+  year: 1960
+  volume: 7
+  issue: 1-4
+  start: 285
+  end: 301
+  doi: 10.5486/pmd.1960.7.1-4.26
+  url: https://doi.org/10.5486/pmd.1960.7.1-4.26
+- type: article
+  authors:
+  - family-names: Hartle
+    given-names: J. B.
+  - family-names: Hawking
+    given-names: S. W.
+  title: Path-integral derivation of black-hole radiance
+  journal: Phys. Rev. D
+  year: 1976
+  volume: 13
+  issue: 8
+  start: 2188
+  end: 2203
+  doi: 10.1103/physrevd.13.2188
+  url: https://doi.org/10.1103/physrevd.13.2188
+- type: article
+  authors:
+  - family-names: Israel
+    given-names: W.
+  title: Thermo-field dynamics of black holes
+  journal: Phys. Lett. A
+  year: 1976
+  volume: 57
+  issue: 2
+  start: 107
+  end: 110
+  doi: 10.1016/0375-9601(76)90178-x
+  url: https://doi.org/10.1016/0375-9601(76)90178-x
+- type: article
+  authors:
+  - family-names: Hawking
+    given-names: S. W.
+  title: Particle creation by black holes
+  journal: Commun. Math. Phys.
+  year: 1975
+  volume: 43
+  issue: 3
+  start: 199
+  end: 220
+  doi: 10.1007/bf02345020
+  url: https://doi.org/10.1007/bf02345020
+- type: article
+  authors:
+  - family-names: Wald
+    given-names: Robert M.
+  title: On particle creation by black holes
+  journal: Commun. Math. Phys.
+  year: 1975
+  volume: 45
+  issue: 1
+  start: 9
+  end: 34
+  doi: 10.1007/bf01609863
+  url: https://doi.org/10.1007/bf01609863
+- type: article
+  authors:
+  - family-names: Maldacena
+    given-names: J.
+  - family-names: Susskind
+    given-names: L.
+  title: Cool horizons for entangled black holes
+  journal: Fortschritte der Physik
+  year: 2013
+  volume: 61
+  issue: 9
+  start: 781
+  end: 811
+  doi: 10.1002/prop.201300020
+  url: https://doi.org/10.1002/prop.201300020
+- type: article
+  authors:
+  - family-names: Gao
+    given-names: Ping
+  - family-names: Jafferis
+    given-names: Daniel Louis
+  - family-names: Wall
+    given-names: Aron C.
+  title: Traversable wormholes via a double trace deformation
+  journal: J. High Energy Phys.
+  year: 2017
+  volume: 2017
+  issue: 12
+  start: 151
+  doi: 10.1007/jhep12(2017)151
+  url: https://doi.org/10.1007/jhep12(2017)151
+- type: article
+  authors:
+  - family-names: Papapetrou
+    given-names: A.
+  title: Eine Theorie des Gravitationsfeldes mit einer Feldfunktion
+  journal: Zeitschrift für Physik
+  year: 1954
+  volume: 139
+  issue: 5
+  start: 518
+  end: 532
+  doi: 10.1007/bf01374560
+  url: https://doi.org/10.1007/bf01374560
+- type: article
+  authors:
+  - family-names: Yilmaz
+    given-names: Huseyin
+  title: New Approach to General Relativity
+  journal: Phys. Rev.
+  year: 1958
+  volume: 111
+  issue: 5
+  start: 1417
+  end: 1426
+  doi: 10.1103/physrev.111.1417
+  url: https://doi.org/10.1103/physrev.111.1417
+- type: article
+  authors:
+  - family-names: Boonserm
+    given-names: Petarpa
+  - family-names: Ngampitipan
+    given-names: Tritos
+  - family-names: Simpson
+    given-names: Alex
+  - family-names: Visser
+    given-names: Matt
+  title: Exponential metric represents a traversable wormhole
+  journal: Phys. Rev. D
+  year: 2018
+  volume: 98
+  issue: 8
+  start: 84048
+  doi: 10.1103/physrevd.98.084048
+  url: https://doi.org/10.1103/physrevd.98.084048
+- type: article
+  authors:
+  - family-names: Cardoso
+    given-names: Vitor
+  - family-names: Franzin
+    given-names: Edgardo
+  - family-names: Pani
+    given-names: Paolo
+  title: Is the Gravitational-Wave Ringdown a Probe of the Event Horizon?
+  journal: Phys. Rev. Lett.
+  year: 2016
+  volume: 116
+  issue: 17
+  start: 171101
+  doi: 10.1103/physrevlett.116.171101
+  url: https://doi.org/10.1103/physrevlett.116.171101
+- type: article
+  authors:
+  - family-names: Abbott
+    given-names: R.
+  - name: et al.
+  title: Tests of general relativity with binary black holes from the second LIGO-Virgo gravitational-wave
+    transient catalog
+  journal: Phys. Rev. D
+  year: 2021
+  volume: 103
+  issue: 12
+  start: 122002
+  doi: 10.1103/physrevd.103.122002
+  url: https://doi.org/10.1103/physrevd.103.122002
+- type: article
+  authors:
+  - family-names: Nielsen
+    given-names: H.B.
+  - family-names: Ninomiya
+    given-names: M.
+  title: Absence of Neutrinos on a Lattice. 1. Proof by Homotopy Theory
+  journal: Nucl. Phys. B
+  year: 1981
+  volume: 185
+  issue: 1
+  start: 20
+  end: 40
+  doi: 10.1016/0550-3213(81)90361-8
+  url: https://doi.org/10.1016/0550-3213(81)90361-8
+- type: article
+  authors:
+  - family-names: Ginsparg
+    given-names: Paul H.
+  - family-names: Wilson
+    given-names: Kenneth G.
+  title: A remnant of chiral symmetry on the lattice
+  journal: Phys. Rev. D
+  year: 1982
+  volume: 25
+  issue: 10
+  start: 2649
+  end: 2657
+  doi: 10.1103/physrevd.25.2649
+  url: https://doi.org/10.1103/physrevd.25.2649
+- type: article
+  authors:
+  - family-names: Kaplan
+    given-names: David B.
+  title: A method for simulating chiral fermions on the lattice
+  journal: Phys. Lett. B
+  year: 1992
+  volume: 288
+  issue: 3-4
+  start: 342
+  end: 347
+  doi: 10.1016/0370-2693(92)91112-m
+  url: https://doi.org/10.1016/0370-2693(92)91112-m
+- type: article
+  authors:
+  - family-names: Groenewold
+    given-names: H.J.
+  title: On the principles of elementary quantum mechanics
+  journal: Physica
+  year: 1946
+  volume: 12
+  issue: 7
+  start: 405
+  end: 460
+  doi: 10.1016/s0031-8914(46)80059-4
+  url: https://doi.org/10.1016/s0031-8914(46)80059-4
+- type: article
+  authors:
+  - family-names: Van Hove
+    given-names: Léon
+  title: Sur le problème des relations entre les transformations unitaires de la Mécanique quantique et
+    les transformations canoniques de la Mécanique classique
+  journal: Bulletin de la Classe des sciences
+  year: 1951
+  volume: 37
+  issue: 1
+  start: 610
+  end: 620
+  doi: 10.3406/barb.1951.70660
+  url: https://doi.org/10.3406/barb.1951.70660
+- type: article
+  authors:
+  - family-names: Gotay
+    given-names: Mark J.
+  title: On the Groenewold–Van Hove problem for R²ⁿ
+  journal: J. Math. Phys.
+  year: 1999
+  volume: 40
+  issue: 4
+  start: 2107
+  end: 2116
+  doi: 10.1063/1.532854
+  url: https://doi.org/10.1063/1.532854
+- type: article
+  authors:
+  - family-names: Feintzeig
+    given-names: Benjamin H.
+  title: On the Choice of Algebra for Quantization
+  journal: Philos. Sci.
+  year: 2018
+  volume: 85
+  issue: 1
+  start: 102
+  end: 125
+  doi: 10.1086/694811
+  url: https://doi.org/10.1086/694811
+- type: article
+  authors:
+  - family-names: Ashtekar
+    given-names: Abhay
+  - family-names: Fairhurst
+    given-names: Stephen
+  - family-names: Willis
+    given-names: Joshua L
+  title: Quantum gravity, shadow states and quantum mechanics
+  journal: Class. Quantum Gravity
+  year: 2003
+  volume: 20
+  issue: 6
+  start: 1031
+  end: 1061
+  doi: 10.1088/0264-9381/20/6/302
+  url: https://doi.org/10.1088/0264-9381/20/6/302
+- type: article
+  authors:
+  - family-names: Huggett
+    given-names: Nick
+  - family-names: Callender
+    given-names: Craig
+  title: Why Quantize Gravity (or Any Other Field for That Matter)?
+  journal: Philos. Sci.
+  year: 2001
+  volume: 68
+  issue: S3
+  start: S382
+  end: S394
+  doi: 10.1086/392923
+  url: https://doi.org/10.1086/392923
+- type: article
+  authors:
+  - family-names: Wüthrich
+    given-names: Christian
+  title: 'To Quantize or Not to Quantize: Fact and Folklore in Quantum Gravity'
+  journal: Philos. Sci.
+  year: 2005
+  volume: 72
+  issue: 5
+  start: 777
+  end: 788
+  doi: 10.1086/508946
+  url: https://doi.org/10.1086/508946
+- type: article
+  authors:
+  - family-names: Bose
+    given-names: Sougato
+  - family-names: Mazumdar
+    given-names: Anupam
+  - family-names: Morley
+    given-names: Gavin W.
+  - family-names: Ulbricht
+    given-names: Hendrik
+  - family-names: Toroš
+    given-names: Marko
+  - family-names: Paternostro
+    given-names: Mauro
+  - family-names: Geraci
+    given-names: Andrew A.
+  - family-names: Barker
+    given-names: Peter F.
+  - family-names: Kim
+    given-names: M. S.
+  - family-names: Milburn
+    given-names: Gerard
+  title: Spin Entanglement Witness for Quantum Gravity
+  journal: Phys. Rev. Lett.
+  year: 2017
+  volume: 119
+  issue: 24
+  start: 240401
+  doi: 10.1103/physrevlett.119.240401
+  url: https://doi.org/10.1103/physrevlett.119.240401
+- type: article
+  authors:
+  - family-names: Marletto
+    given-names: C.
+  - family-names: Vedral
+    given-names: V.
+  title: Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of
+    Quantum Effects in Gravity
+  journal: Phys. Rev. Lett.
+  year: 2017
+  volume: 119
+  issue: 24
+  start: 240402
+  doi: 10.1103/physrevlett.119.240402
+  url: https://doi.org/10.1103/physrevlett.119.240402
+- type: article
+  authors:
+  - family-names: Oppenheim
+    given-names: Jonathan
+  title: A Postquantum Theory of Classical Gravity?
+  journal: Phys. Rev. X
+  year: 2023
+  volume: 13
+  issue: 4
+  start: 41040
+  doi: 10.1103/physrevx.13.041040
+  url: https://doi.org/10.1103/physrevx.13.041040
+- type: book
+  authors:
+  - family-names: Huggett
+    given-names: Nick
+  - family-names: Linnemann
+    given-names: Niels
+  - family-names: Schneider
+    given-names: Mike D.
+  title: Quantum Gravity in a Laboratory?
+  publisher:
+    name: Cambridge University Press
+  year: 2023
+  doi: 10.1017/9781009327541
+  url: https://doi.org/10.1017/9781009327541
+- type: article
+  authors:
+  - family-names: Donoghue
+    given-names: John F.
+  title: 'General relativity as an effective field theory: The leading quantum corrections'
+  journal: Phys. Rev. D
+  year: 1994
+  volume: 50
+  issue: 6
+  start: 3874
+  end: 3888
+  doi: 10.1103/physrevd.50.3874
+  url: https://doi.org/10.1103/physrevd.50.3874
+- type: article
+  authors:
+  - family-names: Burgess
+    given-names: Cliff P.
+  title: 'Quantum Gravity in Everyday Life: General Relativity as an Effective Field Theory'
+  journal: Living Rev. Relativ.
+  year: 2004
+  volume: 7
+  issue: 1
+  start: 5
+  doi: 10.12942/lrr-2004-5
+  url: https://doi.org/10.12942/lrr-2004-5
+- type: article
+  authors:
+  - family-names: Szabados
+    given-names: László B.
+  title: Quasi-Local Energy-Momentum and Angular Momentum in General Relativity
+  journal: Living Rev. Relativ.
+  year: 2009
+  volume: 12
+  issue: 1
+  start: 4
+  doi: 10.12942/lrr-2009-4
+  url: https://doi.org/10.12942/lrr-2009-4
+- type: article
+  authors:
+  - family-names: Martens
+    given-names: Niels C.M.
+  - family-names: Lehmkuhl
+    given-names: Dennis
+  title: Dark matter = modified gravity? Scrutinising the spacetime–matter distinction through the modified
+    gravity/dark matter lens
+  journal: 'Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of
+    Modern Physics'
+  year: 2020
+  volume: 72
+  start: 237
+  end: 250
+  doi: 10.1016/j.shpsb.2020.08.003
+  url: https://doi.org/10.1016/j.shpsb.2020.08.003
+- type: article
+  authors:
+  - family-names: Martens
+    given-names: Niels C.M.
+  - family-names: Lehmkuhl
+    given-names: Dennis
+  title: 'Cartography of the space of theories: An interpretational chart for fields that are both (dark)
+    matter and spacetime'
+  journal: 'Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of
+    Modern Physics'
+  year: 2020
+  volume: 72
+  start: 217
+  end: 236
+  doi: 10.1016/j.shpsb.2020.08.004
+  url: https://doi.org/10.1016/j.shpsb.2020.08.004
+- type: article
+  authors:
+  - family-names: Seifert
+    given-names: Antonia
+  - family-names: Lane
+    given-names: Zachary G
+  - family-names: Galoppo
+    given-names: Marco
+  - family-names: Ridden-Harper
+    given-names: Ryan
+  - family-names: Wiltshire
+    given-names: David L
+  title: Supernovae evidence for foundational change to cosmological models
+  journal: Mon. Not. R. Astron. Soc. Lett.
+  year: 2024
+  volume: 537
+  issue: 1
+  start: L55
+  end: L60
+  doi: 10.1093/mnrasl/slae112
+  url: https://doi.org/10.1093/mnrasl/slae112
+- type: article
+  authors:
+  - family-names: Will
+    given-names: Clifford M.
+  title: The Confrontation between General Relativity and Experiment
+  journal: Living Rev. Relativ.
+  year: 2014
+  volume: 17
+  issue: 1
+  start: 4
+  doi: 10.12942/lrr-2014-4
+  url: https://doi.org/10.12942/lrr-2014-4
+- type: article
+  authors:
+  - family-names: Yunes
+    given-names: Nicolás
+  - family-names: Pretorius
+    given-names: Frans
+  title: Fundamental theoretical bias in gravitational wave astrophysics and the parametrized post-Einsteinian
+    framework
+  journal: Phys. Rev. D
+  year: 2009
+  volume: 80
+  issue: 12
+  start: 122003
+  doi: 10.1103/physrevd.80.122003
+  url: https://doi.org/10.1103/physrevd.80.122003
+- type: book
+  authors:
+  - family-names: Aldrovandi
+    given-names: Ruben
+  - family-names: Pereira
+    given-names: José Geraldo
+  title: Teleparallel Gravity
+  publisher:
+    name: Springer Netherlands
+  year: 2013
+  doi: 10.1007/978-94-007-5143-9
+  url: https://doi.org/10.1007/978-94-007-5143-9
+- type: article
+  authors:
+  - family-names: Knox
+    given-names: Eleanor
+  title: 'Newton–Cartan theory and teleparallel gravity: The force of a formulation'
+  journal: 'Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of
+    Modern Physics'
+  year: 2011
+  volume: 42
+  issue: 4
+  start: 264
+  end: 275
+  doi: 10.1016/j.shpsb.2011.09.003
+  url: https://doi.org/10.1016/j.shpsb.2011.09.003
+- type: article
+  authors:
+  - family-names: Mulder
+    given-names: Ruward
+  - family-names: Read
+    given-names: James
+  title: Is spacetime curved? Assessing the underdetermination of general relativity and teleparallel
+    gravity
+  journal: Synthese
+  year: 2024
+  volume: 204
+  issue: 4
+  start: 126
+  doi: 10.1007/s11229-024-04773-y
+  url: https://doi.org/10.1007/s11229-024-04773-y
+- type: article
+  authors:
+  - family-names: Wolf
+    given-names: William J.
+  - family-names: Read
+    given-names: James
+  title: 'Respecting boundaries: theoretical equivalence and structure beyond dynamics'
+  journal: Eur. J. Philos. Sci.
+  year: 2023
+  volume: 13
+  issue: 4
+  start: 47
+  doi: 10.1007/s13194-023-00545-6
+  url: https://doi.org/10.1007/s13194-023-00545-6
+- type: article
+  authors:
+  - family-names: Mancini
+    given-names: Christian
+  - family-names: Tino
+    given-names: Guglielmo Maria
+  - family-names: Capozziello
+    given-names: Salvatore
+  title: 'Equivalent Gravities and Equivalence Principle: Foundations and Experimental Implications'
+  journal: Found. Phys.
+  year: 2025
+  volume: 55
+  issue: 5
+  start: 69
+  doi: 10.1007/s10701-025-00882-x
+  url: https://doi.org/10.1007/s10701-025-00882-x
+- type: article
+  authors:
+  - family-names: Adlam
+    given-names: Emily
+  title: Laws of Nature as Constraints
+  journal: Found. Phys.
+  year: 2022
+  volume: 52
+  issue: 1
+  start: 28
+  doi: 10.1007/s10701-022-00546-0
+  url: https://doi.org/10.1007/s10701-022-00546-0
+- type: generic
+  authors:
+  - family-names: Chen
+    given-names: Eddy Keming
+  - family-names: Goldstein
+    given-names: Sheldon
+  title: 'Governing Without a Fundamental Direction of Time: Minimal Primitivism About Laws of Nature'
+  collection-title: Rethinking the Concept of Law of Nature
+  publisher:
+    name: Springer International Publishing
+  year: 2022
+  start: 21
+  end: 64
+  doi: 10.1007/978-3-030-96775-8_2
+  url: https://doi.org/10.1007/978-3-030-96775-8_2
+- type: article
+  authors:
+  - family-names: Schaffer
+    given-names: Jonathan
+  title: 'Monism: The Priority of the Whole'
+  journal: Philos. Rev.
+  year: 2010
+  volume: 119
+  issue: 1
+  start: 31
+  end: 76
+  doi: 10.1215/00318108-2009-025
+  url: https://doi.org/10.1215/00318108-2009-025
+- type: article
+  authors:
+  - family-names: Lam
+    given-names: Vincent
+  - family-names: Wüthrich
+    given-names: Christian
+  title: Spacetime is as spacetime does
+  journal: 'Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of
+    Modern Physics'
+  year: 2018
+  volume: 64
+  start: 39
+  end: 51
+  doi: 10.1016/j.shpsb.2018.04.003
+  url: https://doi.org/10.1016/j.shpsb.2018.04.003
+- type: article
+  authors:
+  - family-names: Earman
+    given-names: JOHN
+  - family-names: Norton
+    given-names: JOHN
+  title: What Price Spacetime Substantivalism? The Hole Story
+  journal: Br. J. Philos. Sci.
+  year: 1987
+  volume: 38
+  issue: 4
+  start: 515
+  end: 525
+  doi: 10.1093/bjps/38.4.515
+  url: https://doi.org/10.1093/bjps/38.4.515
+- type: article
+  authors:
+  - family-names: Weatherall
+    given-names: James Owen
+  title: Regarding the ‘Hole Argument’
+  journal: Br. J. Philos. Sci.
+  year: 2018
+  volume: 69
+  issue: 2
+  start: 329
+  end: 350
+  doi: 10.1093/bjps/axw012
+  url: https://doi.org/10.1093/bjps/axw012
+- type: article
+  authors:
+  - family-names: Halvorson
+    given-names: Hans
+  - family-names: Manchak
+    given-names: J. B.
+  title: Closing the Hole Argument
+  journal: Br. J. Philos. Sci.
+  year: 2025
+  volume: 76
+  issue: 2
+  start: 295
+  end: 318
+  doi: 10.1086/719193
+  url: https://doi.org/10.1086/719193
+- type: article
+  authors:
+  - family-names: Pooley
+    given-names: Oliver
+  - family-names: Read
+    given-names: James
+  title: On the Mathematics and Metaphysics of the Hole Argument
+  journal: Br. J. Philos. Sci.
+  year: 2025
+  volume: 76
+  issue: 1
+  start: 21
+  end: 43
+  doi: 10.1086/718274
+  url: https://doi.org/10.1086/718274
+- type: article
+  authors:
+  - family-names: Georgi
+    given-names: H
+  title: Effective Field Theory
+  journal: Annual Review of Nuclear and Particle Science
+  year: 1993
+  volume: 43
+  issue: 1
+  start: 209
+  end: 252
+  doi: 10.1146/annurev.ns.43.120193.001233
+  url: https://doi.org/10.1146/annurev.ns.43.120193.001233
+- type: article
+  authors:
+  - family-names: Cao
+    given-names: Tian Yu
+  - family-names: Schweber
+    given-names: Silvan S.
+  title: The conceptual foundations and the philosophical aspects of renormalization theory
+  journal: Synthese
+  year: 1993
+  volume: 97
+  issue: 1
+  start: 33
+  end: 108
+  doi: 10.1007/bf01255832
+  url: https://doi.org/10.1007/bf01255832
+- type: article
+  authors:
+  - family-names: Castellani
+    given-names: Elena
+  title: Reductionism, emergence, and effective field theories
+  journal: 'Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of
+    Modern Physics'
+  year: 2002
+  volume: 33
+  issue: 2
+  start: 251
+  end: 267
+  doi: 10.1016/s1355-2198(02)00003-5
+  url: https://doi.org/10.1016/s1355-2198(02)00003-5
+- type: article
+  authors:
+  - family-names: Michelson
+    given-names: A. A.
+  - family-names: Morley
+    given-names: E. W.
+  title: On the relative motion of the Earth and the luminiferous ether
+  journal: Am. J. Sci.
+  year: 1887
+  volume: 34
+  issue: 203
+  start: 333
+  end: 345
+  doi: 10.2475/ajs.s3-34.203.333
+  url: https://doi.org/10.2475/ajs.s3-34.203.333
+- type: article
+  authors:
+  - family-names: Jacobson
+    given-names: Ted
+  title: 'Thermodynamics of Spacetime: The Einstein Equation of State'
+  journal: Phys. Rev. Lett.
+  year: 1995
+  volume: 75
+  issue: 7
+  start: 1260
+  end: 1263
+  doi: 10.1103/physrevlett.75.1260
+  url: https://doi.org/10.1103/physrevlett.75.1260
+- type: article
+  authors:
+  - family-names: Nelson
+    given-names: Edward
+  title: Derivation of the Schrödinger Equation from Newtonian Mechanics
+  journal: Phys. Rev.
+  year: 1966
+  volume: 150
+  issue: 4
+  start: 1079
+  end: 1085
+  doi: 10.1103/physrev.150.1079
+  url: https://doi.org/10.1103/physrev.150.1079
+- type: article
+  authors:
+  - family-names: Unruh
+    given-names: W. G.
+  title: Experimental Black-Hole Evaporation?
+  journal: Phys. Rev. Lett.
+  year: 1981
+  volume: 46
+  issue: 21
+  start: 1351
+  end: 1353
+  doi: 10.1103/physrevlett.46.1351
+  url: https://doi.org/10.1103/physrevlett.46.1351
+- type: article
+  authors:
+  - family-names: Pineda
+    given-names: Antonio
+  title: 'Relativity: A Matter of Causality'
+  journal: Found. Phys.
+  year: 2026
+  volume: 56
+  issue: 1
+  start: 2
+  doi: 10.1007/s10701-025-00897-4
+  url: https://doi.org/10.1007/s10701-025-00897-4
+- type: article
+  authors:
+  - family-names: Cardoso
+    given-names: Vitor
+  - family-names: Miranda
+    given-names: Alex S.
+  - family-names: Berti
+    given-names: Emanuele
+  - family-names: Witek
+    given-names: Helvi
+  - family-names: Zanchin
+    given-names: Vilson T.
+  title: Geodesic stability, Lyapunov exponents, and quasinormal modes
+  journal: Phys. Rev. D
+  year: 2009
+  volume: 79
+  issue: 6
+  start: 64016
+  doi: 10.1103/physrevd.79.064016
+  url: https://doi.org/10.1103/physrevd.79.064016
+- type: article
+  authors:
+  - name: Event Horizon Telescope Collaboration
+  - name: et al.
+  title: First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric
+  journal: Astrophys. J. Lett.
+  year: 2022
+  volume: 930
+  issue: 2
+  start: L17
+  doi: 10.3847/2041-8213/ac6756
+  url: https://doi.org/10.3847/2041-8213/ac6756
+- type: article
+  authors:
+  - family-names: Lee
+    given-names: J. G.
+  - family-names: Adelberger
+    given-names: E. G.
+  - family-names: Cook
+    given-names: T. S.
+  - family-names: Fleischer
+    given-names: S. M.
+  - family-names: Heckel
+    given-names: B. R.
+  title: New Test of the Gravitational 1/r² Law at Separations down to 52 μm
+  journal: Phys. Rev. Lett.
+  year: 2020
+  volume: 124
+  issue: 10
+  start: 101101
+  doi: 10.1103/physrevlett.124.101101
+  url: https://doi.org/10.1103/physrevlett.124.101101
+- type: article
+  authors:
+  - family-names: Madelung
+    given-names: E.
+  title: Quantentheorie in hydrodynamischer Form
+  journal: Zeitschrift für Physik
+  year: 1927
+  volume: 40
+  issue: 3-4
+  start: 322
+  end: 326
+  doi: 10.1007/bf01400372
+  url: https://doi.org/10.1007/bf01400372
+- type: article
+  authors:
+  - family-names: Bohm
+    given-names: David
+  title: A Suggested Interpretation of the Quantum Theory in Terms of "Hidden" Variables. I
+  journal: Phys. Rev.
+  year: 1952
+  volume: 85
+  issue: 2
+  start: 166
+  end: 179
+  doi: 10.1103/physrev.85.166
+  url: https://doi.org/10.1103/physrev.85.166
+- type: article
+  authors:
+  - family-names: Schrödinger
+    given-names: E.
+  title: Über die Umkehrung der Naturgesetze
+  journal: Sitzungsberichte der preussischen Akademie der Wissenschaften, physikalisch-mathematische Klasse
+  year: 1931
+  start: 144
+  end: 153
+  url: https://doi.org/10.1140/epjh/s13129-021-00032-7
+- type: article
+  authors:
+  - family-names: Zambrini
+    given-names: J. C.
+  title: Variational processes and stochastic versions of mechanics
+  journal: J. Math. Phys.
+  year: 1986
+  volume: 27
+  issue: 9
+  start: 2307
+  end: 2330
+  doi: 10.1063/1.527002
+  url: https://doi.org/10.1063/1.527002
+- type: article
+  authors:
+  - family-names: Gaveau
+    given-names: B.
+  - family-names: Jacobson
+    given-names: T.
+  - family-names: Kac
+    given-names: M.
+  - family-names: Schulman
+    given-names: L. S.
+  title: Relativistic Extension of the Analogy between Quantum Mechanics and Brownian Motion
+  journal: Phys. Rev. Lett.
+  year: 1984
+  volume: 53
+  issue: 5
+  start: 419
+  end: 422
+  doi: 10.1103/physrevlett.53.419
+  url: https://doi.org/10.1103/physrevlett.53.419
+- type: article
+  authors:
+  - family-names: Landau
+    given-names: L. D.
+  title: The theory of superfluidity of helium II
+  journal: Journal of Physics USSR
+  year: 1941
+  volume: 5
+  start: 71
+  url: https://arxiv.org/abs/physics/0611119v1
+- type: article
+  authors:
+  - family-names: Wallstrom
+    given-names: Timothy C.
+  title: Inequivalence between the Schrödinger equation and the Madelung hydrodynamic equations
+  journal: Phys. Rev. A
+  year: 1994
+  volume: 49
+  issue: 3
+  start: 1613
+  end: 1617
+  doi: 10.1103/physreva.49.1613
+  url: https://doi.org/10.1103/physreva.49.1613
+- type: article
+  authors:
+  - family-names: Bell
+    given-names: J. S.
+  title: On the Einstein Podolsky Rosen paradox
+  journal: Physics Physique Fizika
+  year: 1964
+  volume: 1
+  issue: 3
+  start: 195
+  end: 200
+  doi: 10.1103/physicsphysiquefizika.1.195
+  url: https://doi.org/10.1103/physicsphysiquefizika.1.195
+- type: article
+  authors:
+  - family-names: Clauser
+    given-names: John F.
+  - family-names: Horne
+    given-names: Michael A.
+  - family-names: Shimony
+    given-names: Abner
+  - family-names: Holt
+    given-names: Richard A.
+  title: Proposed Experiment to Test Local Hidden-Variable Theories
+  journal: Phys. Rev. Lett.
+  year: 1969
+  volume: 23
+  issue: 15
+  start: 880
+  end: 884
+  doi: 10.1103/physrevlett.23.880
+  url: https://doi.org/10.1103/physrevlett.23.880
+- type: article
+  authors:
+  - family-names: Wharton
+    given-names: K. B.
+  - family-names: Argaman
+    given-names: N.
+  title: 'Colloquium: Bell’s theorem and locally mediated reformulations of quantum mechanics'
+  journal: Rev. Mod. Phys.
+  year: 2020
+  volume: 92
+  issue: 2
+  start: 21002
+  doi: 10.1103/revmodphys.92.021002
+  url: https://doi.org/10.1103/revmodphys.92.021002
+- type: article
+  authors:
+  - family-names: Takahashi
+    given-names: Y.
+  - family-names: Umezawa
+    given-names: H.
+  title: Thermo field dynamics
+  journal: Collective Phenomena
+  year: 1975
+  volume: 2
+  start: 55
+  url: https://arxiv.org/abs/2005.13973v2
+- type: article
+  authors:
+  - family-names: Park
+    given-names: Ryan S.
+  - family-names: Folkner
+    given-names: William M.
+  - family-names: Konopliv
+    given-names: Alexander S.
+  - family-names: Williams
+    given-names: James G.
+  - family-names: Smith
+    given-names: David E.
+  - family-names: Zuber
+    given-names: Maria T.
+  title: Precession of Mercury’s Perihelion from Ranging to the MESSENGER Spacecraft
+  journal: Astron. J.
+  year: 2017
+  volume: 153
+  issue: 3
+  start: 121
+  doi: 10.3847/1538-3881/aa5be2
+  url: https://doi.org/10.3847/1538-3881/aa5be2
+- type: article
+  authors:
+  - family-names: Biskupek
+    given-names: Liliane
+  - family-names: Müller
+    given-names: Jürgen
+  - family-names: Torre
+    given-names: Jean-Marie
+  title: Benefit of New High-Precision LLR Data for the Determination of Relativistic Parameters
+  journal: Universe
+  year: 2021
+  volume: 7
+  issue: 2
+  start: 34
+  doi: 10.3390/universe7020034
+  url: https://doi.org/10.3390/universe7020034
+- type: article
+  authors:
+  - family-names: Fan
+    given-names: X.
+  - family-names: Myers
+    given-names: T. G.
+  - family-names: Sukra
+    given-names: B. A. D.
+  - family-names: Gabrielse
+    given-names: G.
+  title: Measurement of the Electron Magnetic Moment
+  journal: Phys. Rev. Lett.
+  year: 2023
+  volume: 130
+  issue: 7
+  start: 71801
+  doi: 10.1103/physrevlett.130.071801
+  url: https://doi.org/10.1103/physrevlett.130.071801
+- type: article
+  authors:
+  - family-names: Jordan
+    given-names: P.
+  - family-names: Klein
+    given-names: O.
+  title: Zum Mehrkörperproblem der Quantentheorie
+  journal: Zeitschrift für Physik
+  year: 1927
+  volume: 45
+  issue: 11-12
+  start: 751
+  end: 765
+  doi: 10.1007/bf01329553
+  url: https://doi.org/10.1007/bf01329553
+- type: article
+  authors:
+  - family-names: Jordan
+    given-names: P.
+  - family-names: Wigner
+    given-names: E.
+  title: Über das Paulische Äquivalenzverbot
+  journal: Zeitschrift für Physik
+  year: 1928
+  volume: 47
+  issue: 9-10
+  start: 631
+  end: 651
+  doi: 10.1007/bf01331938
+  url: https://doi.org/10.1007/bf01331938
+- type: article
+  authors:
+  - family-names: Taylor
+    given-names: Geoffrey Ingram
+  - family-names: Green
+    given-names: Albert Edward
+  title: Mechanism of the production of small eddies from large ones
+  journal: Proc. R. Soc. Lond. A Math. Phys. Sci.
+  year: 1937
+  volume: 158
+  issue: 895
+  start: 499
+  end: 521
+  doi: 10.1098/rspa.1937.0036
+  url: https://doi.org/10.1098/rspa.1937.0036
+- type: article
+  authors:
+  - family-names: Brachet
+    given-names: Marc E.
+  - family-names: Meiron
+    given-names: Daniel I.
+  - family-names: Orszag
+    given-names: Steven A.
+  - family-names: Nickel
+    given-names: B. G.
+  - family-names: Morf
+    given-names: Rudolf H.
+  - family-names: Frisch
+    given-names: Uriel
+  title: Small-scale structure of the Taylor–Green vortex
+  journal: J. Fluid Mech.
+  year: 1983
+  volume: 130
+  start: 411
+  end: 452
+  doi: 10.1017/s0022112083001159
+  url: https://doi.org/10.1017/s0022112083001159
